@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "summaries": [
     {
       "id": "finance",
@@ -7,14 +7,19 @@
       "title": "金融資産 — マーケット動向",
       "items": [
         {
-          "text": "日本が｢過去最大規模｣のODAを注ぎ込んだバングラデシュのエネルギー開発拠点｢マタバリ｣の光と影 | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "日本が巨額のODAで推進するバングラデシュ南東部の開発。一時は電力不足を救った石炭火力やLNG施設の建設は､地域社会や環境に大きな影響をもたらしています。なぜ今LNGなのか､そして成長と課題が交錯す…",
-          "url": "https://toyokeizai.net/articles/-/966295?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "大恐慌の翌年に生まれた｢投資の神様｣ウォーレン･バフェット氏が死去､96歳…慈善活動でも多くの功績 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "｢投資の神様｣と称されたウォーレン･バフェット氏が96歳で逝去しました。",
+          "url": "https://toyokeizai.net/articles/-/966486?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "コラム：ＦＲＢ利上げの見通しとＡＩ経済、米国出張で見えた強気派と慎重派の議論＝井上哲也氏",
-          "desc": "コラム：ＦＲＢ利上げの見通しとＡＩ経済、米国出張で見えた強気派と慎重派の議論＝井上哲也氏&nbsp;&nbsp;Reuters",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTjZPd3dtOGFnVHJZYXYwc1YycEtadDVQMHJiSXpldmZ3Z1lBOHZxd0VZcnBMeXlHY0Q5V1pjY01Hdk95VlhFazhuamEtdVp1ZEhqM19lSUp0b3ZvQ25iSGNMZE85cHJuNE9VeXN5TGNNUF9seGVpbjc4bWVkdXBma25DSGtua3dPMnF2RFJ3?oc=5"
+          "text": "〈世界の成長センター〉ASEANの2027年4.8%成長を制約する｢4つの摩擦｣とは？ 変化に追いつかぬインフラと制度 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "2027年も成長が期待されるASEAN。しかし､その道のりは地政学リスクやAI投資､若者の雇用､気候変動､そして金融デジタル化という\"摩擦\"に満ちています。これら成長のカギを握る課題にどう挑むべきか…",
+          "url": "https://toyokeizai.net/articles/-/966392?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        },
+        {
+          "text": "コラム：日銀はＦＲＢの利上げに追随し切れるか、師走の日米金融政策イベント＝植野大作氏",
+          "desc": "コラム：日銀はＦＲＢの利上げに追随し切れるか、師走の日米金融政策イベント＝植野大作氏&nbsp;&nbsp;Reuters",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZDB1NGJ4d0NQY2w1NmY0TjBCMUJ4TDdubFoxMUJXRDdDQVpoa2VNUTJIcXlVeFNWc3F6cDNYR2Y3RmZEa2FGYk1pYTFNLUp1bTdxVmY0U1MzM3o2N2w1WWl6c0ZfVi1PMmgzV2JGaWlMYkdhbjE0TDJsbkMzc25YNkd0ZFJ3UjNkMlZpTGxn?oc=5"
         },
         {
           "text": "利上げへの耐性を高める米国経済、更なるFRB利上げがもたらす「金融リスク」",
@@ -32,32 +37,27 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10aW1QNDBESFU3TzBSOVFtLWVZcm5uNjJ4SGJwcG81R3YyVUk2WmdQS0xhS25Wal8zc054THFRRUM5UXFhRHJ5dUdNTkhLQVpyMWhqN3EwVWRDUl8tSl8tVEI0Y21KR1NKWEtINTUtam5WcWRUSV9N?oc=5"
         },
         {
-          "text": "インタビュー：日銀は来年2％まで利上げか、経済・株価絡み判断難しく＝安達元委員",
-          "desc": "インタビュー：日銀は来年2％まで利上げか、経済・株価絡み判断難しく＝安達元委員&nbsp;&nbsp;Reuters",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1UGVsa2Mta3lfZFBnbmlERTJvcUR0Rm5DV0ZQeWUtWG02VkxfTzRaaWlXQU9BSFVGYjczdTBmb2FuVUlaV185V1BHVW5ZZjRZYUFKa1E3MEZ1aHgtejlsREo3aDN1eC12RllXel9IV2NuWUhZdk1lSzNmeElKUQ?oc=5"
+          "text": "金融政策の具体的手法、日銀に委ねられるべき＝次回決定会合で官房長官",
+          "desc": "金融政策の具体的手法、日銀に委ねられるべき＝次回決定会合で官房長官&nbsp;&nbsp;Reuters",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTWZ4RlJ4dkZaRGU2RHZCNDZ1ZGVWYmRXa2Nha0FVNDN4S21Ba2RYZHlKOExDMDVzNXVsMUY0Ynl0UkhuaWpndkdvOFpBemxXNjNCX0FQQVFnbnhIVXZLcHB5LUpuR1BUWEQ3TzVBMHdkbmlCZ2U1Ri1SUmxsUklfME1GeDBmMk1VVVZkclVNUzQ?oc=5"
         },
         {
-          "text": "日銀利上げでも円安地獄が終わらない…住宅ローンは苦しいのになぜ円は買われない？",
-          "desc": "日銀利上げでも円安地獄が終わらない…住宅ローンは苦しいのになぜ円は買われない？&nbsp;&nbsp;ダイヤモンド・オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4VW4wT3pDVE1LeVdMSmFaYmxjNUFiWExLakxUQ3UtT3Rpam5Rc1NKVnVpQWxEc2xCaDFWSXNjT3lXaVJaU0hkd1lpM1FsMHNFMlpvLWpR?oc=5"
+          "text": "日銀「利上げ予告」も動かぬ円 160円占う投機、焦点は当局けん制",
+          "desc": "日銀「利上げ予告」も動かぬ円 160円占う投機、焦点は当局けん制&nbsp;&nbsp;日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12ZTNtblYxLW1Mc3V6UnAxS2NCbWE4dmRwVEM2enVHSjhpd3RMYlpic0pncVJWMkFpdFB0RTRmeFNDLXB4cDhldk1hQVBzYkRISmVPdXl4SDRRQVI5QzdrTnZkcU9wVV9fQ2pyTA?oc=5"
         },
         {
-          "text": "外為サマリー：一時１５９円３０銭台に下落、植田日銀総裁の発言で円買いも",
-          "desc": "外為サマリー：一時１５９円３０銭台に下落、植田日銀総裁の発言で円買いも&nbsp;&nbsp;株探",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0ycjZZb3ZJYWlabjhWbHBvVnYwVWVaS1VTb3pjZFNRZ0xwNlFOVVUzRkJzU2RLcGdaXzVhNlpoYnN2amV6U2o5SEotd1Faakw3enc?oc=5"
+          "text": "日銀為替市況 午後５時時点、１５９円６２～６３銭のドル高・円安",
+          "desc": "日銀為替市況 午後５時時点、１５９円６２～６３銭のドル高・円安&nbsp;&nbsp;株探",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NaF85RHN5QTFoU2c5bm40M05jQVhzVEhmalVxVzZIOFk0cWQ3czdQNUNpR3NrZnRpbDlvcVE5Tkp4ME9uc0toNWdZbWwzRndvTGZYVmpxNFhSdGo0ZGRIU3VR?oc=5"
         },
         {
-          "text": "米国株式市場＝主要3指数軒並み上昇、ＡＩ関連株に買い戻しの動き | ロイター",
-          "desc": "米国株式市場＝主要3指数軒並み上昇、ＡＩ関連株に買い戻しの動き | ロイター&nbsp;&nbsp;Reuters",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVG5nRE1rUVFKUHh0VkhEUXBFZnFEbDhvcFcyREJFa2NtZ3FzRTdGNF9sS2ZNT29nUGJJekZPaFZkNGNkSnFvVHg5UkYteC1ocWJRdHhPdXVkOGRlZDlnaElUcUtMWE1sX2F4VDVyVHpQdU9kb1R4NkkwQzU3eDlTcldISFBwQkUtaEZFNER3?oc=5"
-        },
-        {
-          "text": "日経平均は大幅続伸、欧州株高を追い風に半導体株に買い／相場概況",
-          "desc": "日経平均は大幅続伸、欧州株高を追い風に半導体株に買い／相場概況&nbsp;&nbsp;株探",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rY2hWaU1IT21WUXBlMVpzUU9QN0ZJS0FzdkpjWjRkM1lFX2Raak1MVXBHSnFWdWo4ZnRaWU1KZWQ2VzRNbmY5VW51VGV2cElkQy1tblA5SjVFWkpWbXNqQw?oc=5"
+          "text": "コラム：投機筋の円買いでも崩れぬドル円、円安リスクは健在＝内田稔氏",
+          "desc": "コラム：投機筋の円買いでも崩れぬドル円、円安リスクは健在＝内田稔氏&nbsp;&nbsp;Reuters",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQjVjZTBSTlZSYW9wWHhTWE02NzBlX2NqMGthT3l1LVVqcThERkoxWHcweWZxbnpYOWhLemRjc0w1UF9nVElSclFFV0RkSzVicmYyWXBUeHhZT2ttQWRPSHlvXzJHN05ldEdzQUF5ajRGcGNLbW1BMXNqWEYwOUhZOVpobjgxMWJkWkIwV3ZR?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-01",
+      "lastFetchedAt": "2026-12-02",
       "source": "東洋経済 / Google News"
     },
     {
@@ -66,42 +66,42 @@
       "title": "認知資産 — AI・テクノロジー・科学",
       "items": [
         {
-          "text": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約　BBCやAP通信など",
-          "desc": "Appleは、対話型AIアシスタント「Siri AI」の回答にニュースコンテンツを活用するため、世界各国の報道機関と商業契約を締結したと発表した。AP通信やCNN、BBC、朝鮮日報などが初期の提携先となり、回答には参照元へのリンクが表示される。日本の報道機関は現時点で含まれないが、今後提携を拡大する方針だ。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/"
+          "text": "MCPサーバがスキルも提供する「Skills over MCP」　ClaudeとClaude Codeで何ができる？",
+          "desc": "Anthropicは、「Claude」と「Claude Code」でMCPサーバの幾つかの新機能が利用できるようになったと発表した。発表されたのは、MCPサーバがスキルも提供できる「Skills over MCP」機能のパブリックβ版と、MCPサーバがより長時間のインタラクティブな作業を処理できる「Tasks」「Elicitation」機能の正式版などだ。",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html"
         },
         {
-          "text": "デジ庁のAI「源内」がまさかの擬人化　「メロい」「漫画出している場合じゃない」など賛否　「ネギま！」作者の政務官が描き下ろし",
-          "desc": "デジタル庁は、擬人化された政府職員向けのAI基盤「源内」が政府内の課題を解決する様子を描いた漫画を公式XやInstagramで公開した。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003576/"
+          "text": "AIエージェントの利用量・コスト、IDまでを一元管理　「Kong Konnect」に6つの新機能",
+          "desc": "Kongは、API・AI接続管理プラットフォーム「Kong Konnect」のAI管理機能を拡充した。AIエージェントやMCPサーバなどが複雑に連携する環境において、アクセス権限や認証情報、AIの利用コスト、個々の処理の実行状況を一元的に管理できるようにする。",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html"
         },
         {
-          "text": "Google、検索履歴のAI学習利用を拒否可能に　履歴保存は維持",
-          "desc": "Googleは、Google検索やマップ、ショッピングなどの利用履歴について、履歴の保存を維持したまま生成AIモデルのトレーニングへの利用だけを拒否できる新設定を追加すると発表した。今後数カ月かけて世界で段階的に提供する",
-          "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/"
+          "text": "NVIDIA「がんの新たな原因を解明する」オープンモデルを発表　「Nemotron 4」シリーズや同社初の意思決定モデルなども登場",
+          "desc": "NVIDIAは、微細な遺伝情報を捉え「がんの新たな原因を解明する」という医療・生物学分野向けのオープンモデル「CodonFM 5B」など新モデルを続々発表した。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/"
         },
         {
-          "text": "キオクシア技師長「夢というか野望がある」　AI時代に描く、SSDの勝ち筋",
-          "desc": "キオクシアでSSD開発に携わる技師長が「夢というか野望がある」と語った。SSDが活躍する領域を広げたい同社は、AI時代にどのような勝ち筋を描いているのか。",
-          "url": "https://www.itmedia.co.jp/business/articles/2612/01/news019.html"
+          "text": "AWSからAIネイティブなオフィススイート　「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
+          "desc": "米Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しました。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/"
         },
         {
-          "text": "ロッテが挑む「AI駆動型変革」　現場主導の内製開発を共通基盤の改善につなぐ設計論",
-          "desc": "商品開発の中核を担う研究部門で、本来の業務に割ける時間が約2割にまで落ち込んでいたロッテ。部門をまたぐ調整や書類確認に忙殺される現状を打破するため、同社は6つのAIエージェントによる業務プロセスの再構築に踏み切った。ICT部門ではなく事業部門が主導する、内製開発の裏側に迫る。",
-          "url": "https://kn.itmedia.co.jp/kn/article/2612/01/2000003567/"
+          "text": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+          "desc": "Googleは、無料分析ツール「Google Search Console」の機能を拡充し、「AIモード」や「AI Overviews」など生成AI検索機能からのクリック数とクリック率（CTR）を世界で確認できるようにしたと発表した。また、検索の「優先するニュース提供元」とDiscoverの「フォロー」を「Favorites」に統合する。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/"
         },
         {
-          "text": "AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期　暗号解読のうわさが広がる中で",
-          "desc": "Anthropicのダリオ・アモデイCEOは、次期AIモデルの事前学習開始を少なくとも6週間延期し、2027年1月としたことをエッセイで明らかにした。セキュリティやアライメント強化のための自主措置で、連邦レベルのAI規制5原則も提案。公開は同社の暗号解読に関するうわさが広がる最中だった。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/"
+          "text": "AWSからオープンモデル「Amazon Ergo」登場　ねらうは“中国の牙城”切り崩し？",
+          "desc": "米Amazon Web Services（AWS）は、米国ラスベガスで開催中の年次イベント「re:Invent 2026」で、オープンモデル「Amazon Ergo」を発表した。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003612/"
         },
         {
-          "text": "びっくりドンキー「ハンバーグロボット」実機映像を公開　人間は「人にしかできない作業を全力で」",
-          "desc": "ハンバーグチェーン「びっくりドンキー」の公式Xアカウントは、ロボットが人間の代わりに調理する「ハンバーグロボットシステム」の実機映像を公開した。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003575/"
+          "text": "現場の3Dデータとデジタルツインをつなぎ、フィジカルAI導入へ",
+          "desc": "bestatは、アイ・ディー・クロスリンクと産業現場における3Dデータ活用の推進に向けた協業を開始した。現場の計測からデジタルツイン上での検証、最適化までを一貫して支援し、製造現場におけるフィジカルAIの導入を見据えた取り組みを進める。",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news023.html"
         }
       ],
-      "lastFetchedAt": "2026-12-01",
+      "lastFetchedAt": "2026-12-02",
       "source": "ITmedia / TechCrunch / JAXA / 理研 / Google News"
     },
     {
@@ -110,14 +110,14 @@
       "title": "健康資産 — 健康トピック",
       "items": [
         {
+          "text": "「睡眠・運動・栄養」を少しずつ改善 寿命も健康寿命も延長する可能性",
+          "desc": "「睡眠・運動・栄養」を少しずつ改善 寿命も健康寿命も延長する可能性&nbsp;&nbsp;日経ビジネス電子版",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByNzdjaWctLW1EbHRrajN4Tm9Rc1lpSDFUMHZ5Tk1nTFJhekIyQXpnMVlPa0J6aVZQeFJhSE9HeU5BZi1VODBfZTdYWVFKdUdXSnZKd3l1WUtvTmtfVnNyNzYtLWs1RVE?oc=5"
+        },
+        {
           "text": "寝ても疲れが取れないのは「隠れ鼻づまり」が原因!? 耳鼻科医も推奨する“痛くない鼻うがい”で睡眠の質を改善へ【有働由美子の健康案内人！】（テレビ朝日系（ANN））",
           "desc": "寝ても疲れが取れないのは「隠れ鼻づまり」が原因!? 耳鼻科医も推奨する“痛くない鼻うがい”で睡眠の質を改善へ【有働由美子の健康案内人！】（テレビ朝日系（ANN））&nbsp;&nbsp;Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aZ2tuaXA2NjJVaFdqczY1QTdQVUhtUlhpNGlqbk8yXzI0cFBfS1RNNnA5ZEYtcDRnSkhEVlZiU3Z3VkhVSHJrcDVvcURhMTBSRGtnZU1RMFpNSUZ4QUY5Tk9xVmxXMTJieGJ0d3dWYzByRHdJT1RXTHk1dUdYOW8?oc=5"
-        },
-        {
-          "text": "冬は“睡眠の質”低下？ ぐっすり寝たい…寝る前の“快眠行動”は【なるほどッ！】（日テレNEWS NNN）",
-          "desc": "冬は“睡眠の質”低下？ ぐっすり寝たい…寝る前の“快眠行動”は【なるほどッ！】（日テレNEWS NNN）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DWFFDNXdEVFJmZDNUVnNkaFpnRmQ2RDhsUUs4bGtnUjVBekVIbU03ZjQ3YWh4SkR4dGJGQ1pGa204M0JfQjY0eTc0OG4xMWV4bUVyUzJvbDZfWU9YNXpjMjJHVklXNVRyWmNXeUR4U1ZWWTJhVWtHMzNNZFNaTms?oc=5"
         },
         {
           "text": "「第15回健康寿命をのばそう！アワード」",
@@ -125,7 +125,7 @@
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRLXRUalI2S3J3dVgtbU1kSldzdlZCR2F1NFByVlNpN3FYYk9CS2h6NnhTN0tPVkRJUExpMGRvQ1VWcnpzTTlwbnA4Uk9XQWdPaDhLMjFCQWg?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-01",
+      "lastFetchedAt": "2026-12-02",
       "source": "Google News"
     },
     {
@@ -139,19 +139,9 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwQVZjZW9Da1djeGdtTDJudjNjQnVNc2xkRS13YmVkSGtGWmZzMG1zUGI1MXMxRlR6Rzg0eC1GQzBsS2RpSzFDdzVWRU9uUER4VDM3bTI2eEg0eVRWRl9KVWN6dFR6bHd6b0dtczR4U21wcUxxR0JpcUxqa1FNLUE?oc=5"
         },
         {
-          "text": "飲酒運転は原則”懲戒免職”に 福岡県久留米市が処分基準を見直し 今年12月から",
-          "desc": "飲酒運転は原則”懲戒免職”に 福岡県久留米市が処分基準を見直し 今年12月から&nbsp;&nbsp;TBS NEWS DIG",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tQkZSdktwM0dKT1I2S1RFMXNNdWJQaUIxVWNFdXU0UGx0Y2ZIblREeWtjby0tRlp6Qk9qZU1GdE81cmZ1Sy0zN2dFLWc2UkRrVWd4VzFPUUFCQ1k4N2l1LWNnODFSOFk?oc=5"
-        },
-        {
-          "text": "「いつまで働き続けるのか」63歳ひとり暮らし、月3万円の年金受給で気づいた“働く意味” (ESSE-online)",
-          "desc": "「いつまで働き続けるのか」63歳ひとり暮らし、月3万円の年金受給で気づいた“働く意味” (ESSE-online)&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdnlkVUVISkQ0Q3ZuaGVpSkJpajV4a0d3LW5BWWIyR29IaDFCNEF0anRlUnJkSFJoa1MzZGhCQXNLcmVPYWJvUXQtbDdMTGFMODdwUDhkQTYta1ktajhwdmFxaFEyQkRCejJpOHdmdEtqLXFDcjNWQmpSbVMwMTU0Vjk4YVFiSlNsVk1NTElB?oc=5"
-        },
-        {
-          "text": "50代夫婦ふたり暮らしの「食卓に欠かせない」冷凍青果4つ。揚げナスはみそ汁に入れるとおいしい (ESSE-online)",
-          "desc": "50代夫婦ふたり暮らしの「食卓に欠かせない」冷凍青果4つ。揚げナスはみそ汁に入れるとおいしい (ESSE-online)&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkZ1T2hFYlVkNl9TSTF6ZUFEOHRRVXBkN1J3MUdBUXd1OFlIeTRnX3lsMkhoLUF6Q201SkRhYXlMSjBGWDZwbW15M3RheW4xUUxoYlA5TENrRHNjN0ZOOWxaR0ZSUUJnSERuMy04T3RsZk15dnU3QkF1VGR6d3pBdi1Fc3piLXBRVnNxTG9R?oc=5"
+          "text": "【ヤフコメで話題】「手取りが増えない現実と生活設計の工夫」「高齢期の家計管理や住まいの見直し」 - 老後の暮らしと手取り減少への対応策に注目",
+          "desc": "【ヤフコメで話題】「手取りが増えない現実と生活設計の工夫」「高齢期の家計管理や住まいの見直し」 - 老後の暮らしと手取り減少への対応策に注目&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03Rmh4LWV0QmF3eGJJZWdoWGFkbHYyYjIxQ2lmWGlFaGRwbmNLcWJkYVFxV0RpUXFubkZLaklzVVhtSlBQM0d4emhncDlTNW5aSHZCZm9NRUlVbFA3Slc2QWhxTEdyYVdjWkNwbzE1U2Zab0ZJMDI2M19ZY2o1ZlE?oc=5"
         },
         {
           "text": "マンション防災、在宅避難の備え促す 政府が住民向け指針初策定へ",
@@ -159,17 +149,27 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fWFAwTGFGTVQyYXBoQzhwMXg3QmQ0dFkyZHVrQml5dmE1NXgtZTR2cmV4azdsWE16andFQ3RDS2x2WlNBTkU4YkR6SHotUmlRZ3pkM1FERm5BcE5OTlJqQ1J0dVEyVTQxeWhTMg?oc=5"
         },
         {
-          "text": "「世界一の防災大国」へ 国の防災基本計画に防災を「国家戦略」として示す（テレビ朝日系（ANN））",
-          "desc": "「世界一の防災大国」へ 国の防災基本計画に防災を「国家戦略」として示す（テレビ朝日系（ANN））&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zNmFyUE5xN3hhT1lCZHdaY0dIVWZyY3dHVlN5RUlDWFVicVpiMjdqejBudElVWUZVRzRjQ29PcHRMS2ljUXltRXJoRUhHSW5vQi1sNjFZLVZsMGRFcm1iVUt4cUwyb21qMFpfc24xdVlFWkFhTWlUaHJYWGN1bDA?oc=5"
+          "text": "大規模災害に備えて 中学校で防災教室【愛媛】（eat愛媛朝日テレビ）",
+          "desc": "大規模災害に備えて 中学校で防災教室【愛媛】（eat愛媛朝日テレビ）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZLXFDc19HSVpGUEtKSDFaU0RMcW5CMTZ0VGpMTHkyajlPTUlwaGMwVjJMYllSTENYeVV2MGNleHpnMWJYTm8wVGhtRjRPSHZwcnN6ajhMWXl3eFg2UlJVaXE3OExRWDFyaEJ4SXFYd2duX2NKWm5RUUw0amRNbnc?oc=5"
         },
         {
-          "text": "記憶なき世代がつなぐ｢災害への備え｣ 被災地の小学生が“無印良品”と防災セットを開発 ｢家族の命を守るために｣ 西日本豪雨8年 広島",
-          "desc": "記憶なき世代がつなぐ｢災害への備え｣ 被災地の小学生が“無印良品”と防災セットを開発 ｢家族の命を守るために｣ 西日本豪雨8年 広島&nbsp;&nbsp;TBS NEWS DIG",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tcnR1REF6UzdmYjQ5S2N3MDY0cjlqRVh4Yl9HLU1qTUhKVDFhOFQ2bGdoQUZOVk5BNVVTd0p6VS1tTFluMUZiVm9aY043dm5LY3pPQmtWbG1TZUE1RlVn?oc=5"
+          "text": "防災講座「The 防災 in 南伊豆」 10回目の節目、80人が共助学ぶ（みんなの経済新聞ネットワーク）",
+          "desc": "防災講座「The 防災 in 南伊豆」 10回目の節目、80人が共助学ぶ（みんなの経済新聞ネットワーク）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iTElJYUotdkEtbXVnWHVwRGcyR1ZaV1RDdmtWWGptWGotcDg4d0NPTXQ2UklzZVJRVDhUY3U5WHdfelYweVdjNTBSa0RwTlFpakd6VERGOGY4R2dlUS1QN2xXYWxZbTF1dl9fN21vQlQ0NDRNZUo1ZGpHMEdYLUU?oc=5"
+        },
+        {
+          "text": "水と食料だけでは不十分？ 警視庁が公開した、災害時に役立つ備蓄品リスト これからの季節に備えておきたいものとは",
+          "desc": "水と食料だけでは不十分？ 警視庁が公開した、災害時に役立つ備蓄品リスト これからの季節に備えておきたいものとは&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vOVZlcGdzMWtSOUN4ZE5VNV91a082Z1l2d3hueERTb1Y4WTZxUGpzc2xrZnBIVzBBSDFKVF9RRHllRkVOVXl6Y3Q4V1lyQ3ZudDE1RVRnYi1reDd5NGJFRFV1LXVyVHVnSXd6M3h4SVhnMmtaajRqbTkyRHhwRlk?oc=5"
+        },
+        {
+          "text": "寒さ本番に冬の節約術 設定ひとつで光熱費おトクに 効果大は電気カーペット・お湯・電気ポット 効率よいエアコンの暖め方は",
+          "desc": "寒さ本番に冬の節約術 設定ひとつで光熱費おトクに 効果大は電気カーペット・お湯・電気ポット 効率よいエアコンの暖め方は&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RRk12X1pyYnhEUG9KbU5rRGc5bXhnU25vR2I1RExWQWJwdnNHblBNSDhzMkZMRzFwMFRaNDI5bTVEQjNWbjAzcTBTd1BYTS1aUjBpdnlmeDNfT19KOWpmTWNuQnFZQUlTb1llS2poWnBhaU9aTEhnaE1mRHlMQTA?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-01",
+      "lastFetchedAt": "2026-12-02",
       "source": "Google News"
     },
     {
@@ -178,24 +178,24 @@
       "title": "関係資産 — トレンド・体験",
       "items": [
         {
-          "text": "今週末(11月28日・29日)のおでかけにおすすめな関東のイベント10選を紹介！（ウォーカープラス）",
-          "desc": "今週末(11月28日・29日)のおでかけにおすすめな関東のイベント10選を紹介！（ウォーカープラス）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TVmE2REgwemJOQ3pDOVVMdVM4TS1rc0lKMHlYa1FNWFFydVd2MjVRRWRZN3hpcFlyNVhCcTIwbkNxRDFjV2d4aGlrdUptbWszMzdmR1gtZHROSVlPMzNjSGlIRDgtZnQ5bXRJMG5IVUZEU1RUNGdzTkx6ZGhpSVE?oc=5"
-        },
-        {
-          "text": "【東京のイベント】今週末(10月17日・18日)に行きたい！「三鷹の森フェスティバル2026」「HIGASHIYAMATO ALL FEST2026」など東京都内のお祭り＆フェスを紹介",
-          "desc": "【東京のイベント】今週末(10月17日・18日)に行きたい！「三鷹の森フェスティバル2026」「HIGASHIYAMATO ALL FEST2026」など東京都内のお祭り＆フェスを紹介&nbsp;&nbsp;ウォーカープラス",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oa0JhLVhuaVRHTXJYNE4zbWVVT3h0aHdvWGtuNmZSZnJyM0pvbDBVRmRYVzdlX3l0bHl2Mkoyd1djSi0zYzM1X09MT096dW9ZYWZGNTJn0gFbQVVfeXFMTk1ibjdHMXBnUkpRM3lVRWJyNVNqcU9ZWURzSW5mM3Bra0NyWEdoQURrYkljYVFlaEluc2luZXd2MFBLLU1iTTJCTkUtRlUzZ0JXZHNmSHZOYnhnMA?oc=5"
-        },
-        {
-          "text": "今週末(11月28日・29日)のおでかけにおすすめな北海道の屋内・屋外イベント10選を紹介！（ウォーカープラス）",
-          "desc": "今週末(11月28日・29日)のおでかけにおすすめな北海道の屋内・屋外イベント10選を紹介！（ウォーカープラス）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOXzhoMFBYNDZ6VjN3Skh5bDBFLWZHRTQ3a3Q4VzhXMVRLMUpMTV9uOThkQ2JqRXpoNm9VTDRCSVhMNFBQMXM4X2RiX2ZGWGVKcFpNc0NzUGxRVk5CUWZvY2dpblJqbzZNSk54RFVKX0htOXM5M2FmeG51cTBJT0k?oc=5"
+          "text": "今週末(12月5日・12月6日)のおでかけにおすすめな九州のイベント10選を紹介！（ウォーカープラス）",
+          "desc": "今週末(12月5日・12月6日)のおでかけにおすすめな九州のイベント10選を紹介！（ウォーカープラス）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xejF1Y2xsS3NnaHlCTG5KOGQza0stWjBKbXU4NThzVkY1T3dhRWMyWFNQal9pZTJZb29YcjdyM2V6ZUhRWmVCYnBYampLT05lSW81Y0RvRmNxZllTOWxZaXVlb0N5Nm9GNFV1QkszMUI5U0VsSjh1RDdmWXZ2c00?oc=5"
         },
         {
           "text": "画像2 / 7＞【九州のイベント】今週末は3連休！九州のおすすめ「おでかけスポット」を紹介！11月21日〜23日",
           "desc": "画像2 / 7＞【九州のイベント】今週末は3連休！九州のおすすめ「おでかけスポット」を紹介！11月21日〜23日&nbsp;&nbsp;ウォーカープラス",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56Rkl1VjdHRUJDVGtfaHNRUGprVU5reW5obFJDMnlKQmpibU1tLWxIWFpyWlh0Rm8zVzhCUGRvNGZUajJiSlEwWjRuNE1QZkpnY21Ld1JTNEtzQS1ZalptdW1QdjAyOGY1UDJBYV93?oc=5"
+        },
+        {
+          "text": "今週末(12月5日・12月6日)のおでかけにおすすめな東海のイベント10選を紹介！（ウォーカープラス）",
+          "desc": "今週末(12月5日・12月6日)のおでかけにおすすめな東海のイベント10選を紹介！（ウォーカープラス）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNREY3VzRKZi1NNV9yZXF3LVpiMTRFYW1iTGNILVYtMGFHZThzYnAzdWx3Zl9kd01scUg5YlUtWHNOVkhHWnJJTWdvbTJDQUh2WjNFLUlsS1hTOVpJa2JoMTZwam9rOWduMVVmQlJJQk9HM21Vc2RZSnBPdmFRTmZ2NGNVTzRiYS1KaURWeEpB?oc=5"
+        },
+        {
+          "text": "富山県で遊ぶなら！富山県の人気おでかけスポット5選",
+          "desc": "富山県で遊ぶなら！富山県の人気おでかけスポット5選&nbsp;&nbsp;ウォーカープラス",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fX0wxYlloSUV2N3p4Q1NHY0phR0RBNjZNZXZEWEc1TW4xZlRLRE1oY21YeHh0MFQ1UFNtbGVEYkVTUXRydnZXMWZPTkVNWTItdXBreXpR0gFbQVVfeXFMTTBJVi1GY1FvR0hHb09uVFlBSGh3dEtITXZ5SHl5MFc2Yjc1VDBIZU56OUVVdzhNZjRRZnJtZnZGeDZUSmtOYmx3dVJSa1hoYWNEYmdqRk9kUzZBOA?oc=5"
         },
         {
           "text": "【愛知のイベント】今週末は3連休！名古屋周辺のおすすめ「おでかけスポット」を紹介！11月21日〜23日",
@@ -213,7 +213,7 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTMHAwc1B2V1hjbnhBZjVzN2RhZnB0VUdDMTBJcG1qdFEtbzVYY3l1dm90V0VLTnpWcmJraTZ3Vkd5NmJRcUVMRzJnTmZibHVSV29kMGhR0gFbQVVfeXFMTXMyQXU5ek5QNmxsU3g4Tnh2dlFxOEgwVXg5cnNhUDNNSzVJdUc2RTJvSGh3cXlrYmJCQmN3RGFFYloyMXlCMmNpNWI5SHFESlhiRHNyYTlNQWdNdw?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-11-30",
+      "lastFetchedAt": "2026-12-02",
       "source": "Google News"
     },
     {
@@ -224,12 +224,7 @@
         {
           "text": "｢勤勉さ｣でも｢能力｣でもない…仕事ができない人に足りないもの \"企画のツボ\"を外す人が陥る｢スキル信仰｣の罠",
           "desc": "｢勤勉さ｣でも｢能力｣でもない…仕事ができない人に足りないもの \"企画のツボ\"を外す人が陥る｢スキル信仰｣の罠&nbsp;&nbsp;東洋経済オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jLTZSNHlXaGZsSW5xYTE0akYtMnd0WUlRRkxGNV9BVDhHbk51a0RDNGxpSFgyWG9YOGJSVjlCNkRYNHdXZEo3eW1KTkZpYS1YQVpXejlCQmtBVUU?oc=5"
-        },
-        {
-          "text": "【2026最新】AIツールのおすすめツールを徹底比較| SaaS／業務システムの比較・紹介| ITセレクト",
-          "desc": "【2026最新】AIツールのおすすめツールを徹底比較| SaaS／業務システムの比較・紹介| ITセレクト&nbsp;&nbsp;ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WempTZC1fU1E4SThZazdTLUN3NmZ5ZElzbFI5eDlNT0tYYXM0bUg3SWZRREVNWGgzYWtiRldETjUyMjVkRGFtV2FtZHhyTmpLYW5yOG93?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3UWdVTldPZ1MyS3B3WlFaTlJYYUswZHJCZW5oay0wUU9EZFBVVW9NYTVWVFNGd0xZNjE2MjZDaDVjMzA1dTRuYUNxbENDdnRFVHRNc2k1OWRiQ1k?oc=5"
         },
         {
           "text": "就活市場「厳選採用」化の兆候あり 企業は採るべき人材像を明確に",
@@ -237,12 +232,17 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wYjdEVzVsMDNrSUdVcDBldWRYSVFUUnpCbmRWaVBCSGptV2RGblNvQ25EaGR6cHVPNUJONGg4c0g0N3VKNXdhX3p4ZjVpdGhyWEFIcW5HZmN3NWhXdXZGV2dJM2RmM2J2QUNjRA?oc=5"
         },
         {
-          "text": "東邦ホールディングス[8129]：コーポレート・ガバナンスに関する報告書 2026/11/30 2026年11月30日(適時開示) ：日経会社情報DIGITAL",
-          "desc": "東邦ホールディングス[8129]：コーポレート・ガバナンスに関する報告書 2026/11/30 2026年11月30日(適時開示) ：日経会社情報DIGITAL&nbsp;&nbsp;日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsU1UwR1o5Tjh1WmJhSVJDUk1yU3g4LS1CZlA3dVFjeGs5ZlZDVmo2NGZTMTVsZGdab1dzejhBSmJKUHpwanAxaUo2RnlrQUN0aDAtQlFoYVhreWVhakFobnlkcVYybWIxVEE?oc=5"
+          "text": "明豊ファシリティワークス[1717]：コーポレート・ガバナンスに関する報告書 2026/11/27 2026年11月27日(適時開示) ：日経会社情報DIGITAL",
+          "desc": "明豊ファシリティワークス[1717]：コーポレート・ガバナンスに関する報告書 2026/11/27 2026年11月27日(適時開示) ：日経会社情報DIGITAL&nbsp;&nbsp;日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12SUJKUzZ6ckE3eE1jU3NKd3hzRjU2ZS10V0JlYTl4bDU2NzlBNkU4LTA4alVVc0hIRWRSNjI1YVVlNVNLaDlHMXZvX2lpZW5fUlFCZmltTnpyd1hOZlNTNjM3S2xtYkh3V0E?oc=5"
+        },
+        {
+          "text": "プリモグローバルホールディングス[367A]：コーポレート・ガバナンスに関する報告書 2026/11/27 2026年11月27日(適時開示) ：日経会社情報DIGITAL",
+          "desc": "プリモグローバルホールディングス[367A]：コーポレート・ガバナンスに関する報告書 2026/11/27 2026年11月27日(適時開示) ：日経会社情報DIGITAL&nbsp;&nbsp;日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95MUdGVThJQ1U1MW9wOVg2OE5yZUhGRHNWUEh6NGtyaGxuMUdZWE52em9DdnN6MFFmeXFJbUFYSXZJUl9Vb2c2LUN6eUVKTWplcW1GUlFYQ19WY25FeDZCQmhHdGxaWkdlVUE?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-01",
+      "lastFetchedAt": "2026-12-02",
       "source": "Google News"
     },
     {
