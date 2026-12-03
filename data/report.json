@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "summaries": [
     {
       "id": "finance",
@@ -7,14 +7,19 @@
       "title": "金融資産 — マーケット動向",
       "items": [
         {
-          "text": "大恐慌の翌年に生まれた｢投資の神様｣ウォーレン･バフェット氏が死去､96歳…慈善活動でも多くの功績 | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "｢投資の神様｣と称されたウォーレン･バフェット氏が96歳で逝去しました。",
-          "url": "https://toyokeizai.net/articles/-/966486?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "ウォーレン･バフェットが生前に｢繰り返し勧めていた投資先｣　現金の10％を短期国債に､残りの90％は… | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "ウォーレン・バフェットが「オマハの賢人」と呼ばれたのには理由がある。バフェットの会社、バークシャー・ハサウェイの株価は数十年にわたってS&amp;P500種株価指数のパフォーマンスを大きく上回った。その大き…",
+          "url": "https://toyokeizai.net/articles/-/966659?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "〈世界の成長センター〉ASEANの2027年4.8%成長を制約する｢4つの摩擦｣とは？ 変化に追いつかぬインフラと制度 | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "2027年も成長が期待されるASEAN。しかし､その道のりは地政学リスクやAI投資､若者の雇用､気候変動､そして金融デジタル化という\"摩擦\"に満ちています。これら成長のカギを握る課題にどう挑むべきか…",
-          "url": "https://toyokeizai.net/articles/-/966392?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "スティグリッツ教授が説く2027年の課題｢テック独占は格差を広げる､AI暴走への規制が急務だ｣ | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "AIバブルの崩壊は､世界経済に深刻な波紋を広げる恐れがある――ノーベル経済学賞のスティグリッツ教授が提言するのは､AI寡占や情報格差､雇用喪失から生じる社会的･経済的課題の本質的な解決策だ。",
+          "url": "https://toyokeizai.net/articles/-/966344?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        },
+        {
+          "text": "株式投資で｢資産2億円超｣｢年300万円の配当金｣を達成した投資家が明かす《成長する投資先》を見抜く5つのポイント | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "株価が2倍､3倍､さらには5倍や10倍に成長する\"いい会社\"は､実は誰もが知る有名企業にも存在します。28年の投資経験から導かれた､成長企業を見抜く｢5つのカテゴリー｣とは何か？　夢を現実に変える投…",
+          "url": "https://toyokeizai.net/articles/-/965112?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
           "text": "コラム：日銀はＦＲＢの利上げに追随し切れるか、師走の日米金融政策イベント＝植野大作氏",
@@ -27,19 +32,19 @@
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzTEFwUi1aTzZvVmZKbEhLbGN6OW5YZnNnZGJFbEtaLXBDMlZjRjcwYWxCZ3IwVERSbmM0QzRVMV9Ia3RqcUtjb1JwVWw?oc=5"
         },
         {
-          "text": "米国、物価上昇、成長・雇用堅調で金融引き締め「3拍子」そろう…12月の利上げ確率98％（中央日報日本語版）",
-          "desc": "米国、物価上昇、成長・雇用堅調で金融引き締め「3拍子」そろう…12月の利上げ確率98％（中央日報日本語版）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mOXltMWtQVWtSWkttZk9vLTdfMGJ2QXhLRVR5V2hTWFRNY0NfV2xCbVExLUZyXzNWaVFaaTY5b0RaLTRzcVNFQmljZGp3WGZMVVdTNV9DVVhIbUI4WXhwdTZ2bmVmc1c1amNESkNkTzR5UWxHVURnYno4QWlJUUE?oc=5"
-        },
-        {
           "text": "今買うべきは米国株、来年の金融政策は緩和的な可能性－モルガンS",
           "desc": "今買うべきは米国株、来年の金融政策は緩和的な可能性－モルガンS&nbsp;&nbsp;Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10aW1QNDBESFU3TzBSOVFtLWVZcm5uNjJ4SGJwcG81R3YyVUk2WmdQS0xhS25Wal8zc054THFRRUM5UXFhRHJ5dUdNTkhLQVpyMWhqN3EwVWRDUl8tSl8tVEI0Y21KR1NKWEtINTUtam5WcWRUSV9N?oc=5"
         },
         {
-          "text": "金融政策の具体的手法、日銀に委ねられるべき＝次回決定会合で官房長官",
-          "desc": "金融政策の具体的手法、日銀に委ねられるべき＝次回決定会合で官房長官&nbsp;&nbsp;Reuters",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTWZ4RlJ4dkZaRGU2RHZCNDZ1ZGVWYmRXa2Nha0FVNDN4S21Ba2RYZHlKOExDMDVzNXVsMUY0Ynl0UkhuaWpndkdvOFpBemxXNjNCX0FQQVFnbnhIVXZLcHB5LUpuR1BUWEQ3TzVBMHdkbmlCZ2U1Ri1SUmxsUklfME1GeDBmMk1VVVZkclVNUzQ?oc=5"
+          "text": "アングル：ドル160円上抜けで高まる介入警戒、7月高値接近なら「実弾」の観測 | ロイター",
+          "desc": "アングル：ドル160円上抜けで高まる介入警戒、7月高値接近なら「実弾」の観測 | ロイター&nbsp;&nbsp;Reuters",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12WDVucHJlNkQxWF84WHc4dkNuMDdLUlk5RnZrRGNncFJGOExvYnR5d1VTbXAyelpabG1qcVh1TDVrVU94dWNkSl9HNzZqX1YyZ2xRaW5KaWRydEhYZjlHSDExWHI2bVF5eGhncmZJcmU1ZUwyWFZ2UUVwY21vZw?oc=5"
+        },
+        {
+          "text": "円一時161円、3度目の円買い介入あるか 相場環境は変化も侮れぬ理由",
+          "desc": "円一時161円、3度目の円買い介入あるか 相場環境は変化も侮れぬ理由&nbsp;&nbsp;日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xY2RFb3F1SDdfOXlDMjdTanFVVU1DeTQzOEFCam1pcFd4OUROQlVKTktUMnVKTlVXUEtYSkd2ZE1KS2VTVjR2ekkxcEhRd2E3MTBCRXRabHU3ZVl2ZWNCNGU3TUh5dE51cUE3OA?oc=5"
         },
         {
           "text": "日銀「利上げ予告」も動かぬ円 160円占う投機、焦点は当局けん制",
@@ -47,17 +52,12 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12ZTNtblYxLW1Mc3V6UnAxS2NCbWE4dmRwVEM2enVHSjhpd3RMYlpic0pncVJWMkFpdFB0RTRmeFNDLXB4cDhldk1hQVBzYkRISmVPdXl4SDRRQVI5QzdrTnZkcU9wVV9fQ2pyTA?oc=5"
         },
         {
-          "text": "日銀為替市況 午後５時時点、１５９円６２～６３銭のドル高・円安",
-          "desc": "日銀為替市況 午後５時時点、１５９円６２～６３銭のドル高・円安&nbsp;&nbsp;株探",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NaF85RHN5QTFoU2c5bm40M05jQVhzVEhmalVxVzZIOFk0cWQ3czdQNUNpR3NrZnRpbDlvcVE5Tkp4ME9uc0toNWdZbWwzRndvTGZYVmpxNFhSdGo0ZGRIU3VR?oc=5"
-        },
-        {
-          "text": "コラム：投機筋の円買いでも崩れぬドル円、円安リスクは健在＝内田稔氏",
-          "desc": "コラム：投機筋の円買いでも崩れぬドル円、円安リスクは健在＝内田稔氏&nbsp;&nbsp;Reuters",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQjVjZTBSTlZSYW9wWHhTWE02NzBlX2NqMGthT3l1LVVqcThERkoxWHcweWZxbnpYOWhLemRjc0w1UF9nVElSclFFV0RkSzVicmYyWXBUeHhZT2ttQWRPSHlvXzJHN05ldEdzQUF5ajRGcGNLbW1BMXNqWEYwOUhZOVpobjgxMWJkWkIwV3ZR?oc=5"
+          "text": "円下落、4カ月ぶり161円台 協調介入前以来の安値水準に",
+          "desc": "円下落、4カ月ぶり161円台 協調介入前以来の安値水準に&nbsp;&nbsp;日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jTDJqQjcwcjlaV1N6ekhpUTdBaFAyazBDVi1ERGFiUjgtVlNtNl9sMklONGpUS0pTV3VNMkRuTjZCVHdlS0FYOFlnUkZVZmVhTHNDLWprRXFuVl9aV2V6ZGVmelRWOGdoYzU0cw?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-02",
+      "lastFetchedAt": "2026-12-03",
       "source": "東洋経済 / Google News"
     },
     {
@@ -66,42 +66,42 @@
       "title": "認知資産 — AI・テクノロジー・科学",
       "items": [
         {
-          "text": "MCPサーバがスキルも提供する「Skills over MCP」　ClaudeとClaude Codeで何ができる？",
-          "desc": "Anthropicは、「Claude」と「Claude Code」でMCPサーバの幾つかの新機能が利用できるようになったと発表した。発表されたのは、MCPサーバがスキルも提供できる「Skills over MCP」機能のパブリックβ版と、MCPサーバがより長時間のインタラクティブな作業を処理できる「Tasks」「Elicitation」機能の正式版などだ。",
-          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html"
+          "text": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
+          "desc": "OpenAIは常時稼働エージェント機能「dots」を「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/"
         },
         {
-          "text": "AIエージェントの利用量・コスト、IDまでを一元管理　「Kong Konnect」に6つの新機能",
-          "desc": "Kongは、API・AI接続管理プラットフォーム「Kong Konnect」のAI管理機能を拡充した。AIエージェントやMCPサーバなどが複雑に連携する環境において、アクセス権限や認証情報、AIの利用コスト、個々の処理の実行状況を一元的に管理できるようにする。",
-          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html"
+          "text": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ",
+          "desc": "安川電機は、両手を使った複雑な作業に対応する人協働型の双腕AIロボット「MOTOMAN NEXT-NHC10DE」の販売を開始した。計15軸の自由度や内蔵カメラ、新開発のトルクセンサーを備え、これまで人に依存してきた複雑作業の自動化を支援する。",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html"
         },
         {
-          "text": "NVIDIA「がんの新たな原因を解明する」オープンモデルを発表　「Nemotron 4」シリーズや同社初の意思決定モデルなども登場",
-          "desc": "NVIDIAは、微細な遺伝情報を捉え「がんの新たな原因を解明する」という医療・生物学分野向けのオープンモデル「CodonFM 5B」など新モデルを続々発表した。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/"
+          "text": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続　終了方針から一転、「Astra」も提供へ",
+          "desc": "OpenAIは、SpaceX傘下のAIコーディングツール「Grok Build」（旧Cursor）へのモデル提供を継続する新契約を締結したと発表した。8月に示した提供終了方針を撤回し、最上位モデル「Astra」を含む「GPT-6」ファミリーも提供する。新契約では、モデルや出力の利用に関する保護策を強化した。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/"
         },
         {
-          "text": "AWSからAIネイティブなオフィススイート　「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
-          "desc": "米Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しました。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/"
+          "text": "Gemini 4 Argon、早くも「サポート終了」　12月15日以降「Carbon」にリダイレクト",
+          "desc": "Googleは10月にリリースしたAIモデル「Gemini 4 Argon」のサポートを終了すると発表した。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682/"
         },
         {
-          "text": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
-          "desc": "Googleは、無料分析ツール「Google Search Console」の機能を拡充し、「AIモード」や「AI Overviews」など生成AI検索機能からのクリック数とクリック率（CTR）を世界で確認できるようにしたと発表した。また、検索の「優先するニュース提供元」とDiscoverの「フォロー」を「Favorites」に統合する。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/"
+          "text": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
+          "desc": "ルーマニアのブカレスト大学などに所属する研究者らが6月に発表した論文「Delegated Time Work: How Professionals Use Generative AI to Reshape Temporal Experience」は、生成AIを普段の仕事に使っている人たちの時間の使い方がどう変わり、浮いた時間が結局どうなっているのかを調べた研究報告だ。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/"
         },
         {
-          "text": "AWSからオープンモデル「Amazon Ergo」登場　ねらうは“中国の牙城”切り崩し？",
-          "desc": "米Amazon Web Services（AWS）は、米国ラスベガスで開催中の年次イベント「re:Invent 2026」で、オープンモデル「Amazon Ergo」を発表した。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003612/"
+          "text": "「Creo」と「Onshape」はどう進化する？　PTCが設計支援AI機能を拡充",
+          "desc": "PTCは、CADソリューション「Creo」と「Onshape」の新たなAI機能を発表した。技術文書の活用や予測型のモデリング支援、設計者と協働するAIエージェントの導入などを通じて、設計開発におけるAIの活用範囲を広げる。",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news012.html"
         },
         {
-          "text": "現場の3Dデータとデジタルツインをつなぎ、フィジカルAI導入へ",
-          "desc": "bestatは、アイ・ディー・クロスリンクと産業現場における3Dデータ活用の推進に向けた協業を開始した。現場の計測からデジタルツイン上での検証、最適化までを一貫して支援し、製造現場におけるフィジカルAIの導入を見据えた取り組みを進める。",
-          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news023.html"
+          "text": "6割超の本番AI、KPIを達成できていなかった　IDC調査",
+          "desc": "IDCによると、アジア太平洋地域で2025年に本番稼働したAIのうち、KPIの目標を達成したのは37％にとどまった。それでも組織の68％が導入または計画を進める領域がある。選ぶ方針次第で使えるベンダーもクラウドも決まり、後から変えにくいという領域とは。",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html"
         }
       ],
-      "lastFetchedAt": "2026-12-02",
+      "lastFetchedAt": "2026-12-03",
       "source": "ITmedia / TechCrunch / JAXA / 理研 / Google News"
     },
     {
@@ -120,12 +120,12 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aZ2tuaXA2NjJVaFdqczY1QTdQVUhtUlhpNGlqbk8yXzI0cFBfS1RNNnA5ZEYtcDRnSkhEVlZiU3Z3VkhVSHJrcDVvcURhMTBSRGtnZU1RMFpNSUZ4QUY5Tk9xVmxXMTJieGJ0d3dWYzByRHdJT1RXTHk1dUdYOW8?oc=5"
         },
         {
-          "text": "「第15回健康寿命をのばそう！アワード」",
-          "desc": "「第15回健康寿命をのばそう！アワード」&nbsp;&nbsp;厚生労働省",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRLXRUalI2S3J3dVgtbU1kSldzdlZCR2F1NFByVlNpN3FYYk9CS2h6NnhTN0tPVkRJUExpMGRvQ1VWcnpzTTlwbnA4Uk9XQWdPaDhLMjFCQWg?oc=5"
+          "text": "肌健康、血圧改善…六つの機能に甘さも3倍のトマト誕生 岐阜（毎日新聞）",
+          "desc": "肌健康、血圧改善…六つの機能に甘さも3倍のトマト誕生 岐阜（毎日新聞）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwaDBiTE1OSVlhQlREeEdRLXNvdGVDMEdjY0ZSbEVLU0EtaE9UY1BQU2lzZ0NBQVA0MkJpX0gtcDhnN1J4QzRJUWZuaGp5VVNUdmIyUTBnQ0w5ampyTERaalgweDlWVDN1ZnRncE9jYTI5VEhrTGVOSnNoUDBwczA?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-02",
+      "lastFetchedAt": "2026-12-03",
       "source": "Google News"
     },
     {
@@ -144,19 +144,19 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03Rmh4LWV0QmF3eGJJZWdoWGFkbHYyYjIxQ2lmWGlFaGRwbmNLcWJkYVFxV0RpUXFubkZLaklzVVhtSlBQM0d4emhncDlTNW5aSHZCZm9NRUlVbFA3Slc2QWhxTEdyYVdjWkNwbzE1U2Zab0ZJMDI2M19ZY2o1ZlE?oc=5"
         },
         {
+          "text": "55歳の住人女性が死亡…兵庫・明石市で住宅火災 女性と2人暮らしとみられる91歳母親もけが",
+          "desc": "55歳の住人女性が死亡…兵庫・明石市で住宅火災 女性と2人暮らしとみられる91歳母親もけが&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zZDlaUzhyMVlETnVhNlhlUGg0RjYwRDJtZEIwZ20zeHRZS0hjSVR4RlBkNy1PVnY1Wjg0ZGJHM2g0NW1aVllScnN3dE1ReEQ5X2dtVnpoX1YyVjdIcDljdjU0cUJxeC01ZXBvMEMwSjBqcGJaeEphN2J4Z2kyU00?oc=5"
+        },
+        {
           "text": "マンション防災、在宅避難の備え促す 政府が住民向け指針初策定へ",
           "desc": "マンション防災、在宅避難の備え促す 政府が住民向け指針初策定へ&nbsp;&nbsp;日本経済新聞",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fWFAwTGFGTVQyYXBoQzhwMXg3QmQ0dFkyZHVrQml5dmE1NXgtZTR2cmV4azdsWE16andFQ3RDS2x2WlNBTkU4YkR6SHotUmlRZ3pkM1FERm5BcE5OTlJqQ1J0dVEyVTQxeWhTMg?oc=5"
         },
         {
-          "text": "大規模災害に備えて 中学校で防災教室【愛媛】（eat愛媛朝日テレビ）",
-          "desc": "大規模災害に備えて 中学校で防災教室【愛媛】（eat愛媛朝日テレビ）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZLXFDc19HSVpGUEtKSDFaU0RMcW5CMTZ0VGpMTHkyajlPTUlwaGMwVjJMYllSTENYeVV2MGNleHpnMWJYTm8wVGhtRjRPSHZwcnN6ajhMWXl3eFg2UlJVaXE3OExRWDFyaEJ4SXFYd2duX2NKWm5RUUw0amRNbnc?oc=5"
-        },
-        {
-          "text": "防災講座「The 防災 in 南伊豆」 10回目の節目、80人が共助学ぶ（みんなの経済新聞ネットワーク）",
-          "desc": "防災講座「The 防災 in 南伊豆」 10回目の節目、80人が共助学ぶ（みんなの経済新聞ネットワーク）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iTElJYUotdkEtbXVnWHVwRGcyR1ZaV1RDdmtWWGptWGotcDg4d0NPTXQ2UklzZVJRVDhUY3U5WHdfelYweVdjNTBSa0RwTlFpakd6VERGOGY4R2dlUS1QN2xXYWxZbTF1dl9fN21vQlQ0NDRNZUo1ZGpHMEdYLUU?oc=5"
+          "text": "国難級の災害に備え「水は飲むだけじゃない!お腹も壊しがち!」防災アドバイザーが教える3日分の備蓄 【南海トラフ対策】",
+          "desc": "国難級の災害に備え「水は飲むだけじゃない!お腹も壊しがち!」防災アドバイザーが教える3日分の備蓄 【南海トラフ対策】&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjZ5NFhNZlpQa21LYTB2bGZURXppUUNXNTdXQlcxeXJtQVpiVnhYanJDSWlCTUVfVzVua0FMekY2RTQtT09fNjN2a3gyODVLRUh2Q1ZlWkcwcnRpLU1IM1dzTjRiVllzVUYyUE53SFpnbzBjTGhWdVRSdmdscFhUejZ2V3BSR3FER29TZEJR?oc=5"
         },
         {
           "text": "水と食料だけでは不十分？ 警視庁が公開した、災害時に役立つ備蓄品リスト これからの季節に備えておきたいものとは",
@@ -169,7 +169,7 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RRk12X1pyYnhEUG9KbU5rRGc5bXhnU25vR2I1RExWQWJwdnNHblBNSDhzMkZMRzFwMFRaNDI5bTVEQjNWbjAzcTBTd1BYTS1aUjBpdnlmeDNfT19KOWpmTWNuQnFZQUlTb1llS2poWnBhaU9aTEhnaE1mRHlMQTA?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-02",
+      "lastFetchedAt": "2026-12-03",
       "source": "Google News"
     },
     {
@@ -222,19 +222,9 @@
       "title": "仕事資産 — キャリア・副業",
       "items": [
         {
-          "text": "｢勤勉さ｣でも｢能力｣でもない…仕事ができない人に足りないもの \"企画のツボ\"を外す人が陥る｢スキル信仰｣の罠",
-          "desc": "｢勤勉さ｣でも｢能力｣でもない…仕事ができない人に足りないもの \"企画のツボ\"を外す人が陥る｢スキル信仰｣の罠&nbsp;&nbsp;東洋経済オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3UWdVTldPZ1MyS3B3WlFaTlJYYUswZHJCZW5oay0wUU9EZFBVVW9NYTVWVFNGd0xZNjE2MjZDaDVjMzA1dTRuYUNxbENDdnRFVHRNc2k1OWRiQ1k?oc=5"
-        },
-        {
           "text": "就活市場「厳選採用」化の兆候あり 企業は採るべき人材像を明確に",
           "desc": "就活市場「厳選採用」化の兆候あり 企業は採るべき人材像を明確に&nbsp;&nbsp;日本経済新聞",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wYjdEVzVsMDNrSUdVcDBldWRYSVFUUnpCbmRWaVBCSGptV2RGblNvQ25EaGR6cHVPNUJONGg4c0g0N3VKNXdhX3p4ZjVpdGhyWEFIcW5HZmN3NWhXdXZGV2dJM2RmM2J2QUNjRA?oc=5"
-        },
-        {
-          "text": "明豊ファシリティワークス[1717]：コーポレート・ガバナンスに関する報告書 2026/11/27 2026年11月27日(適時開示) ：日経会社情報DIGITAL",
-          "desc": "明豊ファシリティワークス[1717]：コーポレート・ガバナンスに関する報告書 2026/11/27 2026年11月27日(適時開示) ：日経会社情報DIGITAL&nbsp;&nbsp;日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12SUJKUzZ6ckE3eE1jU3NKd3hzRjU2ZS10V0JlYTl4bDU2NzlBNkU4LTA4alVVc0hIRWRSNjI1YVVlNVNLaDlHMXZvX2lpZW5fUlFCZmltTnpyd1hOZlNTNjM3S2xtYkh3V0E?oc=5"
         },
         {
           "text": "プリモグローバルホールディングス[367A]：コーポレート・ガバナンスに関する報告書 2026/11/27 2026年11月27日(適時開示) ：日経会社情報DIGITAL",
@@ -242,7 +232,7 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95MUdGVThJQ1U1MW9wOVg2OE5yZUhGRHNWUEh6NGtyaGxuMUdZWE52em9DdnN6MFFmeXFJbUFYSXZJUl9Vb2c2LUN6eUVKTWplcW1GUlFYQ19WY25FeDZCQmhHdGxaWkdlVUE?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-02",
+      "lastFetchedAt": "2026-12-03",
       "source": "Google News"
     },
     {
