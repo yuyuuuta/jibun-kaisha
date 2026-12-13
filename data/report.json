@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "summaries": [
     {
       "id": "finance",
@@ -7,14 +7,24 @@
       "title": "金融資産 — マーケット動向",
       "items": [
         {
-          "text": "防衛費70兆～80兆円を求める｢借金軍拡派｣の危うい論理､国家財政を弱め自衛隊をも疲弊させる｢総額ありき｣の弊害 | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "次期防衛力整備計画を巡り､防衛費増額の議論が過熱する中､財政規律を無視した｢借金軍拡｣が国民生活や日本の将来に深刻な影響を及ぼす危険性が浮き彫りになっています。果たして防衛の強化は額の多寡だけで判断…",
-          "url": "https://toyokeizai.net/articles/-/967220?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "セールスフォースの四半期売上高が1.8兆円に拡大 スラックは協業ツールから｢エージェントのインフラ｣へ | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "セールスフォースが12月2日、2026年8〜10月期の決算を発表。売上高は116億ドル（前年比13%増、約1.8兆円）で、四半期として初めて110億ドルを超えました。売上高、cRPO（今後12カ月以…",
+          "url": "https://toyokeizai.net/articles/-/966923?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "｢0.25％利上げ会見｣でトランプ大統領もうまくあしらった……FRBウォーシュ議長に｢復活の兆し｣が見えたと言える｢3つの理由｣ | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "アメリカFOMCの利上げ発表と､その後の市場の動揺。しかし筆者が注目したのはウォーシュFRB議長の会見と､そこから見える議長の自信でした。ウォーシュ議長は｢復活の兆し｣があると言います。その理由とは…",
-          "url": "https://toyokeizai.net/articles/-/967415?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "実態がわからなかった政府の補正予算を解明､元会計検査院長が明らかにした税金の無駄遣い | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "国の決算を厳しく監督し､その透明性向上に貢献した元会計検査院長･田中弥生氏。政府の説明では見えなかった補正予算の実態や租税特別措置の課題を､徹底調査で次々と明らかにしました。",
+          "url": "https://toyokeizai.net/articles/-/967102?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        },
+        {
+          "text": "バフェットは〈投資の初心者と同じ〉であるのにたまたま勝てた…その弱点は来る｢投資の死｣の時代に負ける理由となる | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "伝説的投資家ウォーレン･バフェットの成功の裏には｢タイミング｣と｢スキーム｣が密接に絡み合っていました。しかし､その勝利は意図されたものではなく､時代の波や偶然､適応力によって紡がれたもの。果たして…",
+          "url": "https://toyokeizai.net/articles/-/967454?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        },
+        {
+          "text": "米中接近で浮き彫りになった｢大国日本｣という幻想､冷戦構造からの脱却ができない日本はアメリカのお荷物になった | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "2026年APEC首脳会議が深圳で開催されるも､日中関係改善への期待は裏切られ､日本は国際社会で孤立を深める結果に。経済ランキングでも低下が続き､国内外の評価の乖離が広がる日本。変化する世界で､今後…",
+          "url": "https://toyokeizai.net/articles/-/967231?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
           "text": "米ＦＯＭＣ（26年12月）－市場予想通り、政策金利を引き上げ。27年の政策金利見通しを大幅に上方修正",
@@ -27,19 +37,14 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rY2NrNVlLdDk2T0IxNmtFYUprWC1kNUd2NjVuRWliZEZCUDRla2dBMzkxbk5EeFQ2Y0FLaVFVYWMzNkFJYmZRVmJva0wxYThzdktkSlVyWEpkaTJhMlNzbnNMNEZIU0N4bThqdA?oc=5"
         },
         {
+          "text": "「雇用なき成長」が金融政策を狂わせる？ FRBを悩ませる「AIのジレンマ」",
+          "desc": "「雇用なき成長」が金融政策を狂わせる？ FRBを悩ませる「AIのジレンマ」&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jWUlRNWQ0YnRHM0pNMEtjT3V2Vjhxb1hwbkhPRjZieE9KUHpvODZIdGZSaHZoSUZFbndZRHlYYV95Q2FWNGJ2bWJ0clYyMEUxVkE4eDdXdjg4aDh5elMxX2ExSGE3dTY0ZmRhY21jWW9LeHhmOVdJWi1TR2tvSHM?oc=5"
+        },
+        {
           "text": "2027年「日米の金利」を専門家8人が大予測！日銀とFRBの利上げ回数、長期金利の水準は？",
           "desc": "2027年「日米の金利」を専門家8人が大予測！日銀とFRBの利上げ回数、長期金利の水準は？&nbsp;&nbsp;ダイヤモンド・オンライン",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93T1NKMnVZS0ZyVUhIejhSa0hmVEF1V2FpbGI5cU9tWllCOEtZYUFWYUlZUUNQMkZWV1JteXF6QkktLUtoVWcxaG9XbXI?oc=5"
-        },
-        {
-          "text": "香港金融管理局も金利引き上げ、米ＦＲＢに追随",
-          "desc": "香港金融管理局も金利引き上げ、米ＦＲＢに追随&nbsp;&nbsp;Reuters",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RdmlFQTFtTk1QZWpOTm1IUi1jdGU1VzdQaTNWc2Qtam5iSUlDWE50bUx2eUwxWDBibEpiWGx6Ulg3UkJXd1ZxSEdhWmZmb1hnaXgyb0RoVmcxbFRySzlGNHdvejhBdHU4UlhpZWNqa2JVQndVN0JEVTNtMWlYQQ?oc=5"
-        },
-        {
-          "text": "米FRBが今年2回目の利上げ、ビットコインは5万ドル回復──2つのデータが示す本格反発の条件【エックスウィン】",
-          "desc": "米FRBが今年2回目の利上げ、ビットコインは5万ドル回復──2つのデータが示す本格反発の条件【エックスウィン】&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PVmFuOXZrZkUtdURGU01WbGtwRG9fQVZ0NXQ2Mk1vWlUxSk9VTDBYRVp0LWxkLTNZQmtORzI0WE9uRnRKOG43VS15MXRKUFRLcE5IV0hVQm5pZjljcnJ4cVZ5Qzg5bmJXVE8yWDhENUZldHVKTEdOQ3RzcVVIQVE?oc=5"
         },
         {
           "text": "【27年の米国経済】「2％台前半」成長で小幅減速、最大リスクは「AI投資失速」が招く株安・個人消費冷え込み",
@@ -47,17 +52,12 @@
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41dV80ZWhXR184U09SMHF5REVEZ2pXMmlNR19YT0FNaTlVbG12TkFyZnhRWU16d2piLWxqZWlGbjUyQm43X2xaNlFEREs?oc=5"
         },
         {
-          "text": "【社説】ウォーシュFRB議長に政治的圧力 | WSJ PickUp",
-          "desc": "【社説】ウォーシュFRB議長に政治的圧力 | WSJ PickUp&nbsp;&nbsp;ダイヤモンド・オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01dmNKNFl3ZzZORTl4N1JwQzNpRnNlVl9YLWxrVkdpM1p0c2t0X3lEeDBockNwc1BFMGFHb0plVGZfRS1xMHVfYnZ0WEM?oc=5"
-        },
-        {
-          "text": "FX・為替相場の注目指標や予想を解説 - 12月9日(水)■『米ドル、日本円、ユーロの方向性』と『米国の金融政策の発表及びウォーシュFRB議長の記者会見(今回はSEPの発表もあり)』、そして『米国の国債利回りの動向(米国の長期金利)』に注目！",
-          "desc": "FX・為替相場の注目指標や予想を解説 - 12月9日(水)■『米ドル、日本円、ユーロの方向性』と『米国の金融政策の発表及びウォーシュFRB議長の記者会見(今回はSEPの発表もあり)』、そして『米国の国債利回りの動向(米国の長期金利)』に注目！&nbsp;&nbsp;ザイFX！",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtZjdBaHRNZDI0Y3k2WHowb2w3cE9vS2x2dUM1cFptSkFET2E3ZkhXcnNjWjBvQWZZdUZGNnhRRE5hYW1YX0FoSlhzTGNDV2g1VVE?oc=5"
+          "text": "FRBの利上げが揺さぶるAI関連株 資金調達コスト増が投資の重石に（TBS CROSS DIG with Bloomberg）",
+          "desc": "FRBの利上げが揺さぶるAI関連株 資金調達コスト増が投資の重石に（TBS CROSS DIG with Bloomberg）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnk5V0lRTnJSbVJBNTNSTlRGNzc4WFVZOGc3LUtqTVBDdXhvUkhLZmpDektHdmRFUEpPaDRqc3k3VUF4V3NIdFJ3dXJRS3NDTkZ4eTBsUW1lcXRzTGlTZGozQTJiakMwTmkwR0MtX2lQSzRxSTkyZmFvWFNEelBvM3JxQ2VPLW1X?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-12",
+      "lastFetchedAt": "2026-12-13",
       "source": "東洋経済 / Google News"
     },
     {
@@ -65,6 +65,11 @@
       "icon": "🧠",
       "title": "認知資産 — AI・テクノロジー・科学",
       "items": [
+        {
+          "text": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+          "desc": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/"
+        },
         {
           "text": "OpenAI、「GPT",
           "desc": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。",
@@ -94,14 +99,9 @@
           "text": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
           "desc": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。",
           "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/"
-        },
-        {
-          "text": "AI活用で浮いた時間、休憩・余暇に回らず　85％が別の仕事に　デンマーク2.5万人対象、2025年の調査",
-          "desc": "米シカゴ大学とデンマークのコペンハーゲン大学に所属する研究者らが2025年5月に発表した論文「Still Waters, Rapid Currents: Early Labor Market Transformation Under Generative AI」は、生成AIの普及が労働者の賃金や労働時間、業務内容に与える影響を検証した研究報告だ。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/"
         }
       ],
-      "lastFetchedAt": "2026-12-12",
+      "lastFetchedAt": "2026-12-13",
       "source": "ITmedia / TechCrunch / JAXA / 理研 / Google News"
     },
     {
@@ -130,14 +130,14 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VbEJiWjlTck1zemhUa3lYNGRQc2FBbUYzbTVjYzJHS0V2Y29oVW0zNGJNWTJTTDRlVUZzVkVwNU96Xzh0YUlONWtHZ1dNX29WekpPNDFyRzhVUU12QXA2YjRqMU56cGRuajlpdWNuN0NMZnhfcTBPaXc5WUl3c2s?oc=5"
         },
         {
-          "text": "ヘルスケアアプリ、広告表現で「基本的考え方」（健康産業速報）",
-          "desc": "ヘルスケアアプリ、広告表現で「基本的考え方」（健康産業速報）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MRmJneDFwSWtaaGxKbkl5UEhFRUI0bERQeWRpWmlUNTRKekhiR0EteWFVRkRqTEFvd2l6STNiOFE4UDZWdGpxRjFVUDVzNjlIcW56Mkk4Smt4a25oMWNzeWtzUml0ZVNORHNlRG81MnBIX3ZaN2NRdnU2VWpkWkE?oc=5"
-        },
-        {
           "text": "「心の病の留学生は入れるな」で、私たちは守られるのか 馬喰町駅事件が突きつけた見えない壁（西多昌規） - エキスパート",
           "desc": "「心の病の留学生は入れるな」で、私たちは守られるのか 馬喰町駅事件が突きつけた見えない壁（西多昌規） - エキスパート&nbsp;&nbsp;Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa2V1TzBxOGRfOHQxRHJsVjBtakFwX3ozMHR2V0FHbGNxREJuYnNNbjZkUWI4SFhzQlh0bXZxYTNJUUJYU1FPeDB1aEUwNFBjbm1XS1NKWmhjVTBZdXBrN2htN0NZUlo1RVo1clVNalFvWjE1NjQtZVVzbWVTNGN3ZHNqS2o2MFo5?oc=5"
+        },
+        {
+          "text": "ヘルスケアアプリ、広告表現で「基本的考え方」（健康産業速報）",
+          "desc": "ヘルスケアアプリ、広告表現で「基本的考え方」（健康産業速報）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MRmJneDFwSWtaaGxKbkl5UEhFRUI0bERQeWRpWmlUNTRKekhiR0EteWFVRkRqTEFvd2l6STNiOFE4UDZWdGpxRjFVUDVzNjlIcW56Mkk4Smt4a25oMWNzeWtzUml0ZVNORHNlRG81MnBIX3ZaN2NRdnU2VWpkWkE?oc=5"
         },
         {
           "text": "認知症は食事で予防できるもの？ 魚はやっぱりいいの？ 鍵は「地中海食」？（dancyu）",
@@ -145,7 +145,7 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BbWVQMk5JRDZrM0w4SnNUNEQxMWN1RnYtZmRNVmE0UzlJeEVMYWpKVFVXT0hMa1BqNUtXYUNtd3hfaGF3b3I2MmZoTGJOS3gzZzFTU2w5NEJibmJZaC02Y3FIcWhpWG5DdlZkQlktTlEtQ2pXLXo1Y293RTBiMEE?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-12",
+      "lastFetchedAt": "2026-12-13",
       "source": "Google News"
     },
     {
@@ -153,6 +153,16 @@
       "icon": "🏡",
       "title": "生活資産 — 生活・社会",
       "items": [
+        {
+          "text": "60代女性が見直した“当たり前の順番”とは……暮らしが変わる5つの法則の1つ目に「挑戦するから自信がついてくる」（LIMO）",
+          "desc": "60代女性が見直した“当たり前の順番”とは……暮らしが変わる5つの法則の1つ目に「挑戦するから自信がついてくる」（LIMO）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSTRkTlN0MVRXSkVRWk1tb1hvS0h6WWU2ZjFuQ0N6eUR5ZlMtTTNUUGNoVTdWTmNtQ3dTOFBwY1JpYXlJREE3dkk4a1o3S0p2ekFUS2daNFl6VjNRM3FTT3VZYnVET0xrbUZ4a0tYREJmc3VGSDBnS3BaQ2g2U0g5aXZjallPeVJQdzFMajdR?oc=5"
+        },
+        {
+          "text": "三角コーナーは手放し、ソファも置かない。77歳・団地ひとり暮らしの「毎日が快適になった」見直し術（ESSE-online）",
+          "desc": "三角コーナーは手放し、ソファも置かない。77歳・団地ひとり暮らしの「毎日が快適になった」見直し術（ESSE-online）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wdWhnUzdxckZpWHA3cElfc0REbDZ1LUtWOWhyeXNpYUtpM18xZFRrSGdZVGtUaWF1M1o5VXVObjNLVEtIRlRWX1d1QW5QejZpYWxSUXRORE1pV1JydUZHUFUxdlMxX0t4azhKZVJyeDZIdU8tdkRLZlNHb3FXN0k?oc=5"
+        },
         {
           "text": "60代から始める、もの選び。「あったら便利」は買わない！イケアやダイソーを上手に使う暮らし方（ESSE-online）",
           "desc": "60代から始める、もの選び。「あったら便利」は買わない！イケアやダイソーを上手に使う暮らし方（ESSE-online）&nbsp;&nbsp;Yahoo!ニュース",
@@ -164,32 +174,22 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVFFQTklGVWxUU09CSzVsakRQbjlIcHpuc0RjTWl0WENOQVZYNVhoZDg4clZreXJrcDBQWnduTUdHZkszVDVmQ2hMY2ZqRmEwMTlsT0JQeXJFXzlSVlhRZ3M3UlFyaVd4SmxGck8ydWE3UVVNQ3VsTlEzU0tpRFJoX3RPX2NtQmxGRFRxX2tn?oc=5"
         },
         {
-          "text": "暮らし「苦しくなった」5割超 7割の人が挙げた理由は 静岡（毎日新聞）",
-          "desc": "暮らし「苦しくなった」5割超 7割の人が挙げた理由は 静岡（毎日新聞）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JYmhtUDc0ZmRQQnZoMDZvcFJPOVRQcFg4S0VMelN2N1VMWTNIbDFMdVVwRWVmM0E5YlkyVUh1ZklZN0RiZElGak9MaHFSUlF4ZEg2OUZOeVR4eXpGbzlSRWhWNGdtMzdpdnlVR1hNYlRDdlRwQjBaM0tDTTVHUjg?oc=5"
-        },
-        {
           "text": "60代ひとり暮らしがやめたこと。収納ケースは増やさず、「5つの箱」にまとめて片付けがラクに (ESSE-online)",
           "desc": "60代ひとり暮らしがやめたこと。収納ケースは増やさず、「5つの箱」にまとめて片付けがラクに (ESSE-online)&nbsp;&nbsp;Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa2dMbk9UajdvQ3htazl5Um5ad1RnSmoxaFAxd3RZRzJtRnQtdWNxNEpnSWQ0YXZ1VTdTWm91dVlSa08tYVM2MmpCTGlWZzFDVktyc0JWTEpHZUsxYm9xZi10VHNOdnk2VjhZdTdoMVVWNVhxRXd4QzgyNWVDMi1RYXVuWXJnbE93STNXMVRn?oc=5"
         },
         {
-          "text": "沖縄電力・総合防災訓練 大規模災害に備え復旧手順を確認 沖縄",
-          "desc": "沖縄電力・総合防災訓練 大規模災害に備え復旧手順を確認 沖縄&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wbmpqbGRRNjhJQ1drX2JVM2g2aE00RWNaT1lkQl9aTmtZMklrM1FYckh5WlVZelJYam5rQzZXdlFtWXZnR08yTWQ4aDdtem9xakM2Qk9RNGlHTERjN1laVllVWUthN2Y1dy1JR1gwR180dGRyOFl1RnVsc1drdGM?oc=5"
+          "text": "なぜ新型ボルボ「EX30 クロスカントリー」は日常の暮らしにちょうどいい？ 後輪駆動モデルに見つけた北欧らしい魅力",
+          "desc": "なぜ新型ボルボ「EX30 クロスカントリー」は日常の暮らしにちょうどいい？ 後輪駆動モデルに見つけた北欧らしい魅力&nbsp;&nbsp;carview!",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTXlrSWtGbFIxWjY2ZU1RUEdKdE9MWHROMW5rMkhwckdVeTVycDA1R0pwOFpJMFB2Z081bWR6UVJUVGRXdlVoVWZOdVkzSm9jUm9BN19VWlZDYTJaYURZS2lXZVNIN1g0TVBsc1JlMGo4TVZBNmhKdW5nMTU5d2JYWlNhNmVEUER2?oc=5"
         },
         {
           "text": "国難級の災害に備え「水は飲むだけじゃない！お腹も壊しがち！」防災アドバイザーが教える3日分の備蓄【南海トラフ対策】",
           "desc": "国難級の災害に備え「水は飲むだけじゃない！お腹も壊しがち！」防災アドバイザーが教える3日分の備蓄【南海トラフ対策】&nbsp;&nbsp;日テレNEWS NNN",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pakc1M2JJWEJUYXhCenJ2X0dJRllpSkxGWHRzS0dYNThsRWhHM3RRX2JBR0tQX0Q3RTZSN0o4bmU5YWh2X3M3Vk5JblhHYW9OajdqeEItQ0lmOG5xa1ZkOVFSZW10b2FCaVlxaUpoQ0wzR3c3M1Z0UGR4SQ?oc=5"
-        },
-        {
-          "text": "災害時の避難所運営について学ぶ 青森県藤崎町で「防災セミナー」 町民たちが有事の際に備えて防災意識を高める",
-          "desc": "災害時の避難所運営について学ぶ 青森県藤崎町で「防災セミナー」 町民たちが有事の際に備えて防災意識を高める&nbsp;&nbsp;TBS NEWS DIG",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlcXdJRnBNZHd4dy1lNDNNczF4cXFmdzEwRkR3aGtoYkdUQmxOWG92WVE2UlNLeThJbnBLNFl3TXdxZGswOWM1dV9hRGczWEZabVc5bXItOA?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-12",
+      "lastFetchedAt": "2026-12-13",
       "source": "Google News"
     },
     {
@@ -208,9 +208,9 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TcEVuYWt2a1hFd1Yzc0tNWEtEUGw3ZGdzdWhUeURSYmU1bWNGV2gyX3NCMjhRbEUtaU40ZGRKZURvd1JqWFJ2czdXUDJLMkNmOXktTDZR0gFbQVVfeXFMTUpWU01JT3U5NWFJZnN0eTA5Q0dzemk4TE5vTms0WHU4cFBQUmNRc2RBbHNEam52UlQweUUyOVMzVVM3aWhCZ04xd29jaER1T2w2OWMyQlBMOVE3QQ?oc=5"
         },
         {
-          "text": "【今週末イベント】屋外で楽しめる関東の12月12日・13日のおすすめイベント10選（ウォーカープラス）",
-          "desc": "【今週末イベント】屋外で楽しめる関東の12月12日・13日のおすすめイベント10選（ウォーカープラス）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pMUhqNGxSWGlnY0Y0U0FXU01TejMwWk55OXpjdGhBNWl6LThhQ09JaFFrcE5aTVdXY0R6QTdJYm5EMUlpTnczTlQtNThCOWd0U2kyZ2RSOFdwbV85VmM4YUdtRVo4MUZyRFhNLWgtY1B4ak90cHdnYlJ6UjBRYms?oc=5"
+          "text": "【編集部が選ぶ】東京都内で今週末(12月12日・13日)のおすすめイベント10選（ウォーカープラス）",
+          "desc": "【編集部が選ぶ】東京都内で今週末(12月12日・13日)のおすすめイベント10選（ウォーカープラス）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nTS1mVFJKVFZ0OXVuREl5WUdEYWgzRnFDNGI2ZnR0QlJBd091ekdVTkh1ZFhDenhxWW84NmlBanlCb2hSUVBsUHdOekQweFB1M3puQ3FMR0loRUMtTVA0UUVDaTU0VnFia2lmdmdRbEV4TzRRM1gxLUxNRVNrRjA?oc=5"
         },
         {
           "text": "【東京のイベント】今週末(10月17日・18日)に行きたい！「三鷹の森フェスティバル2026」「HIGASHIYAMATO ALL FEST2026」など東京都内のお祭り＆フェスを紹介",
@@ -218,22 +218,22 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oa0JhLVhuaVRHTXJYNE4zbWVVT3h0aHdvWGtuNmZSZnJyM0pvbDBVRmRYVzdlX3l0bHl2Mkoyd1djSi0zYzM1X09MT096dW9ZYWZGNTJn0gFbQVVfeXFMTk1ibjdHMXBnUkpRM3lVRWJyNVNqcU9ZWURzSW5mM3Bra0NyWEdoQURrYkljYVFlaEluc2luZXd2MFBLLU1iTTJCTkUtRlUzZ0JXZHNmSHZOYnhnMA?oc=5"
         },
         {
+          "text": "【今週末イベント】屋外で楽しめる関東の12月12日・13日のおすすめイベント10選（ウォーカープラス）",
+          "desc": "【今週末イベント】屋外で楽しめる関東の12月12日・13日のおすすめイベント10選（ウォーカープラス）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pMUhqNGxSWGlnY0Y0U0FXU01TejMwWk55OXpjdGhBNWl6LThhQ09JaFFrcE5aTVdXY0R6QTdJYm5EMUlpTnczTlQtNThCOWd0U2kyZ2RSOFdwbV85VmM4YUdtRVo4MUZyRFhNLWgtY1B4ak90cHdnYlJ6UjBRYms?oc=5"
+        },
+        {
           "text": "＜画像2 / 10＞今週末(12月12日・12月13日)のおでかけにおすすめな関東のイベント10選を紹介！",
           "desc": "＜画像2 / 10＞今週末(12月12日・12月13日)のおでかけにおすすめな関東のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUS0tNGFSY29yY28wS0tKSEYydkVlTGVKeFBOc0ZMN0NDamRsQm82M3JPNE1CTktWc2laNGtadm1DczBWUlEyTmkzczI0dlVpMEhzbWg0eEVSeE1UMmtnbGJwMkZDNVIwWGd5Zi1xQVhCSHRUZzQtMVA3bjJSNElPeDByX0VXLW5BRlczTm84UFdoVU5zRlJyc3diaS1KVjlnLXhxQUlYSVhBU0VBRUZBS2ctcmR4N3d4SDJmVVJLbkNVY1RualF5WEIxVE5PeWtpOGNBVXVLNmthNDBhWUNmd1B1RWZwRVJ1?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FVjA2Y2swdDY1dTZhU0FCZHd2WDRETzl1VEdIdkFMS204bTc4bnFLZzhROXhOd0VJVGQyTXREd3cwR042STdtZGxnMzh6U0gzbU5Pc0VjVlBQSnN2SFlSTHhZNlhTY01DeHJCZndB?oc=5"
         },
         {
-          "text": "【大阪のイベント】今週末は3連休！大阪周辺のおすすめ「おでかけスポット」を紹介！11月21日〜23日",
-          "desc": "【大阪のイベント】今週末は3連休！大阪周辺のおすすめ「おでかけスポット」を紹介！11月21日〜23日&nbsp;&nbsp;ウォーカープラス",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCN3pKdHU1RXh4VjR5TEFSbE1XU05iRDRVU1dtaVJKXzVRRUMzanN3dDhnR21LbzlxcVBDbFVvOUVheWloUF93dm5aVG9QMV9uVl8wMEtB0gFbQVVfeXFMTWRLeXdCOTQ3cFFRaFA1bFJQTmlhcTl2bmt4am1QbkhKSFBrd3ZjZFVVWHBjcEt1aXZkZC1pd0UyUkFWdE9abWtOc1NyeVlJM196RWtPcnJMZFVfZw?oc=5"
-        },
-        {
-          "text": "【千葉のイベント】今週末(10月17日・18日)に行きたい！「松戸神社神幸祭」「2026八千代どーんと祭」など千葉県のお祭り＆フェス",
-          "desc": "【千葉のイベント】今週末(10月17日・18日)に行きたい！「松戸神社神幸祭」「2026八千代どーんと祭」など千葉県のお祭り＆フェス&nbsp;&nbsp;ウォーカープラス",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03ZzlHRi1vaXBVeDhFNW9wWjFJMWRoWkxpX1dNWXBweVVXaUMtTnZtYVJ2TzdXWXF0Wjh1dnFHaEpCMW9QWlJPb3B3WVhPd1VqSFRPSkRn0gFbQVVfeXFMTWtOb1NtQXpZR1E1dmJvUUpvblE1XzhoMkZEMW5rT1FFajI0cV9nRWtSU2dOSXlhZmVTSi04VGc3QjN2Z3lZUkpjbWpPWGdSaDRJcmlDb0UwQkF5bw?oc=5"
+          "text": "今週末(12月12日・12月13日)のおでかけにおすすめな北海道のイベント10選を紹介！（ウォーカープラス）",
+          "desc": "今週末(12月12日・12月13日)のおでかけにおすすめな北海道のイベント10選を紹介！（ウォーカープラス）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXemtDQnkxYTJkdmh1em1mcXNMYXJGcXpsdjZWOHhrd1l2M3FhU1JSWXpLNEE0R09qN2hVMko0bGFfUGpKWlBTYVo2eGVwSDJOalVOSW1OOHl0dmxBZVV6eEJHQ3FNYXZQa3kyLXR3cElGODhUcVViUW5iT2ozcm8?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-11",
+      "lastFetchedAt": "2026-12-13",
       "source": "Google News"
     },
     {
@@ -252,9 +252,19 @@
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtOGFvM29xbUxvTGFWU0NIa1FTTjExY1RvNXlTTkU4Z3lWWFVkZWl6WDhEazRnMVlTLVBuN3hnV1JEUmNEY3dpU3R3bmVtWG8tQ2FsQnY4ZE5WVWhiNkVFTndLQVJIdDBJNHpsMVhzZjRfZw?oc=5"
         },
         {
+          "text": "加速するフリーランスの正社員回帰、「戦略」か「やむを得ず」か…生成ＡＩが変えた「求められるスキル」（読売新聞オンライン）",
+          "desc": "加速するフリーランスの正社員回帰、「戦略」か「やむを得ず」か…生成ＡＩが変えた「求められるスキル」（読売新聞オンライン）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOanU1dVcwemhIem5KbEJKd0FPQWVIRGpvQXdDaENwZGpPeDQtY1NLNDV3VUY5a1h0amN1S1MyNTFqcHUwU1EyZkE1WmlNUnJQajZGR3JhQWd2VThvbFNDX0NqS1EwRW56ZkVyV1lrd0x6V2s2bWpYLXVFS2hSQkNUS1dDaldOYWRT?oc=5"
+        },
+        {
           "text": "6割が「AIに仕事が奪われる」一方「業務外学習はしない」 自腹で何円まで払える？",
           "desc": "6割が「AIに仕事が奪われる」一方「業務外学習はしない」 自腹で何円まで払える？&nbsp;&nbsp;ITmedia",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBETXRnT21ZcDBodWRGLWZUX09VUjlSZFlraHRGX3NvX2paY1dHUHF6YWZ2WWhzUWpNaGhrOTRaeUtWUWdqTTdMVC1xb1JZMjJMaVB3Z0RGU3dLNVdLblhPelRUVXA5RTRVVG9lSTlDUUVTQQ?oc=5"
+        },
+        {
+          "text": "ナガイレーベン[7447]：コーポレート・ガバナンスに関する報告書 2026/12/10 2026年12月10日(適時開示) ：日経会社情報DIGITAL",
+          "desc": "ナガイレーベン[7447]：コーポレート・ガバナンスに関する報告書 2026/12/10 2026年12月10日(適時開示) ：日経会社情報DIGITAL&nbsp;&nbsp;日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGFDdldBQjVTZmJtZTdaZC0xQ2FuaExwY0w5TVl6S1lJT1VsTUFZa1FieEh4SVdfcllWd0RXT0F0bjB4YTAtMG1VUkNrcVJqZTdicjVfaEt4WVE0ZzFyeVpzMExRUkVxQjRwajFGaTBzTUwtUGxCRHJ3eW9fdzN0U1Y5RVZMbmRfZ3pQZVFqdEFiVXBBSVMxaHRPMjlfWEprM2U1enJ6VFY2ZlBSVHNQU3NLdkFoSDgySmN2bEVGbm5tZlY2SjhpMExFWGI?oc=5"
         },
         {
           "text": "独自のペーパーテストから「ＳＰＩ」方式に 静岡県の鈴木知事が県職員採用試験の見直しを発表（静岡朝日テレビ）",
@@ -262,12 +272,12 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KeEtmM0RuZ2wwbzg4a2ZTUzdaVDJGdGpYNUUtejAxWEtwakdPdmtXV093ZnNOZjdOOVBpX0hwM2t1MExZSFRybWdCaXFuTmFBczJxekxlbExaRVRwMXJOWlBWelpETlh6MkR3bFpkNFVIRjNVZVp0UUVnaWh4RkE?oc=5"
         },
         {
-          "text": "ナガイレーベン[7447]：コーポレート・ガバナンスに関する報告書 2026/12/10 2026年12月10日(適時開示) ：日経会社情報DIGITAL",
-          "desc": "ナガイレーベン[7447]：コーポレート・ガバナンスに関する報告書 2026/12/10 2026年12月10日(適時開示) ：日経会社情報DIGITAL&nbsp;&nbsp;日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGFDdldBQjVTZmJtZTdaZC0xQ2FuaExwY0w5TVl6S1lJT1VsTUFZa1FieEh4SVdfcllWd0RXT0F0bjB4YTAtMG1VUkNrcVJqZTdicjVfaEt4WVE0ZzFyeVpzMExRUkVxQjRwajFGaTBzTUwtUGxCRHJ3eW9fdzN0U1Y5RVZMbmRfZ3pQZVFqdEFiVXBBSVMxaHRPMjlfWEprM2U1enJ6VFY2ZlBSVHNQU3NLdkFoSDgySmN2bEVGbm5tZlY2SjhpMExFWGI?oc=5"
+          "text": "女性活躍から広がる組織の変革～創業150年・大日本印刷の挑戦～",
+          "desc": "女性活躍から広がる組織の変革～創業150年・大日本印刷の挑戦～&nbsp;&nbsp;ダイヤモンド・オンライン",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9MWTdfQm1qakV5ekl2QzNWb0NMWVlBcndOWlVwTHZUTGxhemFYN3hWUUloWGd2U0hIWDRfVnpaNFJkTHdCbTl1Sk5qNDI?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-12",
+      "lastFetchedAt": "2026-12-13",
       "source": "Google News"
     },
     {
