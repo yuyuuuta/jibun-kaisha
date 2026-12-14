@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "summaries": [
     {
       "id": "finance",
@@ -7,24 +7,29 @@
       "title": "金融資産 — マーケット動向",
       "items": [
         {
-          "text": "セールスフォースの四半期売上高が1.8兆円に拡大 スラックは協業ツールから｢エージェントのインフラ｣へ | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "セールスフォースが12月2日、2026年8〜10月期の決算を発表。売上高は116億ドル（前年比13%増、約1.8兆円）で、四半期として初めて110億ドルを超えました。売上高、cRPO（今後12カ月以…",
-          "url": "https://toyokeizai.net/articles/-/966923?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "エヌビディア四半期報告書に埋め込まれた｢マテリアル･ウィークネス（重大な不備）｣という名の時限爆弾の破壊力 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "四半期報告書には｢重大な不備｣が明記された。経営陣刷新や監査法人の判断が今後の命運を握る中､この世界的企業の未来を左右する要素とは何なのでしょうか。",
+          "url": "https://toyokeizai.net/articles/-/967462?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "実態がわからなかった政府の補正予算を解明､元会計検査院長が明らかにした税金の無駄遣い | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "国の決算を厳しく監督し､その透明性向上に貢献した元会計検査院長･田中弥生氏。政府の説明では見えなかった補正予算の実態や租税特別措置の課題を､徹底調査で次々と明らかにしました。",
-          "url": "https://toyokeizai.net/articles/-/967102?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "AIが自らを進化させる｢再帰的自己改善（RSI）｣は､人類にどのような恩恵と脅威をもたらすのか | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "AIが自らを進化させる｢再帰的自己改善（RSI）｣は､私たち人類にどのような恩恵と脅威をもたらすのでしょうか。",
+          "url": "https://toyokeizai.net/articles/-/967086?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "バフェットは〈投資の初心者と同じ〉であるのにたまたま勝てた…その弱点は来る｢投資の死｣の時代に負ける理由となる | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "伝説的投資家ウォーレン･バフェットの成功の裏には｢タイミング｣と｢スキーム｣が密接に絡み合っていました。しかし､その勝利は意図されたものではなく､時代の波や偶然､適応力によって紡がれたもの。果たして…",
-          "url": "https://toyokeizai.net/articles/-/967454?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "〈EU日本車締め出し〉中国の過剰生産にたまらず､きれい事を捨てた…巻き添え日本がくらう二重のダメージと打つべき手 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "EUが推進する産業加速化法（IAA）は､電気自動車の優遇措置を域内生産に限定する厳格な保護主義的政策として注目を集めています。中国の過剰生産能力への対抗が主目的ながら､日本を含む同盟国にも大きな影響…",
+          "url": "https://toyokeizai.net/articles/-/967403?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "米中接近で浮き彫りになった｢大国日本｣という幻想､冷戦構造からの脱却ができない日本はアメリカのお荷物になった | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "2026年APEC首脳会議が深圳で開催されるも､日中関係改善への期待は裏切られ､日本は国際社会で孤立を深める結果に。経済ランキングでも低下が続き､国内外の評価の乖離が広がる日本。変化する世界で､今後…",
-          "url": "https://toyokeizai.net/articles/-/967231?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "習近平の反腐敗運動にまさかのBMI低下効果…｢接待消滅｣で家族の体重まで減った中国お役人スリム化のリアル | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "2012年に始まった中国の大規模な反腐敗運動。その予想外の副産物として｢中国の官僚が痩せた｣という驚きの現象が発覚しました。なぜ政策が体重に影響したのか？データが示す現実と､中国社会の闇の深さに迫り…",
+          "url": "https://toyokeizai.net/articles/-/967389?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        },
+        {
+          "text": "好況スペイン｢右傾化｣の裏に住宅･インフラ危機…経済成長は好調でも高まり続ける国民の不満 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "近年絶賛されたスペイン経済の中で､左派政権はなぜ敗北したのでしょうか。",
+          "url": "https://toyokeizai.net/articles/-/967338?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
           "text": "米ＦＯＭＣ（26年12月）－市場予想通り、政策金利を引き上げ。27年の政策金利見通しを大幅に上方修正",
@@ -37,9 +42,9 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rY2NrNVlLdDk2T0IxNmtFYUprWC1kNUd2NjVuRWliZEZCUDRla2dBMzkxbk5EeFQ2Y0FLaVFVYWMzNkFJYmZRVmJva0wxYThzdktkSlVyWEpkaTJhMlNzbnNMNEZIU0N4bThqdA?oc=5"
         },
         {
-          "text": "「雇用なき成長」が金融政策を狂わせる？ FRBを悩ませる「AIのジレンマ」",
-          "desc": "「雇用なき成長」が金融政策を狂わせる？ FRBを悩ませる「AIのジレンマ」&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jWUlRNWQ0YnRHM0pNMEtjT3V2Vjhxb1hwbkhPRjZieE9KUHpvODZIdGZSaHZoSUZFbndZRHlYYV95Q2FWNGJ2bWJ0clYyMEUxVkE4eDdXdjg4aDh5elMxX2ExSGE3dTY0ZmRhY21jWW9LeHhmOVdJWi1TR2tvSHM?oc=5"
+          "text": "米国は2027年に2〜3回利上げの見通し、借り入れや資産運用にどう備える",
+          "desc": "米国は2027年に2〜3回利上げの見通し、借り入れや資産運用にどう備える&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xbEVzTnNEQVVyVEt1M2R0MDFUNFhmaGltdmh0Q0s5MHZzN09mbE13NExQYno4Umk1RkZOWXV3NThVNGtucHVLM3VNbVpGazZuRlFJM3NCTmlHMDNrdVczYW1NR2tPVk1qMFN2OUtyS1VGc3poMVF4MXNiNW5ZZ2M?oc=5"
         },
         {
           "text": "2027年「日米の金利」を専門家8人が大予測！日銀とFRBの利上げ回数、長期金利の水準は？",
@@ -47,17 +52,12 @@
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93T1NKMnVZS0ZyVUhIejhSa0hmVEF1V2FpbGI5cU9tWllCOEtZYUFWYUlZUUNQMkZWV1JteXF6QkktLUtoVWcxaG9XbXI?oc=5"
         },
         {
-          "text": "【27年の米国経済】「2％台前半」成長で小幅減速、最大リスクは「AI投資失速」が招く株安・個人消費冷え込み",
-          "desc": "【27年の米国経済】「2％台前半」成長で小幅減速、最大リスクは「AI投資失速」が招く株安・個人消費冷え込み&nbsp;&nbsp;ダイヤモンド・オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41dV80ZWhXR184U09SMHF5REVEZ2pXMmlNR19YT0FNaTlVbG12TkFyZnhRWU16d2piLWxqZWlGbjUyQm43X2xaNlFEREs?oc=5"
-        },
-        {
-          "text": "FRBの利上げが揺さぶるAI関連株 資金調達コスト増が投資の重石に（TBS CROSS DIG with Bloomberg）",
-          "desc": "FRBの利上げが揺さぶるAI関連株 資金調達コスト増が投資の重石に（TBS CROSS DIG with Bloomberg）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnk5V0lRTnJSbVJBNTNSTlRGNzc4WFVZOGc3LUtqTVBDdXhvUkhLZmpDektHdmRFUEpPaDRqc3k3VUF4V3NIdFJ3dXJRS3NDTkZ4eTBsUW1lcXRzTGlTZGozQTJiakMwTmkwR0MtX2lQSzRxSTkyZmFvWFNEelBvM3JxQ2VPLW1X?oc=5"
+          "text": "香港金融管理局も金利引き上げ、米ＦＲＢに追随",
+          "desc": "香港金融管理局も金利引き上げ、米ＦＲＢに追随&nbsp;&nbsp;Reuters",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RdmlFQTFtTk1QZWpOTm1IUi1jdGU1VzdQaTNWc2Qtam5iSUlDWE50bUx2eUwxWDBibEpiWGx6Ulg3UkJXd1ZxSEdhWmZmb1hnaXgyb0RoVmcxbFRySzlGNHdvejhBdHU4UlhpZWNqa2JVQndVN0JEVTNtMWlYQQ?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-13",
+      "lastFetchedAt": "2026-12-14",
       "source": "東洋経済 / Google News"
     },
     {
@@ -65,6 +65,31 @@
       "icon": "🧠",
       "title": "認知資産 — AI・テクノロジー・科学",
       "items": [
+        {
+          "text": "OpenAI、「リーマン予想」や「abc予想」の証明を主張　AIが生成した論文原稿12本を公開",
+          "desc": "OpenAIは、GitHubの「openai/math」リポジトリを更新し、「拡張リーマン予想」や「abc予想」「シャヌエル予想」などを証明したとする論文原稿12本と、Leanによる形式化資料を追加した。未公開の社内AIモデルが「算術的テンソル幾何」などを用いて生成したもので、同社は完成論文ではなく生の研究データと位置付けている。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/"
+        },
+        {
+          "text": "Anthropic、Claudeユーザー49万人にAIでインタビュー　最多要望は「より安全なAI」",
+          "desc": "Anthropicは、180カ国のClaudeユーザー約49万人を対象にした大規模AIインタビュー調査の結果を公開した。Anthropicに望むことでは、北米や欧州、東アジアで「より安全なAI」が最多だった一方、アフリカや中南米では料金引き下げなどアクセスの改善が首位となった。開発速度や労働代替への期待にも地域差が見られた",
+          "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/"
+        },
+        {
+          "text": "AVEVAが産業用AIビジョンを発表、自動車やデータセンター4分野への参入強化",
+          "desc": "AVEVAは事業戦略と産業用AIビジョンを発表した。データ基盤CONNECTを軸に、BASFのプラント自律運転などの事例を紹介。日本市場では2027年に向け、食品やデータセンターなど新規4領域への注力を進める。",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news027.html"
+        },
+        {
+          "text": "経産省「日本の競争力を決める」――5年後、10年後の“差”を生むものとは",
+          "desc": "AI時代、日本の競争力をどう伸ばせばよいのか。経産省の担当者が「5年、10年後の競争力を決める」「競争力の大きな差になる」と語ったものとは。",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/14/news017.html"
+        },
+        {
+          "text": "【12月第2週のAIニュース】Gemini agent法人展開など実務直結のAI更新まとめ",
+          "desc": "2026年12月第2週は、複数ツールを横断して業務を代行するGoogle Cloudの「Gemini agent」が展開を開始した他、チームで共同操作できるCursorのクラウドエージェントなどが登場した。日本語対応した「Sheets canvas」や管理コンソールの新仕様を含め、情シスやIT担当者が押さえるべきニュースをピックアップ。重要度順に要点を整理する。",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/14/2000003958/"
+        },
         {
           "text": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
           "desc": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
@@ -74,34 +99,9 @@
           "text": "OpenAI、「GPT",
           "desc": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。",
           "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/"
-        },
-        {
-          "text": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
-          "desc": "成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/"
-        },
-        {
-          "text": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
-          "desc": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。",
-          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html"
-        },
-        {
-          "text": "日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業",
-          "desc": "",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/"
-        },
-        {
-          "text": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
-          "desc": "TOPPANは、システムのライフサイクル全体を支援するAI活用セキュリティ対策ソリューションを提供開始した。開発時の脆弱性診断から運用監視、インシデント対応まで5つのメニューを展開する。",
-          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html"
-        },
-        {
-          "text": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
-          "desc": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/"
         }
       ],
-      "lastFetchedAt": "2026-12-13",
+      "lastFetchedAt": "2026-12-14",
       "source": "ITmedia / TechCrunch / JAXA / 理研 / Google News"
     },
     {
@@ -109,11 +109,6 @@
       "icon": "💪",
       "title": "健康資産 — 健康トピック",
       "items": [
-        {
-          "text": "寝る時1時間に30回も止まる呼吸 部長が始めた睡眠時無呼吸の治療",
-          "desc": "寝る時1時間に30回も止まる呼吸 部長が始めた睡眠時無呼吸の治療&nbsp;&nbsp;朝日新聞",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90bjlPTW1JSVRiTExLSGpOR2pKZGY4cXdDekZQVG9jV1VFUkF0aUVEdjM2bzFMT2hpOU5XRlpwVkx1ZnpKT25DVVhfT0U4Q29uY0FyZ1JvLWNWaWU5WkgyQzBENmR1Ykk?oc=5"
-        },
         {
           "text": "寝ても疲れが取れないのは「隠れ鼻づまり」が原因!? 耳鼻科医も推奨する“痛くない鼻うがい”で睡眠の質を改善へ【有働由美子の健康案内人！】（テレビ朝日系（ANN））",
           "desc": "寝ても疲れが取れないのは「隠れ鼻づまり」が原因!? 耳鼻科医も推奨する“痛くない鼻うがい”で睡眠の質を改善へ【有働由美子の健康案内人！】（テレビ朝日系（ANN））&nbsp;&nbsp;Yahoo!ニュース",
@@ -145,7 +140,7 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BbWVQMk5JRDZrM0w4SnNUNEQxMWN1RnYtZmRNVmE0UzlJeEVMYWpKVFVXT0hMa1BqNUtXYUNtd3hfaGF3b3I2MmZoTGJOS3gzZzFTU2w5NEJibmJZaC02Y3FIcWhpWG5DdlZkQlktTlEtQ2pXLXo1Y293RTBiMEE?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-13",
+      "lastFetchedAt": "2026-12-14",
       "source": "Google News"
     },
     {
@@ -156,7 +151,7 @@
         {
           "text": "60代女性が見直した“当たり前の順番”とは……暮らしが変わる5つの法則の1つ目に「挑戦するから自信がついてくる」（LIMO）",
           "desc": "60代女性が見直した“当たり前の順番”とは……暮らしが変わる5つの法則の1つ目に「挑戦するから自信がついてくる」（LIMO）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSTRkTlN0MVRXSkVRWk1tb1hvS0h6WWU2ZjFuQ0N6eUR5ZlMtTTNUUGNoVTdWTmNtQ3dTOFBwY1JpYXlJREE3dkk4a1o3S0p2ekFUS2daNFl6VjNRM3FTT3VZYnVET0xrbUZ4a0tYREJmc3VGSDBnS3BaQ2g2U0g5aXZjallPeVJQdzFMajdR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80d045UGxWVDBjWFJ0Z3JJNXVYNmZYbDhmYnh4bmwxbFJtUXk4UTNncDlUMGpCRGhwdEMzQnJpZ0laZE9EOEtOOGtxUFhHM3p3LUg3MVhNQVRSUWdPZm1hU291bUJXNm5kV1AtUGJla0txRHZ5cFVwTkF6dlpZYlU?oc=5"
         },
         {
           "text": "三角コーナーは手放し、ソファも置かない。77歳・団地ひとり暮らしの「毎日が快適になった」見直し術（ESSE-online）",
@@ -169,27 +164,27 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvQlpCbTVaNmNTWTlWSlFLOTZJZ2VIalFuRzFHbnd0dXF0LWdkQzNXR1F5TnNBYUhxdWFfdEpRSkdNRkc0SWhPa1h0VDJHeHhoVktrUGZ1bmstdjZGbnRMZ0NOSFkteEhPU0F4WEp6TUJxemVBSEJXeU1lYXluTWc?oc=5"
         },
         {
-          "text": "団地夫婦ふたり暮らし、「やめてよかった習慣」3つ。食材ロスが減り、家計もラクに (ESSE-online)",
-          "desc": "団地夫婦ふたり暮らし、「やめてよかった習慣」3つ。食材ロスが減り、家計もラクに (ESSE-online)&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVFFQTklGVWxUU09CSzVsakRQbjlIcHpuc0RjTWl0WENOQVZYNVhoZDg4clZreXJrcDBQWnduTUdHZkszVDVmQ2hMY2ZqRmEwMTlsT0JQeXJFXzlSVlhRZ3M3UlFyaVd4SmxGck8ydWE3UVVNQ3VsTlEzU0tpRFJoX3RPX2NtQmxGRFRxX2tn?oc=5"
-        },
-        {
           "text": "60代ひとり暮らしがやめたこと。収納ケースは増やさず、「5つの箱」にまとめて片付けがラクに (ESSE-online)",
           "desc": "60代ひとり暮らしがやめたこと。収納ケースは増やさず、「5つの箱」にまとめて片付けがラクに (ESSE-online)&nbsp;&nbsp;Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa2dMbk9UajdvQ3htazl5Um5ad1RnSmoxaFAxd3RZRzJtRnQtdWNxNEpnSWQ0YXZ1VTdTWm91dVlSa08tYVM2MmpCTGlWZzFDVktyc0JWTEpHZUsxYm9xZi10VHNOdnk2VjhZdTdoMVVWNVhxRXd4QzgyNWVDMi1RYXVuWXJnbE93STNXMVRn?oc=5"
         },
         {
-          "text": "なぜ新型ボルボ「EX30 クロスカントリー」は日常の暮らしにちょうどいい？ 後輪駆動モデルに見つけた北欧らしい魅力",
-          "desc": "なぜ新型ボルボ「EX30 クロスカントリー」は日常の暮らしにちょうどいい？ 後輪駆動モデルに見つけた北欧らしい魅力&nbsp;&nbsp;carview!",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTXlrSWtGbFIxWjY2ZU1RUEdKdE9MWHROMW5rMkhwckdVeTVycDA1R0pwOFpJMFB2Z081bWR6UVJUVGRXdlVoVWZOdVkzSm9jUm9BN19VWlZDYTJaYURZS2lXZVNIN1g0TVBsc1JlMGo4TVZBNmhKdW5nMTU5d2JYWlNhNmVEUER2?oc=5"
+          "text": "ニュースの時間「防災庁＝災害の備えや対応の司令塔」|中学受験情報 朝日みつかるナビ",
+          "desc": "ニュースの時間「防災庁＝災害の備えや対応の司令塔」|中学受験情報 朝日みつかるナビ&nbsp;&nbsp;朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0ydWxtRW12aGdCSFV4MU9hbnlralJsZTRwQ0dTd0NudEtyanJyMWpJSG5NR2w1anJZSkZRZHRrc2k2eVlCQUM4ZzlFbG1aWThDUXpsdnRURXFKcTdGcWkteUFVTDBmREk?oc=5"
         },
         {
-          "text": "国難級の災害に備え「水は飲むだけじゃない！お腹も壊しがち！」防災アドバイザーが教える3日分の備蓄【南海トラフ対策】",
-          "desc": "国難級の災害に備え「水は飲むだけじゃない！お腹も壊しがち！」防災アドバイザーが教える3日分の備蓄【南海トラフ対策】&nbsp;&nbsp;日テレNEWS NNN",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pakc1M2JJWEJUYXhCenJ2X0dJRllpSkxGWHRzS0dYNThsRWhHM3RRX2JBR0tQX0Q3RTZSN0o4bmU5YWh2X3M3Vk5JblhHYW9OajdqeEItQ0lmOG5xa1ZkOVFSZW10b2FCaVlxaUpoQ0wzR3c3M1Z0UGR4SQ?oc=5"
+          "text": "えひめ総決算2026⑧「防災編」熊本地震と豪雨災害の教訓をどう生かす 必要な備えは",
+          "desc": "えひめ総決算2026⑧「防災編」熊本地震と豪雨災害の教訓をどう生かす 必要な備えは&nbsp;&nbsp;日テレNEWS NNN",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWFVsaEk4RmpxNGZrWkx1Q3ZQSko0YndQTExiYzdRaVBCWEUzcEhoRy1GWVBjcnpfczdFclZCN254aWFhMVd4cExVRnlaMGVuSUJHTUh0SmFoX2djN3dpVWpzWHVZcjdxR0FHNG9wMy1rQlpOUU1hMXhfSXVWZUZfTHBaVWxNd28?oc=5"
+        },
+        {
+          "text": "沖縄電力・総合防災訓練 大規模災害に備え復旧手順を確認 沖縄",
+          "desc": "沖縄電力・総合防災訓練 大規模災害に備え復旧手順を確認 沖縄&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wbmpqbGRRNjhJQ1drX2JVM2g2aE00RWNaT1lkQl9aTmtZMklrM1FYckh5WlVZelJYam5rQzZXdlFtWXZnR08yTWQ4aDdtem9xakM2Qk9RNGlHTERjN1laVllVWUthN2Y1dy1JR1gwR180dGRyOFl1RnVsc1drdGM?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-13",
+      "lastFetchedAt": "2026-12-14",
       "source": "Google News"
     },
     {
@@ -247,14 +242,19 @@
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRUVBRmdJWjBkOFZpOGxDNkJWdU9SNjhBM2lFOC1XdUY1M3hBdExwQmpxc0VsSi1EaUE5Y3ByWk56TmxTeml6Q1o3dkFkb0QySFJqYjVNVmFLRlMzOEozSFFPSXZqQXdoZEF1ZkRCQTNpUQ?oc=5"
         },
         {
+          "text": "加速するフリーランスの正社員回帰、「戦略」か「やむを得ず」か…生成ＡＩが変えた「求められるスキル」（読売新聞オンライン）",
+          "desc": "加速するフリーランスの正社員回帰、「戦略」か「やむを得ず」か…生成ＡＩが変えた「求められるスキル」（読売新聞オンライン）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOanU1dVcwemhIem5KbEJKd0FPQWVIRGpvQXdDaENwZGpPeDQtY1NLNDV3VUY5a1h0amN1S1MyNTFqcHUwU1EyZkE1WmlNUnJQajZGR3JhQWd2VThvbFNDX0NqS1EwRW56ZkVyV1lrd0x6V2s2bWpYLXVFS2hSQkNUS1dDaldOYWRT?oc=5"
+        },
+        {
           "text": "【2026年】AI資格のおすすめ5選！ 難易度・勉強時間とスクール・通信講座を比較",
           "desc": "【2026年】AI資格のおすすめ5選！ 難易度・勉強時間とスクール・通信講座を比較&nbsp;&nbsp;ダイヤモンド・オンライン",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtOGFvM29xbUxvTGFWU0NIa1FTTjExY1RvNXlTTkU4Z3lWWFVkZWl6WDhEazRnMVlTLVBuN3hnV1JEUmNEY3dpU3R3bmVtWG8tQ2FsQnY4ZE5WVWhiNkVFTndLQVJIdDBJNHpsMVhzZjRfZw?oc=5"
         },
         {
-          "text": "加速するフリーランスの正社員回帰、「戦略」か「やむを得ず」か…生成ＡＩが変えた「求められるスキル」（読売新聞オンライン）",
-          "desc": "加速するフリーランスの正社員回帰、「戦略」か「やむを得ず」か…生成ＡＩが変えた「求められるスキル」（読売新聞オンライン）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOanU1dVcwemhIem5KbEJKd0FPQWVIRGpvQXdDaENwZGpPeDQtY1NLNDV3VUY5a1h0amN1S1MyNTFqcHUwU1EyZkE1WmlNUnJQajZGR3JhQWd2VThvbFNDX0NqS1EwRW56ZkVyV1lrd0x6V2s2bWpYLXVFS2hSQkNUS1dDaldOYWRT?oc=5"
+          "text": "米国で爆誕、年収3000万円の新職種「FDM」 仕組みがつくれるマーケター",
+          "desc": "米国で爆誕、年収3000万円の新職種「FDM」 仕組みがつくれるマーケター&nbsp;&nbsp;日経クロストレンド",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40Zm9wX1FrT3hxY0hVdDVOOTktdEZHaFV4QUFMdHNmVkY1QmxJTHRwanZYeFp5VEJLUU9LMFZsSG9ycG5MUjhiSE5JZWJIbEx5UGJyLUNONW9iVkpmZUtEcklGTlIzQQ?oc=5"
         },
         {
           "text": "6割が「AIに仕事が奪われる」一方「業務外学習はしない」 自腹で何円まで払える？",
@@ -262,22 +262,17 @@
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBETXRnT21ZcDBodWRGLWZUX09VUjlSZFlraHRGX3NvX2paY1dHUHF6YWZ2WWhzUWpNaGhrOTRaeUtWUWdqTTdMVC1xb1JZMjJMaVB3Z0RGU3dLNVdLblhPelRUVXA5RTRVVG9lSTlDUUVTQQ?oc=5"
         },
         {
-          "text": "ナガイレーベン[7447]：コーポレート・ガバナンスに関する報告書 2026/12/10 2026年12月10日(適時開示) ：日経会社情報DIGITAL",
-          "desc": "ナガイレーベン[7447]：コーポレート・ガバナンスに関する報告書 2026/12/10 2026年12月10日(適時開示) ：日経会社情報DIGITAL&nbsp;&nbsp;日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGFDdldBQjVTZmJtZTdaZC0xQ2FuaExwY0w5TVl6S1lJT1VsTUFZa1FieEh4SVdfcllWd0RXT0F0bjB4YTAtMG1VUkNrcVJqZTdicjVfaEt4WVE0ZzFyeVpzMExRUkVxQjRwajFGaTBzTUwtUGxCRHJ3eW9fdzN0U1Y5RVZMbmRfZ3pQZVFqdEFiVXBBSVMxaHRPMjlfWEprM2U1enJ6VFY2ZlBSVHNQU3NLdkFoSDgySmN2bEVGbm5tZlY2SjhpMExFWGI?oc=5"
+          "text": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
+          "desc": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析&nbsp;&nbsp;ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tRDRESVJKaktlaWxtZHVZYzV3Nk1kT1VIRmtrY3BOdXh4YVRESXRZRFdYdlJieERqX2RFYkFiQklVRnpub2Y4cTRuUGFpdFVoY25rZGNqZVB5VDlJckpkeDk2UlJTcktMMlE?oc=5"
         },
         {
-          "text": "独自のペーパーテストから「ＳＰＩ」方式に 静岡県の鈴木知事が県職員採用試験の見直しを発表（静岡朝日テレビ）",
-          "desc": "独自のペーパーテストから「ＳＰＩ」方式に 静岡県の鈴木知事が県職員採用試験の見直しを発表（静岡朝日テレビ）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KeEtmM0RuZ2wwbzg4a2ZTUzdaVDJGdGpYNUUtejAxWEtwakdPdmtXV093ZnNOZjdOOVBpX0hwM2t1MExZSFRybWdCaXFuTmFBczJxekxlbExaRVRwMXJOWlBWelpETlh6MkR3bFpkNFVIRjNVZVp0UUVnaWh4RkE?oc=5"
-        },
-        {
-          "text": "女性活躍から広がる組織の変革～創業150年・大日本印刷の挑戦～",
-          "desc": "女性活躍から広がる組織の変革～創業150年・大日本印刷の挑戦～&nbsp;&nbsp;ダイヤモンド・オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9MWTdfQm1qakV5ekl2QzNWb0NMWVlBcndOWlVwTHZUTGxhemFYN3hWUUloWGd2U0hIWDRfVnpaNFJkTHdCbTl1Sk5qNDI?oc=5"
+          "text": "「就活の早期化だ」と騒ぐ前に、まあ落ち着け 約100年繰り返されてきた就活時期論争とは（常見陽平） - エキスパート",
+          "desc": "「就活の早期化だ」と騒ぐ前に、まあ落ち着け 約100年繰り返されてきた就活時期論争とは（常見陽平） - エキスパート&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRTAzODc3a09QNEJNTUtMNkJxOUtuS1Axb0NZQnNQWS14cmJVQnZBVVk5SktQYzVWUHZxWlJkeHZtRkdtajJHNjRuam16X1VxcE0zNUViTHNuWlp6cTBYcjRKV3Rid3BLUGRSclhNVjN3NVNZZE1QWWFpb3JHLWhudGxQVDlWeUkz?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-13",
+      "lastFetchedAt": "2026-12-14",
       "source": "Google News"
     },
     {
@@ -285,6 +280,26 @@
       "icon": "📜",
       "title": "制度資産 — 制度・法律",
       "items": [
+        {
+          "text": "統計専門職（毎月勤労統計調査（特別調査））の募集について",
+          "desc": "",
+          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-toukeisenmon.html"
+        },
+        {
+          "text": "薬事工業生産動態統計令和8年9月分月報について",
+          "desc": "",
+          "url": "https://www.mhlw.go.jp/toukei/list/105-1c.html"
+        },
+        {
+          "text": "採用情報（任期付職員（研修専門官）募集情報）",
+          "desc": "",
+          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-kenshusenmonkan.html"
+        },
+        {
+          "text": "日本からCEPI（セピ）に対する新たな拠出について",
+          "desc": "",
+          "url": "https://www.mhlw.go.jp/stf/newpage_78018.html"
+        },
         {
           "text": "一人親方の特別加入団体の保険関係消滅について",
           "desc": "",
@@ -299,29 +314,9 @@
           "text": "インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました",
           "desc": "",
           "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html"
-        },
-        {
-          "text": "インフルエンザの発生状況を更新しました",
-          "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html"
-        },
-        {
-          "text": "政策と決算との対応について",
-          "desc": "",
-          "url": "https://www.mhlw.go.jp/wp/yosan/other/r07/kessan.html"
-        },
-        {
-          "text": "採用情報（任期付職員（医師共用試験専門官又は主査）募集情報）",
-          "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-ishikyouyoushikensenmonkan.html"
-        },
-        {
-          "text": "採用情報（任期付職員（医事課長補佐又は主査）募集情報）",
-          "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-ijikachohosa.html"
         }
       ],
-      "lastFetchedAt": "2026-12-11",
+      "lastFetchedAt": "2026-12-14",
       "source": "厚生労働省 / Google News"
     }
   ]
