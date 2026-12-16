@@ -1,11 +1,16 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "summaries": [
     {
       "id": "finance",
       "icon": "💰",
       "title": "金融資産 — マーケット動向",
       "items": [
+        {
+          "text": "隊員｢私的訓練｣死亡事件を起こした陸上自衛隊の不可解な実態､本業の国防よりも私的｢運動会｣を優先する陸自の言い訳 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "最近､陸上自衛隊の3等陸尉が私的訓練中に死亡した事件が報じられました。こうした本来の課業ではない｢私的訓練｣が専業になっている実態が陸自にあります。銃剣道のことです。なぜそういったことが起こるのでし…",
+          "url": "https://toyokeizai.net/articles/-/967581?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        },
         {
           "text": "アメリカ政府はどうやってエヌビディアにジェンスン･フアンを復帰させたのか　初めて明らかになった｢電話協議｣ | 政治・経済・投資 | 東洋経済オンライン",
           "desc": "不倫スキャンダルで電撃辞任したエヌビディアのジェンスン･フアンCEOは､なぜわずか約10日で復帰できたのか。ニューヨーク･タイムズの取材によって､ある｢電話協議｣の中身が明らかになりました。",
@@ -20,21 +25,6 @@
           "text": "G20は｢分断｣が鮮明化…ブラジル､カナダ､メキシコが｢アメリカ抜きの連携｣を模索 | 政治・経済・投資 | 東洋経済オンライン",
           "desc": "米フロリダ州で行われたG20首脳会議では､アメリカ主導の枠組みに揺らぎが生まれ､主要国が独自の道を模索し始めました。",
           "url": "https://toyokeizai.net/articles/-/967708?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-        },
-        {
-          "text": "供給ショックでの｢悪い物価上昇｣が消費減税の駆け込み値上げ経て27年春以降解消か､日銀2％到達で物価の転機近づく | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "日銀が長年掲げてきた｢物価上昇率2％｣の目標に初めて到達。しかし､その裏側では原油高騰や円安といった一時的要因による\"悪い物価の上昇\"も指摘され､消費者への影響は複雑です。",
-          "url": "https://toyokeizai.net/articles/-/967597?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-        },
-        {
-          "text": "【本日発売】減配･無配知らず！｢四季報｣今期配当利回りTOP50　いま株主還元に積極的な企業はここだ！ | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "年度末が迫る中､配当利回りの高さに注目が集まり始めています。2026年のTOPIX見直しも視野に､安定した株主還元が企業に求められる今､過去10期で減配ゼロ･増配多数の企業はどこか？信頼できる高配当…",
-          "url": "https://toyokeizai.net/articles/-/967596?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-        },
-        {
-          "text": "FRB、2会合ぶり0.25%利上げ インフレ抑止へ27年も2〜3回見通し",
-          "desc": "FRB、2会合ぶり0.25%利上げ インフレ抑止へ27年も2〜3回見通し&nbsp;&nbsp;日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rY2NrNVlLdDk2T0IxNmtFYUprWC1kNUd2NjVuRWliZEZCUDRla2dBMzkxbk5EeFQ2Y0FLaVFVYWMzNkFJYmZRVmJva0wxYThzdktkSlVyWEpkaTJhMlNzbnNMNEZIU0N4bThqdA?oc=5"
         },
         {
           "text": "トランプ氏、ＦＲＢが米経済成長阻害と非難",
@@ -53,11 +43,21 @@
         },
         {
           "text": "トランプ氏、FRBは利上げで米経済を「破壊」しようとしていると非難",
-          "desc": "トランプ氏、FRBは利上げで米経済を「破壊」しようとしていると非難&nbsp;&nbsp;Bloomberg",
+          "desc": "トランプ氏、FRBは利上げで米経済を「破壊」しようとしていると非難&nbsp;&nbsp;Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzUURaUWQ0a25vRmJ3R2pLY19OSFN5N2RrMlRfUENncTMtSDNlR1F5ZlRKRnJxRG04TldEa1JnV0M2ajdkQlFfN1FzYVBTd3paTzRyZVJFSFc3SFpiOEJQb09hRnZ2bWt4VkFQUjZUTFhhZkFEZmFJ?oc=5"
+        },
+        {
+          "text": "香港金融管理局も金利引き上げ、米ＦＲＢに追随",
+          "desc": "香港金融管理局も金利引き上げ、米ＦＲＢに追随&nbsp;&nbsp;Reuters",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RdmlFQTFtTk1QZWpOTm1IUi1jdGU1VzdQaTNWc2Qtam5iSUlDWE50bUx2eUwxWDBibEpiWGx6Ulg3UkJXd1ZxSEdhWmZmb1hnaXgyb0RoVmcxbFRySzlGNHdvejhBdHU4UlhpZWNqa2JVQndVN0JEVTNtMWlYQQ?oc=5"
+        },
+        {
+          "text": "【米国の経済指標の見方】住宅ローンや外貨預金にも影響「米雇用統計は1月8日22時30分発表」家計に関わるポイントをFPが解説（LIMO）",
+          "desc": "【米国の経済指標の見方】住宅ローンや外貨預金にも影響「米雇用統計は1月8日22時30分発表」家計に関わるポイントをFPが解説（LIMO）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaHRjU1c4V1NRdTRYT20zTTc4dmpXaWpXMXFCQmdPTkZhS2sxU2VENy1YUFpNTFg0aThOSDJfTzJnREphRWRlTkxCcF9tcy1kalR2SFVFTGtaQXQ0bGlMSGdEQ3d0LVdjQU5IdVd0MjNHMFJ2dHBhbllMNnVFT1VqdW5QQnF5VWlE?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-16",
+      "lastFetchedAt": "2026-12-17",
       "source": "東洋経済 / Google News"
     },
     {
@@ -65,6 +65,11 @@
       "icon": "🧠",
       "title": "認知資産 — AI・テクノロジー・科学",
       "items": [
+        {
+          "text": "AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」",
+          "desc": "業務でAIを利用する組織は92％に達する一方、正式なAIガバナンスのフレームワークを整備した組織は41％にとどまることがGartnerの調査で分かった。実効性のあるガバナンスを阻む最大の障壁として、組織の44％が挙げたのは技術以外の要素だった。",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html"
+        },
         {
           "text": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善",
           "desc": "OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「ChatGPT Plus」にも段階的に提供すると発表した。専用メールアドレス宛てに転送やCCで仕事を依頼でき、代理で第三者へのメール送信も可能だ。あわせて回答の「読み上げ」音声の改善も発表し、2027年1月5日に旧音声を終了する。",
@@ -94,14 +99,9 @@
           "text": "Google、音楽生成AI「Lyria 4」発表　鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
           "desc": "Googleは、音楽生成AI「Lyria 4」を発表した。最長5分の高音質楽曲を設計図付きで生成でき、鼻歌や歌声の入力に加え、歌詞や楽器など一部だけの修正や日本語を含む歌詞翻訳にも対応する。Google Flow MusicやGemini APIなどで提供し、GeminiアプリやYouTubeにも順次導入する計画だ。",
           "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/"
-        },
-        {
-          "text": "アクセンチュアが指摘する「既存業務のAI化」の限界　業務をどう“作り直す”？",
-          "desc": "AIを導入しても、業務の進め方が以前のままでは成果は出ない。アクセンチュアが説く「業務そのものの創り直し」とは何か。AI活用の“先”で企業が向き合う課題に迫る。",
-          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news073.html"
         }
       ],
-      "lastFetchedAt": "2026-12-16",
+      "lastFetchedAt": "2026-12-17",
       "source": "ITmedia / TechCrunch / JAXA / 理研 / Google News"
     },
     {
@@ -115,9 +115,19 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlU2NlM09Fb29JTi1IWGpjdjdLRFdmZkRPOVo2dGdEd28xOU5YdzNYQnI4YTRMcGhla3NVSEJxemxNQUpvVGtVdFZBcFd3bXlkVzl4NnI3cG1HV2w3ZVcwYlp3MmtaRC05eklYU014RzJTN2hXaTRuaU1wRWd3a2M?oc=5"
         },
         {
+          "text": "睡眠ブランド「NELL（ネル）」“着て寝るピップエレキバン”発売 22個配置、コリ＆血行改善 (オトナンサー)",
+          "desc": "睡眠ブランド「NELL（ネル）」“着て寝るピップエレキバン”発売 22個配置、コリ＆血行改善 (オトナンサー)&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRWU1T0VqenIwS2lDa1htV1JYSmRiN2tNUWtxRkdWZElYT1FxQ3o5OERlM3pkVjF3dDg0Z0dCc1ZzaTJEVmQyX21QTE04V0pibzZ5QU10NUYzWXJWR054QmttbmthNDdhaktDV2h1ZGlRZWF6ODFIMGlteG9JX05COUxVcmZHN2NzaGs4U3dB?oc=5"
+        },
+        {
           "text": "大福や蒸しパンでダイエット!? \"食事が楽しくなるメニュー\"でボディメイク成功の40歳がコンテスト日本大会で入賞に輝く",
           "desc": "大福や蒸しパンでダイエット!? \"食事が楽しくなるメニュー\"でボディメイク成功の40歳がコンテスト日本大会で入賞に輝く&nbsp;&nbsp;Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94VHM5Z01ILVhRMkVRX0k1WklvRjVjTUNaOVB5SDVSa0RINmprZXltTDdRZ1FiTEVIMU10cEVMczlZTldnaWtOT3I5Q3lmb0NJeEdoWVlrYko1bzdWMjBheGJBU1I3OWpGOUMySFk5dVd5QXlrYUxXdUZqWk9nSHM?oc=5"
+        },
+        {
+          "text": "ヘルスケアアプリ、広告表現で「基本的考え方」（健康産業速報）",
+          "desc": "ヘルスケアアプリ、広告表現で「基本的考え方」（健康産業速報）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MRmJneDFwSWtaaGxKbkl5UEhFRUI0bERQeWRpWmlUNTRKekhiR0EteWFVRkRqTEFvd2l6STNiOFE4UDZWdGpxRjFVUDVzNjlIcW56Mkk4Smt4a25oMWNzeWtzUml0ZVNORHNlRG81MnBIX3ZaN2NRdnU2VWpkWkE?oc=5"
         },
         {
           "text": "認知症は食事で予防できるもの？ 魚はやっぱりいいの？ 鍵は「地中海食」？（dancyu）",
@@ -125,7 +135,7 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BbWVQMk5JRDZrM0w4SnNUNEQxMWN1RnYtZmRNVmE0UzlJeEVMYWpKVFVXT0hMa1BqNUtXYUNtd3hfaGF3b3I2MmZoTGJOS3gzZzFTU2w5NEJibmJZaC02Y3FIcWhpWG5DdlZkQlktTlEtQ2pXLXo1Y293RTBiMEE?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-16",
+      "lastFetchedAt": "2026-12-17",
       "source": "Google News"
     },
     {
@@ -164,12 +174,12 @@
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vRDB4cGd4bENxZWtmZ3JDdmljU0FldjhOY2czQnQ0R19NMjRDZHJQZ2FYTTJKWTBoRXpCd3AteUZyTXctWlNBUXNmT29BbURzQjN3UDFCbnQ?oc=5"
         },
         {
-          "text": "【生活保護の住宅扶助はいくら？】東京23区の家賃上限「ひとり暮らしで月5万3700円」床面積で差も。基準額と特別基準を確認",
-          "desc": "【生活保護の住宅扶助はいくら？】東京23区の家賃上限「ひとり暮らしで月5万3700円」床面積で差も。基準額と特別基準を確認&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOakgwQkJCSEQ0eHFURTlYeWVDaVcwMUtveWFxWENWZ2xZMFN3eVlmOGFjQVF4Sy1VdXQ2amJkYlVKaTdrVGdhSXlWMHlaT3NvRV9vMW1EQlpPRENDZlJ1NDRoZHBYam9BcWhiNlloMS1ZR1RqNVk1LWZQaWdLcmFiX1pWaUl3dXNHRC12aGZB?oc=5"
+          "text": "75歳以上のひとり暮らし、年収230万円だと税金と社会保険料は年いくら？年収170万円なら19万円（LIMO）",
+          "desc": "75歳以上のひとり暮らし、年収230万円だと税金と社会保険料は年いくら？年収170万円なら19万円（LIMO）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ETzJSWWREVjJ1Q2s0MTVpMUpKZzZ6Ukt2WkpxV0d2VXZ5SUZUWkNDRjVjVUdLaGtZazBScW04SllmaHJKWHBNNGJWOWhyMHJRelVUbllJRG9GQlMzU3dDVW1FbEFkN2FzMmt1SDFrX0hHWmJGMWJFY2pSaWc5ejQ?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-16",
+      "lastFetchedAt": "2026-12-17",
       "source": "Google News"
     },
     {
@@ -188,32 +198,32 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BVVpqZnVGdG5KdjFoZE53NEJ6ZEtDQ0RwWXhEQTBwcWN1U2NaZEdLcmljamtuWG5sSkhuVTAyTEhzSlVXYk1lVlQxOXRoNTZqczNLZ0h30gFbQVVfeXFMUG5kZDJYZG1MQzB2V2dTQWtFYkkzQW8ySzJZWmpscVRXR0Zjc21hVlUzemhXMkRsZHVOaWRQUE1ySmtERDVHSU04dUhlOGpoX29mVnpXMzRQUWVMWQ?oc=5"
         },
         {
-          "text": "【編集部が選ぶ】東京都内で今週末(12月12日・13日)のおすすめイベント10選（ウォーカープラス）",
-          "desc": "【編集部が選ぶ】東京都内で今週末(12月12日・13日)のおすすめイベント10選（ウォーカープラス）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nTS1mVFJKVFZ0OXVuREl5WUdEYWgzRnFDNGI2ZnR0QlJBd091ekdVTkh1ZFhDenhxWW84NmlBanlCb2hSUVBsUHdOekQweFB1M3puQ3FMR0loRUMtTVA0UUVDaTU0VnFia2lmdmdRbEV4TzRRM1gxLUxNRVNrRjA?oc=5"
-        },
-        {
-          "text": "今週末(12月12日・12月13日)のおでかけにおすすめな関東のイベント10選を紹介！",
-          "desc": "今週末(12月12日・12月13日)のおでかけにおすすめな関東のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LeDJhWlJvUGFMNVFIckpkemhqUlNVOU9XRllGVHpRMmpfcW5WTmZLY2RPbnFmc2Ezcm1haUx6aFEzU09kMlNIY3JYMzFCVF9PRFZsa2lB0gFbQVVfeXFMT2t6U0NMS1RNZ1pSU3hsWXJraEVXRlNEaDl6YVo2YjBmdE9wUWpINERlT25CZlZwcWpvSUpjNGhGVGE3aXNnckRlTEE0ZnNEaWVSQVJNTnVvMkxrOA?oc=5"
-        },
-        {
-          "text": "中国地方で今週末行きたい！12月12日・13日のおすすめイベント10選（ウォーカープラス）",
-          "desc": "中国地方で今週末行きたい！12月12日・13日のおすすめイベント10選（ウォーカープラス）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DcE1nYUp3c3NNdDBqd20waXI0cGtabExPZlQzN29lQ2RQQUh4ZFZQRXdKSUR2Ulhfc3ZwVDUzLUluRDh4RXdCRGt6OExlSXRnM0ZQbzNKX0FPSmt2X1gxNUZlY2ZOZ0haTllGeHhGbmpwSUFsX0FjbW9lZFd6enc?oc=5"
-        },
-        {
           "text": "今週末(11月28日・29日)のおでかけにおすすめな東海エリアのイベント10選を紹介！",
           "desc": "今週末(11月28日・29日)のおでかけにおすすめな東海エリアのイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TcEVuYWt2a1hFd1Yzc0tNWEtEUGw3ZGdzdWhUeURSYmU1bWNGV2gyX3NCMjhRbEUtaU40ZGRKZURvd1JqWFJ2czdXUDJLMkNmOXktTDZR0gFbQVVfeXFMTUpWU01JT3U5NWFJZnN0eTA5Q0dzemk4TE5vTms0WHU4cFBQUmNRc2RBbHNEam52UlQweUUyOVMzVVM3aWhCZ04xd29jaER1T2w2OWMyQlBMOVE3QQ?oc=5"
         },
         {
-          "text": "【編集部が選ぶ】愛知県内で今週末(12月12日・13日)のおすすめイベント5選（ウォーカープラス）",
-          "desc": "【編集部が選ぶ】愛知県内で今週末(12月12日・13日)のおすすめイベント5選（ウォーカープラス）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43WXFmeEFROGNoZkRjZlBjVDJOLWlUQUk0czhQT2lmZzRacXc2Q1lGdERwVGpYNXluNFJ3N0NIeUtKSEh0QklaRTFEU0trellDci0tZWhLSnNCcWZLZnBpRHRLUkttOVJmaHZ2M3pJZ3ZJWjR2WTZtUnUxVVNJRzg?oc=5"
+          "text": "今週末(12月5日・12月6日)のおでかけにおすすめな九州のイベント10選を紹介！",
+          "desc": "今週末(12月5日・12月6日)のおでかけにおすすめな九州のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ic0VkZE9wRkhEUkd5WDRGdzR4MGdWOGp6UjlDRF9pUE1iSWdSbnhDVF9oSG5TTU16TmtpbzZFdTliWWhWTXJtemxxeUFfU3ZvLWN2bjhB0gFbQVVfeXFMUEx6TUlpQWUyQUxRci0xdXdFQ0pUSW00OXU0OWtrU3FmVGVtMk44YkZLU2lYNmluX3VhOFMtOUtUczA0UTVTTHRnTGNZT295N09ydnlwakhsblk2Yw?oc=5"
+        },
+        {
+          "text": "【編集部が選ぶ】今週末(11月28日・29日)の埼玉県内おすすめイベント5選",
+          "desc": "【編集部が選ぶ】今週末(11月28日・29日)の埼玉県内おすすめイベント5選&nbsp;&nbsp;ウォーカープラス",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWVDlCNkZXUXBNd08tSHczX3EzTFM0bmVFa2ZrQUZDQnhzUzB0SEcyaGlXWmpHUU5jOUxwQ3ByeUtLaHYzeTdpcGo4LVpXTGlpZHlxV1h30gFbQVVfeXFMTjZVenZZaS1KamdfOHUyUEV6X0tZMHRQWHh1djd2SEF6ODhBSnk2Qlh6LWl0bGtwVzB6aUstTUdwWmFWZGNoR180My1Wam9rYXgxWDJ3eDVPcjhFOA?oc=5"
+        },
+        {
+          "text": "＜画像2 / 9＞今週末(12月12日・12月13日)のおでかけにおすすめな関西のイベント10選を紹介！",
+          "desc": "＜画像2 / 9＞今週末(12月12日・12月13日)のおでかけにおすすめな関西のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdkt0YThxMFFrNzZQcFBFMmRQWlItNDQxLVZsOUF6S1kxckxZZnBHTTJaTFYzMkVPY0prMnZRSWVGOGNPNU51VzQ1NXZMdWs1RFZ0UTBxMUN3bHItSnktYkxDZUVodnVSZTRQUU1tTktlLXVzOWxiSndaUGtQLXgyaFNyUHpMVHpSVVU1ZG90UHlhUkdpQzVad2hRS1lwU0FZYmNnTWoyQ0ZOSloycFVRYmhWRENaRDdmenpUNTA4dkEwXzNvUElPcEIxRWt5VU11V2VsM3RJRkw1UzVIMWtyMWtOWV9BQ2UwdkxB?oc=5"
+        },
+        {
+          "text": "福岡県で遊ぶなら！福岡県の人気おでかけスポット7選",
+          "desc": "福岡県で遊ぶなら！福岡県の人気おでかけスポット7選&nbsp;&nbsp;ウォーカープラス",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTMHAwc1B2V1hjbnhBZjVzN2RhZnB0VUdDMTBJcG1qdFEtbzVYY3l1dm90V0VLTnpWcmJraTZ3Vkd5NmJRcUVMRzJnTmZibHVSV29kMGhR0gFbQVVfeXFMTXMyQXU5ek5QNmxsU3g4Tnh2dlFxOEgwVXg5cnNhUDNNSzVJdUc2RTJvSGh3cXlrYmJCQmN3RGFFYloyMXlCMmNpNWI5SHFESlhiRHNyYTlNQWdNdw?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-15",
+      "lastFetchedAt": "2026-12-17",
       "source": "Google News"
     },
     {
@@ -227,17 +237,12 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tRDRESVJKaktlaWxtZHVZYzV3Nk1kT1VIRmtrY3BOdXh4YVRESXRZRFdYdlJieERqX2RFYkFiQklVRnpub2Y4cTRuUGFpdFVoY25rZGNqZVB5VDlJckpkeDk2UlJTcktMMlE?oc=5"
         },
         {
-          "text": "米国で爆誕、年収3000万円の新職種「FDM」 仕組みがつくれるマーケター",
-          "desc": "米国で爆誕、年収3000万円の新職種「FDM」 仕組みがつくれるマーケター&nbsp;&nbsp;日経クロストレンド",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40Zm9wX1FrT3hxY0hVdDVOOTktdEZHaFV4QUFMdHNmVkY1QmxJTHRwanZYeFp5VEJLUU9LMFZsSG9ycG5MUjhiSE5JZWJIbEx5UGJyLUNONW9iVkpmZUtEcklGTlIzQQ?oc=5"
-        },
-        {
           "text": "独自のペーパーテストから「ＳＰＩ」方式に 静岡県の鈴木知事が県職員採用試験の見直しを発表（静岡朝日テレビ）",
           "desc": "独自のペーパーテストから「ＳＰＩ」方式に 静岡県の鈴木知事が県職員採用試験の見直しを発表（静岡朝日テレビ）&nbsp;&nbsp;Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KeEtmM0RuZ2wwbzg4a2ZTUzdaVDJGdGpYNUUtejAxWEtwakdPdmtXV093ZnNOZjdOOVBpX0hwM2t1MExZSFRybWdCaXFuTmFBczJxekxlbExaRVRwMXJOWlBWelpETlh6MkR3bFpkNFVIRjNVZVp0UUVnaWh4RkE?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-16",
+      "lastFetchedAt": "2026-12-17",
       "source": "Google News"
     },
     {
@@ -246,42 +251,42 @@
       "title": "制度資産 — 制度・法律",
       "items": [
         {
-          "text": "統計専門職（毎月勤労統計調査（特別調査））の募集について",
+          "text": "採用情報（任期付職員（企画開発係長）募集情報）",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-toukeisenmon.html"
+          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-igyoukeieisenmonkanorsyusa_00002.html"
         },
         {
-          "text": "薬事工業生産動態統計令和8年9月分月報について",
+          "text": "令和８年度「テレワーク推進企業等厚生労働大臣表彰（輝くテレワーク賞)」の受賞者を決定しました～令和９年１月８日（金）に総務大臣表彰と併せて表彰式を開催～",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/toukei/list/105-1c.html"
+          "url": "https://www.mhlw.go.jp/stf/newpage_78017.html"
         },
         {
-          "text": "採用情報（任期付職員（研修専門官）募集情報）",
+          "text": "薬の情報管理に関する記事を公開しました～電子処方箋で薬の情報管理・共有をもっと便利に～",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-kenshusenmonkan.html"
+          "url": "https://www.mhlw.go.jp/stf/newpage_78010.html"
         },
         {
-          "text": "日本からCEPI（セピ）に対する新たな拠出について",
+          "text": "人事労務マガジン 特集第251号　「令和8年度生涯現役地域づくり環境整備事業情報交換会」を開催",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/newpage_78018.html"
+          "url": "https://www.mhlw.go.jp/stf/newpage_78011.html"
         },
         {
-          "text": "一人親方の特別加入団体の保険関係消滅について",
+          "text": "採用情報（任期付職員（デジタル推進専門官又は主査）募集情報）",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/newpage_77987.html"
+          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-digitalsuishinsenmonkan.html"
         },
         {
-          "text": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
+          "text": "採用情報（期間業務職員（政策統括官（情報政策担当））募集情報）",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html"
+          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-kenkou_seikatueiseikyoku01_00007.html"
         },
         {
-          "text": "インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました",
+          "text": "「令和７年度　石綿による疾病に関する労災保険給付などの請求・決定状況まとめ（確定値）」を公表します",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html"
+          "url": "https://www.mhlw.go.jp/stf/newpage_77981.html"
         }
       ],
-      "lastFetchedAt": "2026-12-14",
+      "lastFetchedAt": "2026-12-17",
       "source": "厚生労働省 / Google News"
     }
   ]
