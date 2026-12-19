@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "summaries": [
     {
       "id": "finance",
@@ -7,34 +7,24 @@
       "title": "金融資産 — マーケット動向",
       "items": [
         {
-          "text": "〈新事実〉アメリカの半導体輸出規制を塗り替えたエヌビディアの｢高圧ロビー活動｣　フアンCEOの娘もSNS工作を主導 | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "エヌビディアのCEOジェンスン･フアンと､中国諜報機関につながりのある女性との不倫関係は物語の一部にすぎない。同社のなりふり構わぬロビー活動は､トランプ政権の輸出規制政策を大きく転換させた。",
-          "url": "https://toyokeizai.net/articles/-/967926?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "｢責任を持ってやってくれ｣…安倍首相､諮問会議で白川日銀総裁を一喝　2％物価目標への道② | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "2012年､デフレが長らく続く日本経済の状況で､安倍首相が日銀総裁･白川方明氏に｢2％物価上昇｣を強く迫りました。インフレ目標政策の曲折と､政権と中央銀行の緊迫した攻防。その舞台裏に迫ります。",
+          "url": "https://toyokeizai.net/articles/-/967765?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "小泉防衛相の辞任は｢既定路線｣､では次の\"焦点\"は？ 陸自｢私的訓練｣事件があぶり出す高市首相との\"微妙な関係\"の深層 | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "長野県での｢私的訓練｣で陸上自衛隊員が死亡し､関与したOBと隊員が逮捕されました。この事件は防衛省の対応や指揮系統の問題も浮き彫りにし､高市首相と小泉防衛相の責任追及へ発展。この先はどのような展開を…",
-          "url": "https://toyokeizai.net/articles/-/967975?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "日本と台湾をつなぐ｢ラジオ放送100年｣の知られざる歴史､国家統制と技術の壁を乗り越えた放送人たちの創意工夫 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "2025年に日台ラジオ放送100周年を迎えるにあたり､ラジオ成田とRTI台湾国際放送が共同番組を制作。時代や国境を越えてラジオが果たしてきた役割や､技術進歩だけでなく放送人たちの創意工夫や交流の歴史…",
+          "url": "https://toyokeizai.net/articles/-/967845?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "｢一晩で発動｣できる新ルールでサプライチェーンの多角化へ動くEU､中国を念頭に本気度を見せるEUへ習近平が牽制 | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "中国とEUの関係が激しく揺れ動く中､EUは新たなサプライチェーン政策｢DiversifyEU｣を打ち出し､中国依存のリスク分散を加速させています。その一方､習近平氏は\"脱中国\"を警戒し､協力維持を強…",
-          "url": "https://toyokeizai.net/articles/-/967852?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "トランプ大統領の完全な公私混同だった｢マイアミG20｣､｢場所未定の異常事態27年アメリカG7サミット｣をめぐって議会多数野党･民主党はどう切り込むのか | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "トランプ大統領が自身のリゾートを舞台に開催したG20首脳会議。完全な公私混同でした。2027年のG7サミットはアメリカで行われるが､場所は未定。上下院多数の民主党はどうするのでしょうか。",
+          "url": "https://toyokeizai.net/articles/-/967935?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "どこまで本気？高市政権の｢脱リフレ｣､予算編成で｢新規国債40兆円以下｣の\"試金石\"をクリアすればOKなのか | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "債券市場で｢財政の季節｣と呼ばれる12月､来年度予算案の大詰めに注目が集まります。高市政権が初の本格編成となる今回は､｢新規財源債40兆円以下｣の目標が掲げられていますが､その妥当性や裏側には複雑な…",
-          "url": "https://toyokeizai.net/articles/-/967693?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-        },
-        {
-          "text": "SNSデマから｢闇バイト放火｣まで…世界で広がるハイブリッド戦の脅威に日本が台湾や欧州から学ぶ4つの備え | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "選挙や災害時に偽情報が拡散する現代､台湾やウクライナ､北欧諸国はAIによるフェイク映像やハイブリッド攻撃との闘いを強化しています。2027年の日本統一地方選を控える今､官民連携や社会全体の基盤強化は…",
-          "url": "https://toyokeizai.net/articles/-/967813?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-        },
-        {
-          "text": "トランプ氏、ＦＲＢが米経済成長阻害と非難",
-          "desc": "トランプ氏、ＦＲＢが米経済成長阻害と非難&nbsp;&nbsp;Reuters",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdERiUmJQMUVkNlBPYnBIZFR3eEpqNmZvWmIzMjBtdnJTRkFVY2NKdUx5TnFMcHR2RVlTQmhydk02NlpBa1pXZGo2ajF5bVViQVk2d3BLNXVPTGZUT2paU2ZteUhBSGlfQi1MNzMzWXZkTFpkNElvTzlLLUJsbWE5dXpmenE1RFBCZ2VvMktreWJXa0hOTUtPN2t5QQ?oc=5"
+          "text": "為替の変動、「金融政策判断で非常に重要な要因」＝植田日銀総裁 | ロイター",
+          "desc": "為替の変動、「金融政策判断で非常に重要な要因」＝植田日銀総裁 | ロイター&nbsp;&nbsp;Reuters",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaV9ENWNWQWNGd3E5VmRPbm9lMHlJUndzWlVOWm5HNkJIa1RZV0ZhazEtY0NlUElBTWlJS0JXcXhNZU1vellnQlNuWEVfcE1uMGxqZVlNTVJXQ0QyYzdOZ3NORkJ5Wi1tdE1LTlFLVlM5OEhPR2YtTnhjVFpJakVoeG5KMmJiTmxkRHFaU1prckc?oc=5"
         },
         {
           "text": "米国は2027年に2〜3回利上げの見通し、借り入れや資産運用にどう備える",
@@ -52,12 +42,22 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qOUJ0cktDVjF0UzBLVEUybV8xcU5UODZoaE5Vc1dxTkRKdnZWVmRWQnZnRFN3M2FfT2lDSl9JZnY5RFVTaTJ2UmRoc29wcFBQMy1kcmNMR3RzTXUyQmdEbG5EZmtpTk4yTmc4OVdKa1BuaUVXSlRj?oc=5"
         },
         {
-          "text": "為替の変動、「金融政策判断で非常に重要な要因」＝植田日銀総裁 | ロイター",
-          "desc": "為替の変動、「金融政策判断で非常に重要な要因」＝植田日銀総裁 | ロイター&nbsp;&nbsp;Reuters",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaV9ENWNWQWNGd3E5VmRPbm9lMHlJUndzWlVOWm5HNkJIa1RZV0ZhazEtY0NlUElBTWlJS0JXcXhNZU1vellnQlNuWEVfcE1uMGxqZVlNTVJXQ0QyYzdOZ3NORkJ5Wi1tdE1LTlFLVlM5OEhPR2YtTnhjVFpJakVoeG5KMmJiTmxkRHFaU1prckc?oc=5"
+          "text": "トランプ氏、ＦＲＢが米経済成長阻害と非難",
+          "desc": "トランプ氏、ＦＲＢが米経済成長阻害と非難&nbsp;&nbsp;Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdERiUmJQMUVkNlBPYnBIZFR3eEpqNmZvWmIzMjBtdnJTRkFVY2NKdUx5TnFMcHR2RVlTQmhydk02NlpBa1pXZGo2ajF5bVViQVk2d3BLNXVPTGZUT2paU2ZteUhBSGlfQi1MNzMzWXZkTFpkNElvTzlLLUJsbWE5dXpmenE1RFBCZ2VvMktreWJXa0hOTUtPN2t5QQ?oc=5"
+        },
+        {
+          "text": "【米国の経済指標の見方】住宅ローンや外貨預金にも影響「米雇用統計は1月8日22時30分発表」家計に関わるポイントをFPが解説（LIMO）",
+          "desc": "【米国の経済指標の見方】住宅ローンや外貨預金にも影響「米雇用統計は1月8日22時30分発表」家計に関わるポイントをFPが解説（LIMO）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaHRjU1c4V1NRdTRYT20zTTc4dmpXaWpXMXFCQmdPTkZhS2sxU2VENy1YUFpNTFg0aThOSDJfTzJnREphRWRlTkxCcF9tcy1kalR2SFVFTGtaQXQ0bGlMSGdEQ3d0LVdjQU5IdVd0MjNHMFJ2dHBhbllMNnVFT1VqdW5QQnF5VWlE?oc=5"
+        },
+        {
+          "text": "「低金利時代の財政運営はもはや通用しない」ブランシャールMIT名誉教授に聞く、先進国で特に不安視される日・米・仏の財政の問題点",
+          "desc": "「低金利時代の財政運営はもはや通用しない」ブランシャールMIT名誉教授に聞く、先進国で特に不安視される日・米・仏の財政の問題点&nbsp;&nbsp;ダイヤモンド・オンライン",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Uk1Tcy1Tc2tXOUNOMWxKdDkxTU9TVF9jaDZwZHd2NHE1bkVIU1Q3RnN3XzhwY3BOZG9wb3B3dzQyczRaLU11N3dnX3U?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-19",
+      "lastFetchedAt": "2026-12-20",
       "source": "東洋経済 / Google News"
     },
     {
@@ -65,6 +65,21 @@
       "icon": "🧠",
       "title": "認知資産 — AI・テクノロジー・科学",
       "items": [
+        {
+          "text": "OpenAI、「GPT-Live",
+          "desc": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/"
+        },
+        {
+          "text": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+          "desc": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/"
+        },
+        {
+          "text": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+          "desc": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/"
+        },
         {
           "text": "AIは相場を読み、賭け、稼げるのか？　ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
           "desc": "Anthropicは公式ブログで、「Claude」モデルにMMORPGをプレイさせた結果を報告し、考察を加えた。模擬市場で取引させた他、サバイバルSFゲームをチームでプレイさせたという。",
@@ -84,24 +99,9 @@
           "text": "Museと“ビデオ通話”できる「ボイスモード」日本で開始　「爽やかな自転車」など21種の声が選べる",
           "desc": "Museアプリの画面右上の電話アイコンをタップすると、Museとリアルタイムで音声対話でき、会話に応じてMuseの“表情”も変化する。",
           "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/"
-        },
-        {
-          "text": "GitHub、プルリクエストに画像・図・グラフなど添付できる「Pull request artifacts」パブリックプレビュー公開",
-          "desc": "米GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004172/"
-        },
-        {
-          "text": "11月の大規模障害、結局何が原因なのか？　5割のIT責任者が「拙速なパッチ」を選ぶ",
-          "desc": "2026年11月に相次いだ大規模IT障害は、何が原因だったのか。米国企業を対象にした調査で48％が選んだのは、新たに発見された欠陥に対する「拙速なパッチ」だった。",
-          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news049.html"
-        },
-        {
-          "text": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
-          "desc": "Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる。",
-          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html"
         }
       ],
-      "lastFetchedAt": "2026-12-19",
+      "lastFetchedAt": "2026-12-20",
       "source": "ITmedia / TechCrunch / JAXA / 理研 / Google News"
     },
     {
@@ -115,17 +115,37 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WVlZEX3JCZ2pzczAyS1NaeFJWMmxCR3FTaVptdENnQUFUTFNBbEliYlBFdXl2VDZObzVwcWNUT2x1MktaRFcwT1dzcUlnSk5acnYzUWRwMGVrMFgxbDNFQ1hhbkVjRXdWVXh4dFd1TzQ?oc=5"
         },
         {
+          "text": "スマホのブルーライトをカットすれば、睡眠の質は改善するの？",
+          "desc": "スマホのブルーライトをカットすれば、睡眠の質は改善するの？&nbsp;&nbsp;読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVdiR3hTNWFZNENUZUIyYURpM0dLWHZHbzJYMk1xM1lBVXl5SHNIZ01NNE1uVTZMNng5aFJfd21KMkVBSmZyTEJ4bXVBTVF5UmQwalFFckY1NWc4Y3ZvYVFaUXFrakRLSnY0R1hjbDNKV01UZE9NeXdCWG14WjV4aF9fUmlDRUR2eXZ2dURoQQ?oc=5"
+        },
+        {
+          "text": "衣服内を理想の湿度・温度へ調整 睡眠負債の解消をテクノロジーでサポートする『コントロールα 睡眠ウエア』を新発売",
+          "desc": "衣服内を理想の湿度・温度へ調整 睡眠負債の解消をテクノロジーでサポートする『コントロールα 睡眠ウエア』を新発売&nbsp;&nbsp;朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EN0wtSF94bDVhOFRrYnBlT2EwYm1MZVNad2FTNDdPQ0Q3aURMc2g0bjhjSHJpckhuakthc0JIalZJRlFiaW94cURlaDVYN3RFSXpCc1Q1SHI1eEE?oc=5"
+        },
+        {
+          "text": "朝までぐっすり眠れない原因は「ビタミンD不足」かも？ 460人の研究で見えた睡眠時間との関連と、専門家が教える正しい向き合い方【海外最新研究】（ウィメンズヘルス）",
+          "desc": "朝までぐっすり眠れない原因は「ビタミンD不足」かも？ 460人の研究で見えた睡眠時間との関連と、専門家が教える正しい向き合い方【海外最新研究】（ウィメンズヘルス）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yMDMtQVRUX0M3UmdfSVZsbHQ1TG1RN1dNMnlhaEtIQzRFSWprbWNabDlmTEkwTFRwekxucllZVDJFaFNlc2RNdjFUb203aEtMVFNsYnF2ZmlTTUMwYnJrdmVwZW43VGhlcUxnSkViMV81SUZXeFU2TmpUWlk2Vnc?oc=5"
+        },
+        {
           "text": "眠れない夜は「昔の恋人」を思い浮かべる？ 92歳英大物女優ジュディ・デンチが明かした、医師も認める\"意外すぎる\"入眠法とは",
           "desc": "眠れない夜は「昔の恋人」を思い浮かべる？ 92歳英大物女優ジュディ・デンチが明かした、医師も認める\"意外すぎる\"入眠法とは&nbsp;&nbsp;Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Hclh1S09QZ042Vm1YNFJCamVoSVozOFZ2Q0cxVm94TVNFTFR4UnZGNE5kbG9zSTBKMXJkMks3Y090UnQ3SnhPNmtPVi13cVdiSUNvMEpuYlhYVDRxYlp2VkNDZFZiV05wekhLUXI2djNHM3d4UWVHVkI4LVcxUlk?oc=5"
         },
         {
-          "text": "いつもの食事に一品足すだけ…内科医が｢30代からの認知症予防｣に常備を勧める｢コンビニで買える3つの食材｣",
-          "desc": "いつもの食事に一品足すだけ…内科医が｢30代からの認知症予防｣に常備を勧める｢コンビニで買える3つの食材｣&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNUW1fZ3EtdzdUeVNyaFVUZklDb3NqaFVBSHowZXhrWS1qVTIwV1dMQlFSTlF2VkJmUEVuZF94WXFhQ3I2blBhT2tNakx2VEVoWkJ4cnAzTVJDVHhvam8yUW0zZHpldi1WUGJWMWRBc3hodFh3RFNBX3RSWGtWZFk?oc=5"
+          "text": "５～１５年後の生活習慣病リスク、ＡＩで分析…健診結果から確率予測",
+          "desc": "５～１５年後の生活習慣病リスク、ＡＩで分析…健診結果から確率予測&nbsp;&nbsp;読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNakVrdkVnY1d0Z0l1ckNDTnhmN0hsc18xYjVmdFk5ZHdNYlJVejNPcjdWSnYwYTQ0UnB0X3RVWENnc2tjYmZvdTdURmJoYWZXODFrUW1PQ0lYMzFjUXd4X0tQWjQzbDFvbzY4d3NqcFBzOFg3NkZmWVZ3SHV6YlA2Zk9NWFhHT0xIdWRuR2JlX29uTGJxaHc?oc=5"
+        },
+        {
+          "text": "CKDセミナー 2026 : 読売新聞オンライン",
+          "desc": "CKDセミナー 2026 : 読売新聞オンライン&nbsp;&nbsp;読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpQndjSDBzX1AwSU03X3BDYjM0SXJJeTdDNHNVd01lLUJiMk1hOU83NFA1Y1UzdXRfV21RVEh4VG1tcENpOXE4U3lyaTJ1S2puOXlYN2VzM2lTb0laYUxZeA?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-19",
+      "lastFetchedAt": "2026-12-20",
       "source": "Google News"
     },
     {
@@ -134,14 +154,24 @@
       "title": "生活資産 — 生活・社会",
       "items": [
         {
+          "text": "暮らしは、子育ては…どう変わる ２０２７年度・与党税制改正大綱",
+          "desc": "暮らしは、子育ては…どう変わる ２０２７年度・与党税制改正大綱&nbsp;&nbsp;朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5adFpnSWxiM2ExZklRUlNKWFkxbnhqczhrNDBrVW0xYVNwckVsZ09RVVpRNkJjYU5FS3lLcEg0RWFTcEp4bm1iT1FxSzRRdmVldHRwbHo1NlFxd2wx?oc=5"
+        },
+        {
           "text": "60代女性が見直した“当たり前の順番”とは……暮らしが変わる5つの法則の1つ目に「挑戦するから自信がついてくる」 (LIMO)",
           "desc": "60代女性が見直した“当たり前の順番”とは……暮らしが変わる5つの法則の1つ目に「挑戦するから自信がついてくる」 (LIMO)&nbsp;&nbsp;Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTDROeGh0S0ZEdHptVmE5c2t0WlVMUEFHNl9uUldiX0pHSWNzNkNHUHZwN1FnYm96M001WjhqLVJIdFFGYklxYXMxd19SbThNQzRwNjl1NV9kaFZld0M2RjRfdVdXQ3VxLUdBdHB6MGtsYU5sa241OEpwTDYza1BqN3VfMkxDNTREWWg4ZGZ3?oc=5"
         },
         {
-          "text": "三角コーナーは手放し、ソファも置かない。77歳・団地ひとり暮らしの「毎日が快適になった」見直し術（ESSE-online）",
-          "desc": "三角コーナーは手放し、ソファも置かない。77歳・団地ひとり暮らしの「毎日が快適になった」見直し術（ESSE-online）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wdWhnUzdxckZpWHA3cElfc0REbDZ1LUtWOWhyeXNpYUtpM18xZFRrSGdZVGtUaWF1M1o5VXVObjNLVEtIRlRWX1d1QW5QejZpYWxSUXRORE1pV1JydUZHUFUxdlMxX0t4azhKZVJyeDZIdU8tdkRLZlNHb3FXN0k?oc=5"
+          "text": "暮らし向きは改善 今後1年は「厳しさ増す」 南都銀系調査 [奈良県]",
+          "desc": "暮らし向きは改善 今後1年は「厳しさ増す」 南都銀系調査 [奈良県]&nbsp;&nbsp;朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52NUp0ZzBndmdlM3gxUHZjSG5QU1RaZEplNkt4RGs0SUlQNkNRc1BqTm9ESHpoNVNTaXlLaWUtQ1loWkw0MS1WbVNiQnlhOVdxTzZ0MjhaRFB4bjUzdDR2M2FSLUFPcWc?oc=5"
+        },
+        {
+          "text": "「丁寧な暮らし」だけじゃない！ 忙しい人ほど使ってほしい「乾物」の意外な実力",
+          "desc": "「丁寧な暮らし」だけじゃない！ 忙しい人ほど使ってほしい「乾物」の意外な実力&nbsp;&nbsp;AERA DIGITAL",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vRDB4cGd4bENxZWtmZ3JDdmljU0FldjhOY2czQnQ0R19NMjRDZHJQZ2FYTTJKWTBoRXpCd3AteUZyTXctWlNBUXNmT29BbURzQjN3UDFCbnQ?oc=5"
         },
         {
           "text": "社説：空前の防衛費増 暮らしと国を危うくせぬか（京都新聞）",
@@ -157,19 +187,9 @@
           "text": "防災庁、企業向け「パートナー制度」新設 災害への備えの実績を評価",
           "desc": "防災庁、企業向け「パートナー制度」新設 災害への備えの実績を評価&nbsp;&nbsp;日本経済新聞",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QVWJfcHJ6bWtQNE5WV3hmMWVpdWh1ZXZEeUtHMmJ5UVlGci1XVXMtMURVVFpfMGhUanVidVNRcUdLVXhLU1hLVnVYbG40clJvb2FORWlUQ1NiNkdyR3d4b3lDNmc0MzBUYWpQaQ?oc=5"
-        },
-        {
-          "text": "細野防災相「1週間分の水を」。飲み水と生活用水をどう備え、使い分けるか（橋本淳司） - エキスパート",
-          "desc": "細野防災相「1週間分の水を」。飲み水と生活用水をどう備え、使い分けるか（橋本淳司） - エキスパート&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaHZiNHlzNXZyOXJXUmcyWkxSR21XaGVGQ0NvQWlUR1pDTGdDV2xtNWFKc3hyX0hFX1NnUWVXUTVKVVdzTnllUmVYd3hTajJleExmNlY1WHpIT3dVWHNoaS1sRE54WW41UFlVZk9UUHBMYXZoLW9jckNaMzJvMmZRcWllUERRc3lv?oc=5"
-        },
-        {
-          "text": "冬場の防災対策「寒さ」への備えはしてますか？【くらピタ！】ホームセンターの売り場に変化！？きっかけは「防災庁」の発足 「非常用トイレ」は大人1日平均5回 3日分で1人15回分も必要に",
-          "desc": "冬場の防災対策「寒さ」への備えはしてますか？【くらピタ！】ホームセンターの売り場に変化！？きっかけは「防災庁」の発足 「非常用トイレ」は大人1日平均5回 3日分で1人15回分も必要に&nbsp;&nbsp;TBS NEWS DIG",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82ZzV4aHZxVlRNZWZObE1xM01qSjJ1UWpKbFZ5dkxkM1VHa1I0R05fdlZFNEtqeTB4TFZMOTJQTWdVWUVvMklOaDAwRldKeWhUTzlWdHU2U1R5QQ?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-19",
+      "lastFetchedAt": "2026-12-20",
       "source": "Google News"
     },
     {
@@ -227,17 +247,22 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PcGVrNUdWd1ZURUdGNWdWdGkxQmZPTjYyQkFSNW1ZbEVIbGZKZ29udTNoN0RaaHlxdjFmM3UtVWk5ajU1b29kekYwTnNiODhUemZOVDE4ekFUeXM?oc=5"
         },
         {
-          "text": "“Googleと同じ基準”でスキルを磨く「AIエージェント」新資格 実技必須の試験内容と対策は？",
-          "desc": "“Googleと同じ基準”でスキルを磨く「AIエージェント」新資格 実技必須の試験内容と対策は？&nbsp;&nbsp;ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBucHZiZXRDM182VlNqdUp0V1ZqNEtVTk5MXzgzckhnaG9rZlFUTHFHeWFkXzNpM1dIVzRHa3NkOTRHUWFmY1pmZE5seTl1N3RjeUk2YmpuU2UzcE43M3AzWjhXRm00VkRPWUpUMUZJM3ViZw?oc=5"
+          "text": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
+          "desc": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析&nbsp;&nbsp;ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tRDRESVJKaktlaWxtZHVZYzV3Nk1kT1VIRmtrY3BOdXh4YVRESXRZRFdYdlJieERqX2RFYkFiQklVRnpub2Y4cTRuUGFpdFVoY25rZGNqZVB5VDlJckpkeDk2UlJTcktMMlE?oc=5"
         },
         {
-          "text": "加速するフリーランスの正社員回帰、「戦略」か「やむを得ず」か…生成ＡＩが変えた「求められるスキル」（読売新聞オンライン）",
-          "desc": "加速するフリーランスの正社員回帰、「戦略」か「やむを得ず」か…生成ＡＩが変えた「求められるスキル」（読売新聞オンライン）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOanU1dVcwemhIem5KbEJKd0FPQWVIRGpvQXdDaENwZGpPeDQtY1NLNDV3VUY5a1h0amN1S1MyNTFqcHUwU1EyZkE1WmlNUnJQajZGR3JhQWd2VThvbFNDX0NqS1EwRW56ZkVyV1lrd0x6V2s2bWpYLXVFS2hSQkNUS1dDaldOYWRT?oc=5"
+          "text": "「いきなりパワポ」は三流社員？ 今ドキのイケてる資料作成術",
+          "desc": "「いきなりパワポ」は三流社員？ 今ドキのイケてる資料作成術&nbsp;&nbsp;キーマンズネット",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12cElpcWdjQ0J4M0pHSG93ajRKZkVFUl8yR2lUNWlFa1FaZlZmNXZvd21PRjBVYV83TlFBRmhTYkw3dS1KNTNFSHFMQnZaUVI1VmZTN1VsV0x3bmlMMUUzQ1N6c25ldw?oc=5"
+        },
+        {
+          "text": "アイネット、文化的多様性への取り組みを評価する「Cultural Diversity Index（CDI）2026」において「シルバー認証」を取得",
+          "desc": "アイネット、文化的多様性への取り組みを評価する「Cultural Diversity Index（CDI）2026」において「シルバー認証」を取得&nbsp;&nbsp;朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSMDF4YXk1bzU2Nkp1YUZhTW0yc2pxYUNIWUpmZ2ROcDhEWFNqby1pX1VmOGZsYlBFWUdIc0hvZlRWNFpPSWRKT0VuOVFnbXBJRHJ6eVVLSzVBbEE?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-19",
+      "lastFetchedAt": "2026-12-20",
       "source": "Google News"
     },
     {
@@ -246,42 +271,42 @@
       "title": "制度資産 — 制度・法律",
       "items": [
         {
-          "text": "採用情報（任期付職員（企画開発係長）募集情報）",
+          "text": "委託事業に係る不正アクセスによる個人情報の漏えいについて",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-igyoukeieisenmonkanorsyusa_00002.html"
+          "url": "https://www.mhlw.go.jp/stf/newpage_78151.html"
         },
         {
-          "text": "令和８年度「テレワーク推進企業等厚生労働大臣表彰（輝くテレワーク賞)」の受賞者を決定しました～令和９年１月８日（金）に総務大臣表彰と併せて表彰式を開催～",
+          "text": "介護サービス情報公表システム及び電子請求受付システムへの不正アクセス事案について",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/newpage_78017.html"
+          "url": "https://www.mhlw.go.jp/stf/newpage_78152.html"
         },
         {
-          "text": "薬の情報管理に関する記事を公開しました～電子処方箋で薬の情報管理・共有をもっと便利に～",
+          "text": "保存期間の経過していない行政文書の誤廃棄について",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/newpage_78010.html"
+          "url": "https://www.mhlw.go.jp/stf/newpage_78124.html"
         },
         {
-          "text": "人事労務マガジン 特集第251号　「令和8年度生涯現役地域づくり環境整備事業情報交換会」を開催",
+          "text": "令和８年就労条件総合調査の概況",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/newpage_78011.html"
+          "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/26/index.html"
         },
         {
-          "text": "採用情報（任期付職員（デジタル推進専門官又は主査）募集情報）",
+          "text": "令和８年　障害者雇用状況の集計結果",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-digitalsuishinsenmonkan.html"
+          "url": "https://www.mhlw.go.jp/stf/newpage_78061.html"
         },
         {
-          "text": "採用情報（期間業務職員（政策統括官（情報政策担当））募集情報）",
+          "text": "令和８年「高年齢者雇用状況等報告」の集計結果を公表します",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-kenkou_seikatueiseikyoku01_00007.html"
+          "url": "https://www.mhlw.go.jp/stf/newpage_78028.html"
         },
         {
-          "text": "「令和７年度　石綿による疾病に関する労災保険給付などの請求・決定状況まとめ（確定値）」を公表します",
+          "text": "インフルエンザに関する報道発表資料を更新しました",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/newpage_77981.html"
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou_00025.html"
         }
       ],
-      "lastFetchedAt": "2026-12-17",
+      "lastFetchedAt": "2026-12-20",
       "source": "厚生労働省 / Google News"
     }
   ]
