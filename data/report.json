@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "summaries": [
     {
       "id": "finance",
@@ -7,19 +7,24 @@
       "title": "金融資産 — マーケット動向",
       "items": [
         {
-          "text": "｢責任を持ってやってくれ｣…安倍首相､諮問会議で白川日銀総裁を一喝　2％物価目標への道② | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "2012年､デフレが長らく続く日本経済の状況で､安倍首相が日銀総裁･白川方明氏に｢2％物価上昇｣を強く迫りました。インフレ目標政策の曲折と､政権と中央銀行の緊迫した攻防。その舞台裏に迫ります。",
-          "url": "https://toyokeizai.net/articles/-/967765?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "ルビオ国務長官のアテネ演説が映す｢トランプ後｣の保守主義､宗教色を薄めた米国の新たな潮流の行方 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "2028年大統領選も視野に入れたルビオ国務長官のアテネ演説は､古代ギリシャ文明をたたえつつも現代西洋の｢気概｣に警鐘を鳴らしました。その背後にある思想や､｢トランプ後｣の新たな保守の行方とは――。",
+          "url": "https://toyokeizai.net/articles/-/967756?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "日本と台湾をつなぐ｢ラジオ放送100年｣の知られざる歴史､国家統制と技術の壁を乗り越えた放送人たちの創意工夫 | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "2025年に日台ラジオ放送100周年を迎えるにあたり､ラジオ成田とRTI台湾国際放送が共同番組を制作。時代や国境を越えてラジオが果たしてきた役割や､技術進歩だけでなく放送人たちの創意工夫や交流の歴史…",
-          "url": "https://toyokeizai.net/articles/-/967845?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "米オラクル最新決算､クラウドインフラ事業が絶好調　前倒し納入が進み､資金の手当ても完了 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "オラクルは2026年12月14日、2026年9〜11月期の決算を発表しました。総売上は220億ドルで、前年比38%増でした。会社予想を10億ドル近く上回っています。調整後EPSは2.04ドルで、予想…",
+          "url": "https://toyokeizai.net/articles/-/967724?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "トランプ大統領の完全な公私混同だった｢マイアミG20｣､｢場所未定の異常事態27年アメリカG7サミット｣をめぐって議会多数野党･民主党はどう切り込むのか | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "トランプ大統領が自身のリゾートを舞台に開催したG20首脳会議。完全な公私混同でした。2027年のG7サミットはアメリカで行われるが､場所は未定。上下院多数の民主党はどうするのでしょうか。",
-          "url": "https://toyokeizai.net/articles/-/967935?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "〈ルポ〉日本の支援で建った石炭火力のそばで家が海に消える…バングラデシュで起きている異変と住民の危機 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "気候変動の最前線､バングラデシュ。日本の支援で進む発電所建設は現地の暮らしと環境に何をもたらしているのでしょうか。海岸浸食や化石燃料依存の矛盾､不安の声――支援は本当に解決策となり得るのか､現地から…",
+          "url": "https://toyokeizai.net/articles/-/967970?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        },
+        {
+          "text": "｢会計検査院は無名すぎる｣と広報改革に着手､職員の意識を変えHPや報告書のわかりやすさを徹底した | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "2024年会計検査院長となった田中弥生氏は､認知度の低さに衝撃を受け､広報改革に全力を注ぎました。メディアや国民に伝わる情報発信のため､HP刷新や資料改善､報告時期の工夫に挑戦。泥くさい広報改善の舞…",
+          "url": "https://toyokeizai.net/articles/-/967766?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
           "text": "為替の変動、「金融政策判断で非常に重要な要因」＝植田日銀総裁 | ロイター",
@@ -27,19 +32,9 @@
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaV9ENWNWQWNGd3E5VmRPbm9lMHlJUndzWlVOWm5HNkJIa1RZV0ZhazEtY0NlUElBTWlJS0JXcXhNZU1vellnQlNuWEVfcE1uMGxqZVlNTVJXQ0QyYzdOZ3NORkJ5Wi1tdE1LTlFLVlM5OEhPR2YtTnhjVFpJakVoeG5KMmJiTmxkRHFaU1prckc?oc=5"
         },
         {
-          "text": "米国は2027年に2〜3回利上げの見通し、借り入れや資産運用にどう備える",
-          "desc": "米国は2027年に2〜3回利上げの見通し、借り入れや資産運用にどう備える&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xbEVzTnNEQVVyVEt1M2R0MDFUNFhmaGltdmh0Q0s5MHZzN09mbE13NExQYno4Umk1RkZOWXV3NThVNGtucHVLM3VNbVpGazZuRlFJM3NCTmlHMDNrdVczYW1NR2tPVk1qMFN2OUtyS1VGc3poMVF4MXNiNW5ZZ2M?oc=5"
-        },
-        {
           "text": "黒田東彦が予測する「中間選挙後の米国」、追い詰められたトランプ大統領の暴走リスクは？",
           "desc": "黒田東彦が予測する「中間選挙後の米国」、追い詰められたトランプ大統領の暴走リスクは？&nbsp;&nbsp;ダイヤモンド・オンライン",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9MWmdKQVZic2hib09WUVF3NW43QVpfbXVkV1ZfQ3paMmVyQ1YzLWRNc1hEcklDZlMyeWVBTi1IZmVERnBWQWUwYjMtUjA?oc=5"
-        },
-        {
-          "text": "ベッセント氏、FRBは「バックミラーを見過ぎている」－株安の一因に",
-          "desc": "ベッセント氏、FRBは「バックミラーを見過ぎている」－株安の一因に&nbsp;&nbsp;Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qOUJ0cktDVjF0UzBLVEUybV8xcU5UODZoaE5Vc1dxTkRKdnZWVmRWQnZnRFN3M2FfT2lDSl9JZnY5RFVTaTJ2UmRoc29wcFBQMy1kcmNMR3RzTXUyQmdEbG5EZmtpTk4yTmc4OVdKa1BuaUVXSlRj?oc=5"
         },
         {
           "text": "トランプ氏、ＦＲＢが米経済成長阻害と非難",
@@ -47,17 +42,22 @@
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdERiUmJQMUVkNlBPYnBIZFR3eEpqNmZvWmIzMjBtdnJTRkFVY2NKdUx5TnFMcHR2RVlTQmhydk02NlpBa1pXZGo2ajF5bVViQVk2d3BLNXVPTGZUT2paU2ZteUhBSGlfQi1MNzMzWXZkTFpkNElvTzlLLUJsbWE5dXpmenE1RFBCZ2VvMktreWJXa0hOTUtPN2t5QQ?oc=5"
         },
         {
-          "text": "【米国の経済指標の見方】住宅ローンや外貨預金にも影響「米雇用統計は1月8日22時30分発表」家計に関わるポイントをFPが解説（LIMO）",
-          "desc": "【米国の経済指標の見方】住宅ローンや外貨預金にも影響「米雇用統計は1月8日22時30分発表」家計に関わるポイントをFPが解説（LIMO）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaHRjU1c4V1NRdTRYT20zTTc4dmpXaWpXMXFCQmdPTkZhS2sxU2VENy1YUFpNTFg0aThOSDJfTzJnREphRWRlTkxCcF9tcy1kalR2SFVFTGtaQXQ0bGlMSGdEQ3d0LVdjQU5IdVd0MjNHMFJ2dHBhbllMNnVFT1VqdW5QQnF5VWlE?oc=5"
-        },
-        {
           "text": "「低金利時代の財政運営はもはや通用しない」ブランシャールMIT名誉教授に聞く、先進国で特に不安視される日・米・仏の財政の問題点",
           "desc": "「低金利時代の財政運営はもはや通用しない」ブランシャールMIT名誉教授に聞く、先進国で特に不安視される日・米・仏の財政の問題点&nbsp;&nbsp;ダイヤモンド・オンライン",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Uk1Tcy1Tc2tXOUNOMWxKdDkxTU9TVF9jaDZwZHd2NHE1bkVIU1Q3RnN3XzhwY3BOZG9wb3B3dzQyczRaLU11N3dnX3U?oc=5"
+        },
+        {
+          "text": "日銀、7対2で1.5％への利上げ決定：識者はこうみる",
+          "desc": "日銀、7対2で1.5％への利上げ決定：識者はこうみる&nbsp;&nbsp;Reuters",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aMnB3dG9NVHJUWXc3djhKdHJ2VWlxdS11WlFjSDVCaHBBX1VFZVdkVDJJelJwaEU3cUt6dWxTZzZXUHNhQUxBbC1tdldGSFh2bWNKQW5OLXNtblBFMUV0b2xnSUVwdWZRaTNOMDRSb215NWt1bjVJSzg5ZTFpZw?oc=5"
+        },
+        {
+          "text": "「5年以内に米国で債務危機発生の恐れ」ハーバード大学のケネス・ロゴフ教授に聞く“米国依存・ドル依存”の日本が痛手を負う危険",
+          "desc": "「5年以内に米国で債務危機発生の恐れ」ハーバード大学のケネス・ロゴフ教授に聞く“米国依存・ドル依存”の日本が痛手を負う危険&nbsp;&nbsp;ダイヤモンド・オンライン",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9zWGRtZU1ZdEJwQnRrWVF2MnRYcWxyb181SEl2OFgyNU1vTWdWb3kyRl9ZcHlwa09MTWljQUp2M1hYY2lxT1V5VWx3QUY?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-20",
+      "lastFetchedAt": "2026-12-21",
       "source": "東洋経済 / Google News"
     },
     {
@@ -65,6 +65,16 @@
       "icon": "🧠",
       "title": "認知資産 — AI・テクノロジー・科学",
       "items": [
+        {
+          "text": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
+          "desc": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/"
+        },
+        {
+          "text": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
+          "desc": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/"
+        },
         {
           "text": "OpenAI、「GPT-Live",
           "desc": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
@@ -89,19 +99,9 @@
           "text": "「国産AI開発プロジェクト」初の成果、Noetra　LLM2種類を無償提供、非商用・国内組織限定で",
           "desc": "国内大手が出資するAI企業Noetraは、国産AIの開発を推進する「FRONTia（フロンティア）プロジェクト」で、初の成果となる大規模言語モデル（LLM）を開発したと発表した。",
           "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/"
-        },
-        {
-          "text": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中　AWS侵入実験で判明した“ゲームのおとり”の効き目",
-          "desc": "サイバーセキュリティ企業の英Tracebit が公開した研究は、攻撃を仕掛けてくるAIをビデオゲームで足止めできるかを検証した実験だ。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/"
-        },
-        {
-          "text": "Museと“ビデオ通話”できる「ボイスモード」日本で開始　「爽やかな自転車」など21種の声が選べる",
-          "desc": "Museアプリの画面右上の電話アイコンをタップすると、Museとリアルタイムで音声対話でき、会話に応じてMuseの“表情”も変化する。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/"
         }
       ],
-      "lastFetchedAt": "2026-12-20",
+      "lastFetchedAt": "2026-12-21",
       "source": "ITmedia / TechCrunch / JAXA / 理研 / Google News"
     },
     {
@@ -125,6 +125,11 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EN0wtSF94bDVhOFRrYnBlT2EwYm1MZVNad2FTNDdPQ0Q3aURMc2g0bjhjSHJpckhuakthc0JIalZJRlFiaW94cURlaDVYN3RFSXpCc1Q1SHI1eEE?oc=5"
         },
         {
+          "text": "【睡眠の悩み】朝「スッキリ」起きられる人はわずか1割未満 「睡眠の質」を上げるためにどんなことしてる？",
+          "desc": "【睡眠の悩み】朝「スッキリ」起きられる人はわずか1割未満 「睡眠の質」を上げるためにどんなことしてる？&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlU2NlM09Fb29JTi1IWGpjdjdLRFdmZkRPOVo2dGdEd28xOU5YdzNYQnI4YTRMcGhla3NVSEJxemxNQUpvVGtVdFZBcFd3bXlkVzl4NnI3cG1HV2w3ZVcwYlp3MmtaRC05eklYU014RzJTN2hXaTRuaU1wRWd3a2M?oc=5"
+        },
+        {
           "text": "朝までぐっすり眠れない原因は「ビタミンD不足」かも？ 460人の研究で見えた睡眠時間との関連と、専門家が教える正しい向き合い方【海外最新研究】（ウィメンズヘルス）",
           "desc": "朝までぐっすり眠れない原因は「ビタミンD不足」かも？ 460人の研究で見えた睡眠時間との関連と、専門家が教える正しい向き合い方【海外最新研究】（ウィメンズヘルス）&nbsp;&nbsp;Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yMDMtQVRUX0M3UmdfSVZsbHQ1TG1RN1dNMnlhaEtIQzRFSWprbWNabDlmTEkwTFRwekxucllZVDJFaFNlc2RNdjFUb203aEtMVFNsYnF2ZmlTTUMwYnJrdmVwZW43VGhlcUxnSkViMV81SUZXeFU2TmpUWlk2Vnc?oc=5"
@@ -135,17 +140,12 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Hclh1S09QZ042Vm1YNFJCamVoSVozOFZ2Q0cxVm94TVNFTFR4UnZGNE5kbG9zSTBKMXJkMks3Y090UnQ3SnhPNmtPVi13cVdiSUNvMEpuYlhYVDRxYlp2VkNDZFZiV05wekhLUXI2djNHM3d4UWVHVkI4LVcxUlk?oc=5"
         },
         {
-          "text": "５～１５年後の生活習慣病リスク、ＡＩで分析…健診結果から確率予測",
-          "desc": "５～１５年後の生活習慣病リスク、ＡＩで分析…健診結果から確率予測&nbsp;&nbsp;読売新聞",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNakVrdkVnY1d0Z0l1ckNDTnhmN0hsc18xYjVmdFk5ZHdNYlJVejNPcjdWSnYwYTQ0UnB0X3RVWENnc2tjYmZvdTdURmJoYWZXODFrUW1PQ0lYMzFjUXd4X0tQWjQzbDFvbzY4d3NqcFBzOFg3NkZmWVZ3SHV6YlA2Zk9NWFhHT0xIdWRuR2JlX29uTGJxaHc?oc=5"
-        },
-        {
-          "text": "CKDセミナー 2026 : 読売新聞オンライン",
-          "desc": "CKDセミナー 2026 : 読売新聞オンライン&nbsp;&nbsp;読売新聞",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpQndjSDBzX1AwSU03X3BDYjM0SXJJeTdDNHNVd01lLUJiMk1hOU83NFA1Y1UzdXRfV21RVEh4VG1tcENpOXE4U3lyaTJ1S2puOXlYN2VzM2lTb0laYUxZeA?oc=5"
+          "text": "【実機レビュー】1万円以下の「Xiaomi Smart Band 11 」は買い？ 10との違いと使用感 新機能「睡眠管理アシスタント」に注目！",
+          "desc": "【実機レビュー】1万円以下の「Xiaomi Smart Band 11 」は買い？ 10との違いと使用感 新機能「睡眠管理アシスタント」に注目！&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaHBCN0VPUFNqTGVkamZyMHJDSnczTmJsZXFlQTdseTJMR0t3SkIxNXoxWHQzcHpIUmVvMjh6cmhBdDFXYmplejRTbnlpQWlTc2ZCcWwxVHM1bG1tNTN6OEZfeGp3cUVxeWZHcFBDcTFLUV85X2JMTGlaQzRVVnIxd1p1RWpva1px?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-20",
+      "lastFetchedAt": "2026-12-21",
       "source": "Google News"
     },
     {
@@ -159,9 +159,9 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5adFpnSWxiM2ExZklRUlNKWFkxbnhqczhrNDBrVW0xYVNwckVsZ09RVVpRNkJjYU5FS3lLcEg0RWFTcEp4bm1iT1FxSzRRdmVldHRwbHo1NlFxd2wx?oc=5"
         },
         {
-          "text": "60代女性が見直した“当たり前の順番”とは……暮らしが変わる5つの法則の1つ目に「挑戦するから自信がついてくる」 (LIMO)",
-          "desc": "60代女性が見直した“当たり前の順番”とは……暮らしが変わる5つの法則の1つ目に「挑戦するから自信がついてくる」 (LIMO)&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTDROeGh0S0ZEdHptVmE5c2t0WlVMUEFHNl9uUldiX0pHSWNzNkNHUHZwN1FnYm96M001WjhqLVJIdFFGYklxYXMxd19SbThNQzRwNjl1NV9kaFZld0M2RjRfdVdXQ3VxLUdBdHB6MGtsYU5sa241OEpwTDYza1BqN3VfMkxDNTREWWg4ZGZ3?oc=5"
+          "text": "【生活保護の住宅扶助はいくら？】東京23区の家賃上限「ひとり暮らしで月5万3700円」床面積で差も。基準額と特別基準を確認",
+          "desc": "【生活保護の住宅扶助はいくら？】東京23区の家賃上限「ひとり暮らしで月5万3700円」床面積で差も。基準額と特別基準を確認&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOakgwQkJCSEQ0eHFURTlYeWVDaVcwMUtveWFxWENWZ2xZMFN3eVlmOGFjQVF4Sy1VdXQ2amJkYlVKaTdrVGdhSXlWMHlaT3NvRV9vMW1EQlpPRENDZlJ1NDRoZHBYam9BcWhiNlloMS1ZR1RqNVk1LWZQaWdLcmFiX1pWaUl3dXNHRC12aGZB?oc=5"
         },
         {
           "text": "暮らし向きは改善 今後1年は「厳しさ増す」 南都銀系調査 [奈良県]",
@@ -169,27 +169,27 @@
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52NUp0ZzBndmdlM3gxUHZjSG5QU1RaZEplNkt4RGs0SUlQNkNRc1BqTm9ESHpoNVNTaXlLaWUtQ1loWkw0MS1WbVNiQnlhOVdxTzZ0MjhaRFB4bjUzdDR2M2FSLUFPcWc?oc=5"
         },
         {
-          "text": "「丁寧な暮らし」だけじゃない！ 忙しい人ほど使ってほしい「乾物」の意外な実力",
-          "desc": "「丁寧な暮らし」だけじゃない！ 忙しい人ほど使ってほしい「乾物」の意外な実力&nbsp;&nbsp;AERA DIGITAL",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vRDB4cGd4bENxZWtmZ3JDdmljU0FldjhOY2czQnQ0R19NMjRDZHJQZ2FYTTJKWTBoRXpCd3AteUZyTXctWlNBUXNmT29BbURzQjN3UDFCbnQ?oc=5"
-        },
-        {
-          "text": "社説：空前の防衛費増 暮らしと国を危うくせぬか（京都新聞）",
-          "desc": "社説：空前の防衛費増 暮らしと国を危うくせぬか（京都新聞）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fd1h3cVBYX3VOOHpkeGN6ZENHRE4tZjk3Y200cVJQNTRQS3hBajJSa0NpM1piWXB6anhnWlRmSGdCbGYwc1VIaGxka0xOYzh3a0l1TUpud2JxZHdSYmNGdVVnQUpuaWNpYlc3dnVIMzJqMjkwTTd0NFJWM1FsQWs?oc=5"
-        },
-        {
           "text": "ニュースの時間「防災庁＝災害の備えや対応の司令塔」|中学受験情報 朝日みつかるナビ",
           "desc": "ニュースの時間「防災庁＝災害の備えや対応の司令塔」|中学受験情報 朝日みつかるナビ&nbsp;&nbsp;朝日新聞",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0ydWxtRW12aGdCSFV4MU9hbnlralJsZTRwQ0dTd0NudEtyanJyMWpJSG5NR2w1anJZSkZRZHRrc2k2eVlCQUM4ZzlFbG1aWThDUXpsdnRURXFKcTdGcWkteUFVTDBmREk?oc=5"
         },
         {
+          "text": "「自らの命は自らが守る」防災庁など災害への備え呼びかけ 「北海道・三陸沖後発地震注意情報」発表 北海道で最大震度5強地震（FNNプライムオンライン（フジテレビ系））",
+          "desc": "「自らの命は自らが守る」防災庁など災害への備え呼びかけ 「北海道・三陸沖後発地震注意情報」発表 北海道で最大震度5強地震（FNNプライムオンライン（フジテレビ系））&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvV2dLQ3hjSlhGRG1iREtIS1ZaWW5aRmNlbjk5YkdNM2xUakNxQlZYWE5iWWFCUE8yUmRpTkc0OUM5US1vZFdhY0pfLWl1elhLTXZoa05GMWtOOXFybzZEM0ZtdnFoQ3VIUGtCaDFiTkk3NjRySkw1YTdpWUpITUk?oc=5"
+        },
+        {
           "text": "防災庁、企業向け「パートナー制度」新設 災害への備えの実績を評価",
           "desc": "防災庁、企業向け「パートナー制度」新設 災害への備えの実績を評価&nbsp;&nbsp;日本経済新聞",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QVWJfcHJ6bWtQNE5WV3hmMWVpdWh1ZXZEeUtHMmJ5UVlGci1XVXMtMURVVFpfMGhUanVidVNRcUdLVXhLU1hLVnVYbG40clJvb2FORWlUQ1NiNkdyR3d4b3lDNmc0MzBUYWpQaQ?oc=5"
+        },
+        {
+          "text": "8月の記録的な大雨で広い範囲で浸水被害 教訓を生かして地域独自で災害に備える動き オリジナルの防災マップに洪水調整池の整備 避難場所の見直し",
+          "desc": "8月の記録的な大雨で広い範囲で浸水被害 教訓を生かして地域独自で災害に備える動き オリジナルの防災マップに洪水調整池の整備 避難場所の見直し&nbsp;&nbsp;日テレNEWS NNN",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fS3dCS2I0bzQ4Y2lPUy01cy1nZklLbVpreWtXbGVQMWhzTWVtVUJMd2tWSkY2Vjg1SzhUYVVDWG11anhmV0xBMmg2UFdpLWpvSWRoNVJSbnY2M3F0eG84RkdCT24zS01YeVpGTzRVb2ZybVpTV2thdDBPT20zNVU?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-20",
+      "lastFetchedAt": "2026-12-21",
       "source": "Google News"
     },
     {
@@ -198,14 +198,14 @@
       "title": "関係資産 — トレンド・体験",
       "items": [
         {
+          "text": "今週末(12月5日・12月6日)のおでかけにおすすめな関東のイベント10選を紹介！",
+          "desc": "今週末(12月5日・12月6日)のおでかけにおすすめな関東のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hbVVKZ1VxYUNBMjRQLUVMd0Q3TFA0eUZjOFlXMzZrZTFkN0E3TU1YOFZJVGZneE1rWjlJV1BWMk5WQmNDajF4NWFNYkxORmZ3eU1DTkFB0gFbQVVfeXFMTklzTFZIMU94cHdsZlNET3JFOThwVC0ycHZHMTJCM1drRUVVMUVtTkdMX0FqZlpaanYxM21wbnh0dDNkMnh4Z2JqbWFkbzhaRjQ0TDFhaWdQMEw1cw?oc=5"
+        },
+        {
           "text": "今週末(11月14日・11月15日)のおでかけにおすすめな東京都内のイベント5選を紹介！（ウォーカープラス）",
           "desc": "今週末(11月14日・11月15日)のおでかけにおすすめな東京都内のイベント5選を紹介！（ウォーカープラス）&nbsp;&nbsp;Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jMjBiVjRFZWVsTm9fVEZXaTdWT01aeTRsUjdqOFE1aVJ0ZE5BMkZuemZCc0JYU2QxblhUVWdSTmlpSzdPaUFYTm9MRDBjZTJmTHhqQlpzUE5SenVIcnJMQ2lISkFIclZZeUdUV2t3MWJ1dGZsTXgzU1JRYmJhMVU?oc=5"
-        },
-        {
-          "text": "【編集部が選ぶ】今週末(11月28日・29日)の東京都内おすすめイベント9選",
-          "desc": "【編集部が選ぶ】今週末(11月28日・29日)の東京都内おすすめイベント9選&nbsp;&nbsp;ウォーカープラス",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BVVpqZnVGdG5KdjFoZE53NEJ6ZEtDQ0RwWXhEQTBwcWN1U2NaZEdLcmljamtuWG5sSkhuVTAyTEhzSlVXYk1lVlQxOXRoNTZqczNLZ0h30gFbQVVfeXFMUG5kZDJYZG1MQzB2V2dTQWtFYkkzQW8ySzJZWmpscVRXR0Zjc21hVlUzemhXMkRsZHVOaWRQUE1ySmtERDVHSU04dUhlOGpoX29mVnpXMzRQUWVMWQ?oc=5"
         },
         {
           "text": "今週末(12月12日・12月13日)のおでかけにおすすめな関東のイベント10選を紹介！",
@@ -213,27 +213,27 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LeDJhWlJvUGFMNVFIckpkemhqUlNVOU9XRllGVHpRMmpfcW5WTmZLY2RPbnFmc2Ezcm1haUx6aFEzU09kMlNIY3JYMzFCVF9PRFZsa2lB0gFbQVVfeXFMT2t6U0NMS1RNZ1pSU3hsWXJraEVXRlNEaDl6YVo2YjBmdE9wUWpINERlT25CZlZwcWpvSUpjNGhGVGE3aXNnckRlTEE0ZnNEaWVSQVJNTnVvMkxrOA?oc=5"
         },
         {
+          "text": "今週末行きたい！愛知県内で12月19日・20日に開催中のおすすめイベント5選（ウォーカープラス）",
+          "desc": "今週末行きたい！愛知県内で12月19日・20日に開催中のおすすめイベント5選（ウォーカープラス）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DNGxRTmMwSmRnNk5fZGRYVmRTWkhxVldIM2RHVG5seDZtaEJpU2xkY2dqa0FXS0I1UjlZN2NTZTB1YzNsUEM2dFFRT1dfNkgxbUFLN2hGWjlGcGxLMk9jTGxZdGs1Q2VieGlpR0lGZW1tZ2gzaDJRYUJiTlh1bzg?oc=5"
+        },
+        {
           "text": "今週末(12月5日・12月6日)のおでかけにおすすめな九州のイベント10選を紹介！",
           "desc": "今週末(12月5日・12月6日)のおでかけにおすすめな九州のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ic0VkZE9wRkhEUkd5WDRGdzR4MGdWOGp6UjlDRF9pUE1iSWdSbnhDVF9oSG5TTU16TmtpbzZFdTliWWhWTXJtemxxeUFfU3ZvLWN2bjhB0gFbQVVfeXFMUEx6TUlpQWUyQUxRci0xdXdFQ0pUSW00OXU0OWtrU3FmVGVtMk44YkZLU2lYNmluX3VhOFMtOUtUczA0UTVTTHRnTGNZT295N09ydnlwakhsblk2Yw?oc=5"
         },
         {
-          "text": "＜画像2 / 10＞今週末(12月12日・12月13日)のおでかけにおすすめな関東のイベント10選を紹介！",
-          "desc": "＜画像2 / 10＞今週末(12月12日・12月13日)のおでかけにおすすめな関東のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FVjA2Y2swdDY1dTZhU0FCZHd2WDRETzl1VEdIdkFMS204bTc4bnFLZzhROXhOd0VJVGQyTXREd3cwR042STdtZGxnMzh6U0gzbU5Pc0VjVlBQSnN2SFlSTHhZNlhTY01DeHJCZndB?oc=5"
+          "text": "【編集部が選ぶ】東京都内で今週末(12月5日・6日)のおすすめイベント10選",
+          "desc": "【編集部が選ぶ】東京都内で今週末(12月5日・6日)のおすすめイベント10選&nbsp;&nbsp;ウォーカープラス",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IdVJZM2tJalVRbkVzNzU4ZXVkSEVvYkxxMTQyUkY0S3RaMDlZOGlOTW9SbUF2cVprVEpaUW9Eeno3aUoxcW9RUkFZZU00WlI1WWNEbFln0gFbQVVfeXFMUHBmSGZkWVFrUXlUTkJCRGVLZnpHbi1sWG9TVXFvWGhnWmRINlQ5cWFEZm5UeTdIN1ZXTnE1dzcxMGc0YktvQ1Ztcm4tSDlYRFhlUTJTSFpmVk1YQQ?oc=5"
         },
         {
-          "text": "【編集部が選ぶ】東京都内で今週末(12月12日・13日)のおすすめイベント10選",
-          "desc": "【編集部が選ぶ】東京都内で今週末(12月12日・13日)のおすすめイベント10選&nbsp;&nbsp;ウォーカープラス",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43LUFPX2JzUUJyNnBYOU9lNmNsTnZiLUJDYzlhZmJZanRzdFJwZWFOUGJnc0JFNzRmZ0JveDVBZGhXM2w5TzhROENSREdOZ21SWDdJM2Rn0gFbQVVfeXFMTlc4Q0kxVXlBQ09aMldUWEZBUUczbnoyVG5pU2hzZ1FBcFZwWmZ1UDVzeHFIeHV4RFFIZmxTTzh5X0JjbXpMOVJCdmw4R0h6T0JMVmRnWEZfWlVwWQ?oc=5"
-        },
-        {
-          "text": "＜画像2 / 9＞今週末(12月12日・12月13日)のおでかけにおすすめな関西のイベント10選を紹介！",
-          "desc": "＜画像2 / 9＞今週末(12月12日・12月13日)のおでかけにおすすめな関西のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdkt0YThxMFFrNzZQcFBFMmRQWlItNDQxLVZsOUF6S1kxckxZZnBHTTJaTFYzMkVPY0prMnZRSWVGOGNPNU51VzQ1NXZMdWs1RFZ0UTBxMUN3bHItSnktYkxDZUVodnVSZTRQUU1tTktlLXVzOWxiSndaUGtQLXgyaFNyUHpMVHpSVVU1ZG90UHlhUkdpQzVad2hRS1lwU0FZYmNnTWoyQ0ZOSloycFVRYmhWRENaRDdmenpUNTA4dkEwXzNvUElPcEIxRWt5VU11V2VsM3RJRkw1UzVIMWtyMWtOWV9BQ2UwdkxB?oc=5"
+          "text": "今週末(12月5日・12月6日)のおでかけにおすすめな関西のイベント10選を紹介！",
+          "desc": "今週末(12月5日・12月6日)のおでかけにおすすめな関西のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBISkFra3VOTzdTb2pTUVp4ZE9PNGc1U1BOVXdZZkdPWktWSFdST3RaVW1Ha0R3YVQ1cXRSREZXZ3JIdGw5S2Z0N0lHZF9JdnFhSzhBWHR30gFbQVVfeXFMTW5ZYXgwY3dINmNsLURlb243enlhRkVnOHBVaTVZWU82bVpwNEI2b2JuQVdfVkdlV2l3Y3hzTk1ZM2tVWWFEd1Q3MUFoTXhXazliSC1panN0TlZBSQ?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-19",
+      "lastFetchedAt": "2026-12-21",
       "source": "Google News"
     },
     {
@@ -247,14 +247,14 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PcGVrNUdWd1ZURUdGNWdWdGkxQmZPTjYyQkFSNW1ZbEVIbGZKZ29udTNoN0RaaHlxdjFmM3UtVWk5ajU1b29kekYwTnNiODhUemZOVDE4ekFUeXM?oc=5"
         },
         {
+          "text": "ITコンサル転職者の73.2%が年収アップ、平均増加額は107.6万円",
+          "desc": "ITコンサル転職者の73.2%が年収アップ、平均増加額は107.6万円&nbsp;&nbsp;朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XV2pycFpQVzBlRHJwN2dJUUVmQWpreThzc2I4akVRcDU2SmVJMV9aMG1MYzRSMDBsd0o5UjE3TEdQNDNXUUhSM3pNcUhSMEtNUk9CV1BOY0tBMXM?oc=5"
+        },
+        {
           "text": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
           "desc": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析&nbsp;&nbsp;ITmedia",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tRDRESVJKaktlaWxtZHVZYzV3Nk1kT1VIRmtrY3BOdXh4YVRESXRZRFdYdlJieERqX2RFYkFiQklVRnpub2Y4cTRuUGFpdFVoY25rZGNqZVB5VDlJckpkeDk2UlJTcktMMlE?oc=5"
-        },
-        {
-          "text": "「いきなりパワポ」は三流社員？ 今ドキのイケてる資料作成術",
-          "desc": "「いきなりパワポ」は三流社員？ 今ドキのイケてる資料作成術&nbsp;&nbsp;キーマンズネット",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12cElpcWdjQ0J4M0pHSG93ajRKZkVFUl8yR2lUNWlFa1FaZlZmNXZvd21PRjBVYV83TlFBRmhTYkw3dS1KNTNFSHFMQnZaUVI1VmZTN1VsV0x3bmlMMUUzQ1N6c25ldw?oc=5"
         },
         {
           "text": "アイネット、文化的多様性への取り組みを評価する「Cultural Diversity Index（CDI）2026」において「シルバー認証」を取得",
@@ -262,7 +262,7 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSMDF4YXk1bzU2Nkp1YUZhTW0yc2pxYUNIWUpmZ2ROcDhEWFNqby1pX1VmOGZsYlBFWUdIc0hvZlRWNFpPSWRKT0VuOVFnbXBJRHJ6eVVLSzVBbEE?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-20",
+      "lastFetchedAt": "2026-12-21",
       "source": "Google News"
     },
     {
