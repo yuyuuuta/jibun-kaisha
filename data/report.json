@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "summaries": [
     {
       "id": "finance",
@@ -7,24 +7,29 @@
       "title": "金融資産 — マーケット動向",
       "items": [
         {
-          "text": "管理職の｢罰ゲーム｣化をどう打破するか…｢管理職になりたい正社員｣の割合が過去最低になったワケ | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "近年､管理職を志望する正社員が過去最低となり､その背景には業務の高度化や精神的負担､給与面のメリット縮小が影響しています。管理職離れが進む今､企業に求められる対策や､管理職の本当の魅力とは何なのでし…",
-          "url": "https://toyokeizai.net/articles/-/967751?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "臨時国会\"23日閉会\"でもその先は五里霧中､陸自｢私的訓練｣死亡事件が突きつけた高市内閣の深刻すぎる統治不全 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "自衛隊員の｢私的訓練｣死亡事件が政権と国会に深刻な波紋を広げています。高市首相や小泉防衛相のガバナンスへの疑念､そして低下する内閣支持率――。混迷する政局の行方はどうなるのでしょうか。",
+          "url": "https://toyokeizai.net/articles/-/968250?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "｢昔の名前で出ています｣と冷笑される小沢新党､それでも永田町が決して無視できない｢参院5議席｣という数字が持つ意味 | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "｢政界の壊し屋｣と呼ばれた小沢一郎氏が､新たな自由党を旗揚げし再び表舞台に登場しました。永田町では冷淡な反応が相次ぐ中､小沢氏の\"最後の勝負\"は政界にどのような影響を与えるのでしょうか。",
-          "url": "https://toyokeizai.net/articles/-/968131?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "中国が｢雰囲気も成果も想定以上｣と語る米中首脳会談､｢私物化されたG20｣で鮮明になったアメリカの指導力の失墜 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "2026年､マイアミで開かれたG20サミットは､議長国アメリカによる強い私物化や中国偏重が際立ち､多国間協調が揺らぐ異例の展開となりました。日本や新興国の主張も交錯し､世界経済秩序の将来が問われたこ…",
+          "url": "https://toyokeizai.net/articles/-/968056?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "自衛官の｢私的訓練｣死亡事件､イギリス･フランス･ドイツ軍にも存在する過酷な｢しごき｣と暴力を正当化する軍隊文化 | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "自衛隊員の｢私的訓練｣による死亡事件。同様なケースは､欧州の軍隊にも過激な私的訓練や屈辱的な通過儀礼が黙認されてきました。規律や結束を理由に正当化されたその文化が､いまや社会の倫理観や人権意識と鋭く…",
-          "url": "https://toyokeizai.net/articles/-/968052?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "日野自動車と三菱ふそうが統合したトラック大手｢アーチオン｣､足元の販売が想定超 好調の最大要因は？ | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "日野自動車と三菱ふそうトラック・バスが今年4月に設立した持ち株会社ARCHIONは会社計画を超える業績になりそうだ。11月10日に発表した2027年3月期の第2四半期（4～9月）決算は、売上高約1兆…",
+          "url": "https://toyokeizai.net/articles/-/968125?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "6万円割れからの自律反発だけでは限界､2027年｢日経平均7万4000円｣達成への｢3つの条件｣とは何か | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "日経平均株価はメジャーSQ後に自律反発し､上昇の兆しを見せています。しかし､真に上昇するために3つの要素が整うかがカギだと言います。2027年､長期上昇相場の土台は築かれるのでしょうか。（このリード…",
-          "url": "https://toyokeizai.net/articles/-/968063?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "【2株の合計価値は304ドル】イーロン･マスク氏が1株､スペースXが1株…アメリカの子ども920万人に株式配布開始 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "米スペースXとイーロン･マスク氏が､米国の子どもたちの投資口座に約28億ドル分の株式を寄付し始めました。",
+          "url": "https://toyokeizai.net/articles/-/968179?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        },
+        {
+          "text": "アンソロピックが｢オーパス｣｢ソネット｣新モデルを発表､コーディングや専門業務への対応能力を高めつつ安全策強化 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "AI開発企業アンソロピックが発表した｢クロード･オーパス5.6｣と｢クロード･ソネット5.6｣は､コーディングや専門業務に特化した機能強化と価格維持を両立。安全性の強化や3Dモデル作成機能にも注目が…",
+          "url": "https://toyokeizai.net/articles/-/968178?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
           "text": "米国のインフレと金融政策が株価に与える影響は？",
@@ -47,17 +52,12 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qOUJ0cktDVjF0UzBLVEUybV8xcU5UODZoaE5Vc1dxTkRKdnZWVmRWQnZnRFN3M2FfT2lDSl9JZnY5RFVTaTJ2UmRoc29wcFBQMy1kcmNMR3RzTXUyQmdEbG5EZmtpTk4yTmc4OVdKa1BuaUVXSlRj?oc=5"
         },
         {
-          "text": "日銀、7対2で1.5％への利上げ決定：識者はこうみる",
-          "desc": "日銀、7対2で1.5％への利上げ決定：識者はこうみる&nbsp;&nbsp;Reuters",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aMnB3dG9NVHJUWXc3djhKdHJ2VWlxdS11WlFjSDVCaHBBX1VFZVdkVDJJelJwaEU3cUt6dWxTZzZXUHNhQUxBbC1tdldGSFh2bWNKQW5OLXNtblBFMUV0b2xnSUVwdWZRaTNOMDRSb215NWt1bjVJSzg5ZTFpZw?oc=5"
-        },
-        {
-          "text": "アングル：主要中銀、そろって引き締めの流れに変化 ＢＯＥとＥＣＢは一時休止も",
-          "desc": "アングル：主要中銀、そろって引き締めの流れに変化 ＢＯＥとＥＣＢは一時休止も&nbsp;&nbsp;Reuters",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZVZsYXhqdDV2d0RVYm5HRG9xaEpVM3hDX19fenVfbWpJZ0hacUtXZmJ5b3g0QXpQV2pLUGU2dzBibVF6U194TGJCZjZUYWY3TDYyTzFmYVJHR1cxQldDbTQ3MEc5a1o4d3RRY1gtZkJtTy0tQ2ljcWhpTGdmdmF6d2VDZmFuUWY1WEFxdTRaR2Q?oc=5"
+          "text": "COMMENTARY: コラム：2026年金融市場を振り返る5つのチャート ドル高進行 エヌビディア株急落",
+          "desc": "COMMENTARY: コラム：2026年金融市場を振り返る5つのチャート ドル高進行 エヌビディア株急落&nbsp;&nbsp;Reuters",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wMmRyanJhWHUyclA1aEE5aGtoSDBtSkoyT0xwaUkwdHlsSHNJRU9GMHJDUW8wSXNqeDhBSzV0cW54a1g4NUZhM203N0dFbW1IWkVqaTctNVFIbnBMTHJOYm5RRTNRQlFOM0YzSXo5Q1dVM2syanVEOVR0NlNWUQ?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-22",
+      "lastFetchedAt": "2026-12-23",
       "source": "東洋経済 / Google News"
     },
     {
@@ -66,42 +66,42 @@
       "title": "認知資産 — AI・テクノロジー・科学",
       "items": [
         {
-          "text": "来年もソフトウェア開発を続けますか？　AIで職を離れる人、残って役割を変える人、燃え尽きを訴える人",
-          "desc": "2026年12月、開発者が自身の進路や仕事の疲れについてつづった文章が、国内外で相次いで注目を集めた。職を離れる人、残って役割を変える人、開発を続けながらも疲れを感じている人。こうした3つのパターンと、それぞれに寄せられた数百件の反応を整理し、来年に向けて自分に問い掛けておきたいことをまとめる。",
-          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html"
+          "text": "AI「Muse」からメルカリに出品できる　専用コネクタ追加",
+          "desc": "Museのコネクタ設定画面でメルカリにログインし、アクセス権限を付与すれば、Museから出品したり、出品した商品を管理したりできる。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292/"
         },
         {
-          "text": "AIが「アイス販売を禁止せよ」と言う理由――相関と因果を混同する『AIの罠』",
-          "desc": "AI技術が普及する現代、AIの出力を“うのみ”にせず適切に使いこなすためには何が必要でしょうか。第1回となる本稿では、「予測（相関）」と「原因（因果）」という2つの視点からAIの仕組みと限界を整理し、AIと向き合うための「数学の地図」の全体像を解説します。",
-          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news005.html"
+          "text": "「Claude Codeを使いこなす社内FDE」を育てるには？　具体策をまとめた無料資料",
+          "desc": "AIで業務改善を進めたいという各部署の要望に、情報システム部門だけで応えるには限界がある。解決策になり得るのが、現業部門の従業員を“開発の担い手”に育てることだ。その進め方をまとめた資料の内容とは。",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news043.html"
         },
         {
-          "text": "「国内フルスクラッチで最高水準の性能」うたうAIモデル公開、Third Intelligence　商用利用も可",
-          "desc": "AI開発企業のThird Intelligenceは、AIモデル「edama-petit-0.1」を公開した。「国内で開発されたフルスクラッチの言語モデルとして最高水準の総合性能」としている。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004261/"
+          "text": "AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新　チームの規模も半分に",
+          "desc": "大手保険ブローカーのMarshに所属する社員らが発表した論文「Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market」は、大規模言語モデル（LLM）でコードを生成するAI（コーディングエージェント）を前提に、ロンドン市場向けの保険・再保険手配プラットフォーム「Broker WorkBench」の開発プロセスを作り直した経緯をまとめた実践報告だ。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/"
         },
         {
-          "text": "レオパレス21など不動産32社のAI活用事例集　「使ったツール」「効果の測定条件」も分かる",
-          "desc": "くるみバディは、不動産仲介・賃貸管理会社の国内外32社によるAI導入事例をまとめた資料の無料提供を始めた。利用ツールや効果の測定条件、AIと担当者の役割分担まで分かるという。その中身とは。",
-          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news029.html"
+          "text": "「全エンジニアにDGX Spark配布」から1年……費用対効果は？　数千万投資の不動産テック企業に聞いた",
+          "desc": "トグルHDの「全エンジニアにDGX Spark配布」から1年。費用対効果は……？",
+          "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004032/"
         },
         {
-          "text": "日本IBM社長が語る、AI時代の「ITコスト」 ベンダーが狙う“新たな顧客”はどう変わる？",
-          "desc": "AIエージェントはベンダーにとって新規顧客の獲得につながるのか。筆者のこの問いに、日本IBMの村田将輝社長は「新規」の捉え方そのものが変わると答えた。AI活用でITコストのかけ方がどう変わり、ユーザー企業とベンダーの関係にどう響くのかを探る。",
-          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news063.html"
+          "text": "年末年始は「Claude」の利用枠が2倍に　「Opus 5.6を楽しんで」　有料ユーザー向け",
+          "desc": "米Anthropicが、AIサービス「Claude」の利用枠を2倍にする期間限定キャンペーンを開催中だ。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/"
         },
         {
-          "text": "AIの“PoC止まり”を招く「回答根拠が分からない」「導入効果が読めない」を解消するサービス",
-          "desc": "AIの活用をPoCで終わらせず、本番業務に広げたい――。その実現を支援する仕組みとして、SCSKが提供するのが「NebulaShift AI-Ready データ基盤」のAWS版だ。どのような仕組みでAIの業務活用を支えるのか。",
-          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news025.html"
+          "text": "エージェンティックAIで72％が予算超過　見落とされがちな「推論以外」のコストとは",
+          "desc": "エージェンティックAIへの支出が過去12カ月間で予算を超過した組織は72％に上ることを、IDCが明らかにした。推論コストは支出の一部にとどまり、品質評価やレッドチーミング、人材の確保にかかる費用を予算計画に計上していない組織が多いという。",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html"
         },
         {
-          "text": "AIトークンを浪費しない「常時稼働」とは？　無期限、無監視で動くエージェントを支える5つの基本構成要素",
-          "desc": "Anthropicは公式ブログで、「常時稼働型エージェント」の動作サイクル、アーキテクチャの主要な基本構成要素、これらが相互に連携する仕組みを解説した。",
-          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news026.html"
+          "text": "大塚商会が「AI社員」にAIエージェントを組み込み　メール処理1日100件超、通話分析も自動化",
+          "desc": "大塚商会の営業支援センターは、RPAなどにも社員IDを割り振り、「AI社員」として業務の一部を担わせている。その第4段階としてAIエージェントの開発を進め、既存システムとの連携やAI社員の管理方法を整備している。",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html"
         }
       ],
-      "lastFetchedAt": "2026-12-22",
+      "lastFetchedAt": "2026-12-23",
       "source": "ITmedia / TechCrunch / JAXA / 理研 / Google News"
     },
     {
@@ -120,11 +120,6 @@
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVdiR3hTNWFZNENUZUIyYURpM0dLWHZHbzJYMk1xM1lBVXl5SHNIZ01NNE1uVTZMNng5aFJfd21KMkVBSmZyTEJ4bXVBTVF5UmQwalFFckY1NWc4Y3ZvYVFaUXFrakRLSnY0R1hjbDNKV01UZE9NeXdCWG14WjV4aF9fUmlDRUR2eXZ2dURoQQ?oc=5"
         },
         {
-          "text": "衣服内を理想の湿度・温度へ調整 睡眠負債の解消をテクノロジーでサポートする『コントロールα 睡眠ウエア』を新発売",
-          "desc": "衣服内を理想の湿度・温度へ調整 睡眠負債の解消をテクノロジーでサポートする『コントロールα 睡眠ウエア』を新発売&nbsp;&nbsp;朝日新聞",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EN0wtSF94bDVhOFRrYnBlT2EwYm1MZVNad2FTNDdPQ0Q3aURMc2g0bjhjSHJpckhuakthc0JIalZJRlFiaW94cURlaDVYN3RFSXpCc1Q1SHI1eEE?oc=5"
-        },
-        {
           "text": "朝までぐっすり眠れない原因は「ビタミンD不足」かも？ 460人の研究で見えた睡眠時間との関連と、専門家が教える正しい向き合い方【海外最新研究】（ウィメンズヘルス）",
           "desc": "朝までぐっすり眠れない原因は「ビタミンD不足」かも？ 460人の研究で見えた睡眠時間との関連と、専門家が教える正しい向き合い方【海外最新研究】（ウィメンズヘルス）&nbsp;&nbsp;Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yMDMtQVRUX0M3UmdfSVZsbHQ1TG1RN1dNMnlhaEtIQzRFSWprbWNabDlmTEkwTFRwekxucllZVDJFaFNlc2RNdjFUb203aEtMVFNsYnF2ZmlTTUMwYnJrdmVwZW43VGhlcUxnSkViMV81SUZXeFU2TmpUWlk2Vnc?oc=5"
@@ -133,6 +128,11 @@
           "text": "眠れない夜は「昔の恋人」を思い浮かべる？ 92歳英大物女優ジュディ・デンチが明かした、医師も認める\"意外すぎる\"入眠法とは",
           "desc": "眠れない夜は「昔の恋人」を思い浮かべる？ 92歳英大物女優ジュディ・デンチが明かした、医師も認める\"意外すぎる\"入眠法とは&nbsp;&nbsp;Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Hclh1S09QZ042Vm1YNFJCamVoSVozOFZ2Q0cxVm94TVNFTFR4UnZGNE5kbG9zSTBKMXJkMks3Y090UnQ3SnhPNmtPVi13cVdiSUNvMEpuYlhYVDRxYlp2VkNDZFZiV05wekhLUXI2djNHM3d4UWVHVkI4LVcxUlk?oc=5"
+        },
+        {
+          "text": "入浴で認知症リスクが低下。冷え改善や免疫力アップにもつながる「冬のお風呂」の健康効果 (家庭画報.com)",
+          "desc": "入浴で認知症リスクが低下。冷え改善や免疫力アップにもつながる「冬のお風呂」の健康効果 (家庭画報.com)&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOXzhuWnB6aUs3RWp6X2pjS2taaFRSZ3RoMGdtVU9aeEJIcVZMamRlSWllaVBJUG1tSHZ0WldsTXVUNDItNjNKd21CeUUyQmF1MmYySm9ick9vVTA5REhnTGJ4TDd4T29Lbi1IOUVTQU1UN3dhT1lFNFdQaXRad1owdGZnM3FnZFg3TlRrdnJB?oc=5"
         },
         {
           "text": "【実機レビュー】1万円以下の「Xiaomi Smart Band 11 」は買い？ 10との違いと使用感 新機能「睡眠管理アシスタント」に注目！",
@@ -145,7 +145,7 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazZzempQeTR0NFBtRGYyblJQQm1XWkZPaElIcUdUMUN3ZUNiTEl1N3lfQV9aQjVPS1AwT3pjVmU1Qnk5QXpRcW8wZ1lSR21jUjJjOHhva3JHZEhRZlZUR2dQQVlNWlhYQWQ0bnNTb1hpS1JkYmVNcGFZN1hSMXgzLVRVUWRCVmk1?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-22",
+      "lastFetchedAt": "2026-12-23",
       "source": "Google News"
     },
     {
@@ -159,16 +159,6 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5adFpnSWxiM2ExZklRUlNKWFkxbnhqczhrNDBrVW0xYVNwckVsZ09RVVpRNkJjYU5FS3lLcEg0RWFTcEp4bm1iT1FxSzRRdmVldHRwbHo1NlFxd2wx?oc=5"
         },
         {
-          "text": "来年4月から2年間 飲食料品の消費税1%へ 暮らしはどう変わる？外食から自炊へ変化も 期待と不安【長野】",
-          "desc": "来年4月から2年間 飲食料品の消費税1%へ 暮らしはどう変わる？外食から自炊へ変化も 期待と不安【長野】&nbsp;&nbsp;日テレNEWS NNN",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPemNDbHliaHR2NWEyX2Y5by1oLU1lNkRLd2FTNlZSQm1UcjZuR3RnOS1aWGV1bkc2MHc4TFlqTlUtM1V4V3RTLUxfV3l0aFlYVmYwOU0xQW9PQk1iNHZNU0tLMWloWkpySFpfM01ZY0F2Q1E4ZHRrdzN0Q1lEYjgxbDc0TUtVODg?oc=5"
-        },
-        {
-          "text": "暮らし向きは改善 今後1年は「厳しさ増す」 南都銀系調査 [奈良県]",
-          "desc": "暮らし向きは改善 今後1年は「厳しさ増す」 南都銀系調査 [奈良県]&nbsp;&nbsp;朝日新聞",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52NUp0ZzBndmdlM3gxUHZjSG5QU1RaZEplNkt4RGs0SUlQNkNRc1BqTm9ESHpoNVNTaXlLaWUtQ1loWkw0MS1WbVNiQnlhOVdxTzZ0MjhaRFB4bjUzdDR2M2FSLUFPcWc?oc=5"
-        },
-        {
           "text": "日本・アメリカの防災意識と、 共通して大切な「ある備え」とは",
           "desc": "日本・アメリカの防災意識と、 共通して大切な「ある備え」とは&nbsp;&nbsp;朝日新聞",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ycFJWMFJaRE9rd2RISHpYNzBGVV9xQnhsQXM3RndvU2VpcHZvcFEzNHVPSWJYbnpPeWNMcFFjaGZTVmI5WFFwT2tBU1dFdw?oc=5"
@@ -179,17 +169,22 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvV2dLQ3hjSlhGRG1iREtIS1ZaWW5aRmNlbjk5YkdNM2xUakNxQlZYWE5iWWFCUE8yUmRpTkc0OUM5US1vZFdhY0pfLWl1elhLTXZoa05GMWtOOXFybzZEM0ZtdnFoQ3VIUGtCaDFiTkk3NjRySkw1YTdpWUpITUk?oc=5"
         },
         {
-          "text": "防災庁、企業向け「パートナー制度」新設 災害への備えの実績を評価",
-          "desc": "防災庁、企業向け「パートナー制度」新設 災害への備えの実績を評価&nbsp;&nbsp;日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QVWJfcHJ6bWtQNE5WV3hmMWVpdWh1ZXZEeUtHMmJ5UVlGci1XVXMtMURVVFpfMGhUanVidVNRcUdLVXhLU1hLVnVYbG40clJvb2FORWlUQ1NiNkdyR3d4b3lDNmc0MzBUYWpQaQ?oc=5"
+          "text": "備えあれば、うれしいあり 防災について知る「あそぼうさいフェス」 [愛媛県]",
+          "desc": "備えあれば、うれしいあり 防災について知る「あそぼうさいフェス」 [愛媛県]&nbsp;&nbsp;朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WaXNTSmNmWEk5SGZpM3ptRjNBZ3l4YUZFUk1GYW9MX0VTVk51SGtOb1gxcWtqYkJiWmVsWkFiSDlCR3VjRTZuVkNxcXdyT2xQYnhuZjVfcjVQZmJrVHcxcVA0bENWdDg?oc=5"
         },
         {
-          "text": "8月の記録的な大雨で広い範囲で浸水被害 教訓を生かして地域独自で災害に備える動き オリジナルの防災マップに洪水調整池の整備 避難場所の見直し",
-          "desc": "8月の記録的な大雨で広い範囲で浸水被害 教訓を生かして地域独自で災害に備える動き オリジナルの防災マップに洪水調整池の整備 避難場所の見直し&nbsp;&nbsp;日テレNEWS NNN",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fS3dCS2I0bzQ4Y2lPUy01cy1nZklLbVpreWtXbGVQMWhzTWVtVUJMd2tWSkY2Vjg1SzhUYVVDWG11anhmV0xBMmg2UFdpLWpvSWRoNVJSbnY2M3F0eG84RkdCT24zS01YeVpGTzRVb2ZybVpTV2thdDBPT20zNVU?oc=5"
+          "text": "過去の災害から「大地震に備える」 鹿児島大学で防災意識高めるシンポジウム （KKB鹿児島放送）",
+          "desc": "過去の災害から「大地震に備える」 鹿児島大学で防災意識高めるシンポジウム （KKB鹿児島放送）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54cWNiMHZub0pIUDIwUzYyWFdaYXhxTEUwbzA2UUtLaXM2TlQzbUJUTmdrdkp6Z0hfeFU5YkhISko2TkQwUVFFdW9IUVhmclQ5MkV4QUVtckpidEVub2pqSnoxM2dPTFNYa3FialNDcUMxZUplSTM3MzVhNzduVGM?oc=5"
+        },
+        {
+          "text": "AI使った対話型の移住相談 道内市町村の“移住情報”や“支援制度”が24時間相談可能に 北海道",
+          "desc": "AI使った対話型の移住相談 道内市町村の“移住情報”や“支援制度”が24時間相談可能に 北海道&nbsp;&nbsp;日テレNEWS NNN",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkQmN1cTRBLUtzaGlDSTlHOFV1bXJyOHdXUEV0d3N4WEVOTnpCYlJzYnZDWlBodkJ2N1IzeDYwSlZkcENBMVB5Nk5GQ0hQV2VsMEVKU2JJeFY1REgzZUlsa1FEZ3d6NHZ6dFVMU1NSTjhIUzhaVEx3THItczRLdTQ?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-22",
+      "lastFetchedAt": "2026-12-23",
       "source": "Google News"
     },
     {
@@ -198,19 +193,9 @@
       "title": "関係資産 — トレンド・体験",
       "items": [
         {
-          "text": "今週末(12月5日・12月6日)のおでかけにおすすめな関東のイベント10選を紹介！",
-          "desc": "今週末(12月5日・12月6日)のおでかけにおすすめな関東のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hbVVKZ1VxYUNBMjRQLUVMd0Q3TFA0eUZjOFlXMzZrZTFkN0E3TU1YOFZJVGZneE1rWjlJV1BWMk5WQmNDajF4NWFNYkxORmZ3eU1DTkFB0gFbQVVfeXFMTklzTFZIMU94cHdsZlNET3JFOThwVC0ycHZHMTJCM1drRUVVMUVtTkdMX0FqZlpaanYxM21wbnh0dDNkMnh4Z2JqbWFkbzhaRjQ0TDFhaWdQMEw1cw?oc=5"
-        },
-        {
-          "text": "今週末(11月14日・11月15日)のおでかけにおすすめな東京都内のイベント5選を紹介！（ウォーカープラス）",
-          "desc": "今週末(11月14日・11月15日)のおでかけにおすすめな東京都内のイベント5選を紹介！（ウォーカープラス）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jMjBiVjRFZWVsTm9fVEZXaTdWT01aeTRsUjdqOFE1aVJ0ZE5BMkZuemZCc0JYU2QxblhUVWdSTmlpSzdPaUFYTm9MRDBjZTJmTHhqQlpzUE5SenVIcnJMQ2lISkFIclZZeUdUV2t3MWJ1dGZsTXgzU1JRYmJhMVU?oc=5"
-        },
-        {
-          "text": "今週末(12月12日・12月13日)のおでかけにおすすめな関東のイベント10選を紹介！",
-          "desc": "今週末(12月12日・12月13日)のおでかけにおすすめな関東のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LeDJhWlJvUGFMNVFIckpkemhqUlNVOU9XRllGVHpRMmpfcW5WTmZLY2RPbnFmc2Ezcm1haUx6aFEzU09kMlNIY3JYMzFCVF9PRFZsa2lB0gFbQVVfeXFMT2t6U0NMS1RNZ1pSU3hsWXJraEVXRlNEaDl6YVo2YjBmdE9wUWpINERlT25CZlZwcWpvSUpjNGhGVGE3aXNnckRlTEE0ZnNEaWVSQVJNTnVvMkxrOA?oc=5"
+          "text": "今週末(12月5日・12月6日)のおでかけにおすすめな九州のイベント10選を紹介！",
+          "desc": "今週末(12月5日・12月6日)のおでかけにおすすめな九州のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ic0VkZE9wRkhEUkd5WDRGdzR4MGdWOGp6UjlDRF9pUE1iSWdSbnhDVF9oSG5TTU16TmtpbzZFdTliWWhWTXJtemxxeUFfU3ZvLWN2bjhB0gFbQVVfeXFMUEx6TUlpQWUyQUxRci0xdXdFQ0pUSW00OXU0OWtrU3FmVGVtMk44YkZLU2lYNmluX3VhOFMtOUtUczA0UTVTTHRnTGNZT295N09ydnlwakhsblk2Yw?oc=5"
         },
         {
           "text": "今週末行きたい！愛知県内で12月19日・20日に開催中のおすすめイベント5選（ウォーカープラス）",
@@ -218,9 +203,9 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DNGxRTmMwSmRnNk5fZGRYVmRTWkhxVldIM2RHVG5seDZtaEJpU2xkY2dqa0FXS0I1UjlZN2NTZTB1YzNsUEM2dFFRT1dfNkgxbUFLN2hGWjlGcGxLMk9jTGxZdGs1Q2VieGlpR0lGZW1tZ2gzaDJRYUJiTlh1bzg?oc=5"
         },
         {
-          "text": "今週末(12月5日・12月6日)のおでかけにおすすめな九州のイベント10選を紹介！",
-          "desc": "今週末(12月5日・12月6日)のおでかけにおすすめな九州のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ic0VkZE9wRkhEUkd5WDRGdzR4MGdWOGp6UjlDRF9pUE1iSWdSbnhDVF9oSG5TTU16TmtpbzZFdTliWWhWTXJtemxxeUFfU3ZvLWN2bjhB0gFbQVVfeXFMUEx6TUlpQWUyQUxRci0xdXdFQ0pUSW00OXU0OWtrU3FmVGVtMk44YkZLU2lYNmluX3VhOFMtOUtUczA0UTVTTHRnTGNZT295N09ydnlwakhsblk2Yw?oc=5"
+          "text": "今週末(12月12日・12月13日)のおでかけにおすすめな北海道のイベント10選を紹介！",
+          "desc": "今週末(12月12日・12月13日)のおでかけにおすすめな北海道のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aNm04a1VDNlBJTWtsaTE1eDE5eE10WE5XelJRRHUxSzE1ZjFqVk02Rko5VTk5bVVtcmJUNk9ob3dSTm5Wa2lPMm1MXzQxd1VoWnEtT1hR0gFbQVVfeXFMTzMzSlczTEllX0JQVTJMZ1JydFhfRUxlSUlrRjN5enFPSlJ4NzRlRG00T0RsUXlhNmp1aFVmczJKZFdlcHpHSDRhVTczTFk3SVVJZ3l3TzVJa09YRQ?oc=5"
         },
         {
           "text": "【編集部が選ぶ】東京都内で今週末(12月5日・6日)のおすすめイベント10選",
@@ -231,9 +216,19 @@
           "text": "今週末(12月5日・12月6日)のおでかけにおすすめな関西のイベント10選を紹介！",
           "desc": "今週末(12月5日・12月6日)のおでかけにおすすめな関西のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBISkFra3VOTzdTb2pTUVp4ZE9PNGc1U1BOVXdZZkdPWktWSFdST3RaVW1Ha0R3YVQ1cXRSREZXZ3JIdGw5S2Z0N0lHZF9JdnFhSzhBWHR30gFbQVVfeXFMTW5ZYXgwY3dINmNsLURlb243enlhRkVnOHBVaTVZWU82bVpwNEI2b2JuQVdfVkdlV2l3Y3hzTk1ZM2tVWWFEd1Q3MUFoTXhXazliSC1panN0TlZBSQ?oc=5"
+        },
+        {
+          "text": "＜画像2 / 10＞今週末(12月12日・12月13日)のおでかけにおすすめな関東のイベント10選を紹介！",
+          "desc": "＜画像2 / 10＞今週末(12月12日・12月13日)のおでかけにおすすめな関東のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FVjA2Y2swdDY1dTZhU0FCZHd2WDRETzl1VEdIdkFMS204bTc4bnFLZzhROXhOd0VJVGQyTXREd3cwR042STdtZGxnMzh6U0gzbU5Pc0VjVlBQSnN2SFlSTHhZNlhTY01DeHJCZndB?oc=5"
+        },
+        {
+          "text": "【編集部が選ぶ】東京都内で今週末(12月12日・13日)のおすすめイベント10選",
+          "desc": "【編集部が選ぶ】東京都内で今週末(12月12日・13日)のおすすめイベント10選&nbsp;&nbsp;ウォーカープラス",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43LUFPX2JzUUJyNnBYOU9lNmNsTnZiLUJDYzlhZmJZanRzdFJwZWFOUGJnc0JFNzRmZ0JveDVBZGhXM2w5TzhROENSREdOZ21SWDdJM2Rn0gFbQVVfeXFMTlc4Q0kxVXlBQ09aMldUWEZBUUczbnoyVG5pU2hzZ1FBcFZwWmZ1UDVzeHFIeHV4RFFIZmxTTzh5X0JjbXpMOVJCdmw4R0h6T0JMVmRnWEZfWlVwWQ?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-21",
+      "lastFetchedAt": "2026-12-23",
       "source": "Google News"
     },
     {
@@ -256,42 +251,42 @@
       "title": "制度資産 — 制度・法律",
       "items": [
         {
-          "text": "委託事業に係る不正アクセスによる個人情報の漏えいについて",
+          "text": "令和９年度介護報酬改定に関する審議報告",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/newpage_78151.html"
+          "url": "https://www.mhlw.go.jp/stf/newpage_78273.html"
         },
         {
-          "text": "介護サービス情報公表システム及び電子請求受付システムへの不正アクセス事案について",
+          "text": "「人口動態統計速報」令和８（2026）年10月分",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/newpage_78152.html"
+          "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/s2026/10.html"
         },
         {
-          "text": "保存期間の経過していない行政文書の誤廃棄について",
+          "text": "令和６年社会保障に関する意識調査について",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/newpage_78124.html"
+          "url": "https://www.mhlw.go.jp/stf/houdou/102-1_r06kekka.html"
         },
         {
-          "text": "令和８年就労条件総合調査の概況",
+          "text": "労働経済動向調査（令和８(2026)年11月）の概況",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/26/index.html"
+          "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/koyou/keizai/2611/"
         },
         {
-          "text": "令和８年　障害者雇用状況の集計結果",
+          "text": "労働者派遣事業及び有料の職業紹介事業の許可を取り消しました",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/newpage_78061.html"
+          "url": "https://www.mhlw.go.jp/stf/newpage_78037.html"
         },
         {
-          "text": "令和８年「高年齢者雇用状況等報告」の集計結果を公表します",
+          "text": "医薬品医療機器等法に基づく行政処分について",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/newpage_78028.html"
+          "url": "https://www.mhlw.go.jp/stf/newpage_78212.html"
         },
         {
-          "text": "インフルエンザに関する報道発表資料を更新しました",
+          "text": "日本ゲノム医療推進機構（GeMJ）においてデータ利活用サービス（プレ検索（簡易版・詳細版））を開始しました",
           "desc": "",
-          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou_00025.html"
+          "url": "https://www.mhlw.go.jp/stf/newpage_78150.html"
         }
       ],
-      "lastFetchedAt": "2026-12-20",
+      "lastFetchedAt": "2026-12-23",
       "source": "厚生労働省 / Google News"
     }
   ]
