@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "summaries": [
     {
       "id": "finance",
@@ -7,24 +7,34 @@
       "title": "金融資産 — マーケット動向",
       "items": [
         {
-          "text": "〈撤退ラッシュ？〉日本企業の中国ビジネスは激減しているのか…現場で見た｢去る企業､踏みとどまる企業｣の決定的違い | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "中国に進出した日本企業は今､大きな転換点を迎えています。過去最多の撤退･拠点閉鎖が進む一方､大手企業は拠点を整理しつつも生き残りを図り､中小企業の明暗も分かれています。中国ビジネスの現状と企業が模索…",
-          "url": "https://toyokeizai.net/articles/-/968262?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "｢働いて､働いて…｣宣言から1年余､高市首相はなぜ\"正式会見\"を避けたのか？ ｢12分会見｣に透ける官邸\"内向き志向\"の是非 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "政権の実績を誇示する一方で､異例の短時間\"ぶら下がり会見\"で臨時国会に幕を下ろした高市首相。その深層心理はどのようなものだったのでしょうか。｢働いて､働いて…｣宣言から1年余りを経た､初の女性宰相の…",
+          "url": "https://toyokeizai.net/articles/-/968511?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "政府は〈楽観的になりがち〉な経済予測､では民間シンクタンクなら当てられるのか？そして注目度高い日銀との優劣は？ | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "毎年注目を集める経済予測ですが､その的中率に目を向ける機会は意外と少ないものです。政府･民間･日銀､それぞれの予測精度や傾向にはどのような違いがあるのでしょうか。本記事で｢経済予測の通信簿｣として徹…",
-          "url": "https://toyokeizai.net/articles/-/968069?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "OKY（お前､来てやってみろ）…\"何となく怖い国\"とみなされがちな中国でビジネス最前線に立つ駐在員たちの本音 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "中国ビジネスの現場は今､急速な変化と混乱に直面しています。名門ゴルフ場の閉鎖から駐在員減少､日中関係悪化の余波､人材確保の難しさまで､最前線で奮闘する駐在員のリアルな声を紹介します。",
+          "url": "https://toyokeizai.net/articles/-/968386?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "マオタイを振る舞うと支払いを待ってくれる…中国企業の資金繰りを支えてきた｢酒の信用力｣の正体 | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "中国の高級白酒｢マオタイ酒｣が企業間取引の信頼構築にどう影響するのか､経済学の最新論文が明らかにします。格付けの象徴にとどまらず､酒席での一杯が信用供与に直結する理由とは？酒とコネが織りなす独特のビ…",
-          "url": "https://toyokeizai.net/articles/-/968162?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "〈自動車失速の陰で…〉中国で店舗倍増のアシックス､世界への足場とするパナソニック､もう単なる工場でも市場でもない | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "中国市場でのビジネス環境が激変する中､日本企業は中国を再定義し始めています。進化する中国ビジネスの最前線に迫ります。",
+          "url": "https://toyokeizai.net/articles/-/968266?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "誰もがスマホで円を売る時代､実質金利マイナスと資金流出で円安の構造的リスクが増幅し2027年は1ドル170円台へ | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "歴史的円安から脱却しつつある2026年､しかし27兆円もの円買い介入や一時的な要因の陰に､日本経済の構造的な弱さが潜んでいます。今後､日本の金利や国際情勢は円にどう影響するのでしょうか。",
-          "url": "https://toyokeizai.net/articles/-/968216?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "アメリカより日本のGDP速報の予測精度が劣るのはエコノミストの能力の問題なのか？予測外れのサプライズは政策も左右 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "経済予測はどこまで当たるのか――長年のデータをもとに熟練エコノミストが徹底検証した｢経済予測の通信簿｣シリーズ。日本とアメリカの四半期GDP速報予測を比較し､予測誤差やその原因､統計の透明性に迫りま…",
+          "url": "https://toyokeizai.net/articles/-/968070?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        },
+        {
+          "text": "社員は｢社名入り作業服での買い物NG｣､幹部は｢使い捨て携帯｣…ロシアを警戒する欧州防衛企業の異様すぎる日常 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "ウクライナへの軍事支援を巡り､ドイツなど欧州の防衛関連企業がロシアの暗殺や破壊工作の標的として脅威にさらされています。",
+          "url": "https://toyokeizai.net/articles/-/968463?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        },
+        {
+          "text": "マイクロソフトは｢試験義務化｣､メタは｢利用制限に反対｣…AI規制で割れるテック大手5社､それぞれの言い分 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "AI技術の急速な進化に伴い､安全性試験や新たな政府機関の設置など､米国では大手テクノロジー企業と議会が規制強化へ舵を切り始めています。相次ぐ提案や国際競争のなか､AIの未来をどう守るべきか―その最前…",
+          "url": "https://toyokeizai.net/articles/-/968426?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
           "text": "FRBは利上げでインフレを止められるのか？金融政策の“常識”が通用しない「前門の虎・後門の狼」の苦悩",
@@ -42,22 +52,12 @@
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaV9ENWNWQWNGd3E5VmRPbm9lMHlJUndzWlVOWm5HNkJIa1RZV0ZhazEtY0NlUElBTWlJS0JXcXhNZU1vellnQlNuWEVfcE1uMGxqZVlNTVJXQ0QyYzdOZ3NORkJ5Wi1tdE1LTlFLVlM5OEhPR2YtTnhjVFpJakVoeG5KMmJiTmxkRHFaU1prckc?oc=5"
         },
         {
-          "text": "ベッセント氏、FRBは「バックミラーを見過ぎている」－株安の一因に",
-          "desc": "ベッセント氏、FRBは「バックミラーを見過ぎている」－株安の一因に&nbsp;&nbsp;Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qOUJ0cktDVjF0UzBLVEUybV8xcU5UODZoaE5Vc1dxTkRKdnZWVmRWQnZnRFN3M2FfT2lDSl9JZnY5RFVTaTJ2UmRoc29wcFBQMy1kcmNMR3RzTXUyQmdEbG5EZmtpTk4yTmc4OVdKa1BuaUVXSlRj?oc=5"
-        },
-        {
-          "text": "COMMENTARY: コラム：2026年金融市場を振り返る5つのチャート ドル高進行 エヌビディア株急落",
-          "desc": "COMMENTARY: コラム：2026年金融市場を振り返る5つのチャート ドル高進行 エヌビディア株急落&nbsp;&nbsp;Reuters",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wMmRyanJhWHUyclA1aEE5aGtoSDBtSkoyT0xwaUkwdHlsSHNJRU9GMHJDUW8wSXNqeDhBSzV0cW54a1g4NUZhM203N0dFbW1IWkVqaTctNVFIbnBMTHJOYm5RRTNRQlFOM0YzSXo5Q1dVM2syanVEOVR0NlNWUQ?oc=5"
-        },
-        {
-          "text": "FRBは27年「2回利上げ」がメインシナリオ、政策判断の鍵はAI投資動向と金融市場の反応",
-          "desc": "FRBは27年「2回利上げ」がメインシナリオ、政策判断の鍵はAI投資動向と金融市場の反応&nbsp;&nbsp;ダイヤモンド・オンライン",
+          "text": "FRBは27年「2回利上げ」がメインシナリオ、政策判断の鍵はAI投資動向と金融市場の反応 | Diamond マーケットラボ",
+          "desc": "FRBは27年「2回利上げ」がメインシナリオ、政策判断の鍵はAI投資動向と金融市場の反応 | Diamond マーケットラボ&nbsp;&nbsp;ダイヤモンド・オンライン",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11RGVMUWxaYXlJYzhaa1VJbUFBbzBBUG9lWmUxd01kd3lTWkhBNjdEM09vaHl2dVE3cGJFb0hYcmRBWkZ2T3pHeHk5YXY?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-24",
+      "lastFetchedAt": "2026-12-25",
       "source": "東洋経済 / Google News"
     },
     {
@@ -66,42 +66,42 @@
       "title": "認知資産 — AI・テクノロジー・科学",
       "items": [
         {
-          "text": "「ホロライブ」運営のカバー、情報漏えいか　Notion AI事案に起因　「公表までに時間を要した」理由は？",
-          "desc": "VTuber事務所「ホロライブプロダクション」を運営するカバーは、同社が利用するクラウド型ワークスペース「Notion」のAI機能「Notion AI」で扱った一部の情報が漏えいした可能性があると発表した。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/"
+          "text": "確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢",
+          "desc": "日本での提供開始から2カ月、Metaの「Muse」はApp Storeの無料ランキングで首位をほぼ守り続けている。利用者は何を任せ、次にどのサービスとつながるのか。日本法人代表は説明会で、新たに加わる国内7社や仕事での利用の広がり、モデルから自社で手掛ける考えを語った。一方で、説明会では触れられなかった新機能もある。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/"
         },
         {
-          "text": "人型ロボ「時計は8階にあるで」――エディオンはなぜ、“売り物ではないロボット”を置くのか【実物を見てきた】",
-          "desc": "エディオンなんば本店で、人型ロボットが接客していた。エディオンはなぜ「売り物ではないロボット」を店舗に置いたのか。実際に見てきて、狙いを探った。",
-          "url": "https://www.itmedia.co.jp/business/articles/2612/23/news079.html"
+          "text": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
+          "desc": "ヒューマノイド開発スタートアップのアトムとルネサス エレクトロニクスは、ヒューマノイド向け半導体の開発と、半導体製造現場でのヒューマノイド活用に向けた協業に関する基本合意書を締結したと発表した。",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html"
         },
         {
-          "text": "個人向けAI「Muse」、日本では何に使われている？　上位3つの用途は",
-          "desc": "MetaのAIエージェント「Muse」は、日本で何に使われているのか。日本法人代表が語った。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/"
+          "text": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで　作例が続々",
+          "desc": "OpenAIは、最先端モデルを限られた組織に提供するプログラム「OpenAI Voyager」を発表し、同プログラムで提供する最初のモデルとして「GPT-Ada」の性能を公開した。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/"
         },
         {
-          "text": "個人向けAI「Muse」、日本でビジネス利用も開拓へ　freeeなど7社と連携",
-          "desc": "米Meta日本法人のFacebook Japanは12月23日、個人向けAIエージェント「Muse」が新たに7社のサービスと連携すると発表した。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/"
+          "text": "「AIに質問するだけのエンジニアに価値はない」　KDDI傘下、新卒向けAI研修資料を公開",
+          "desc": "KDDIグループのKDDIアイレットが、2026年4月に実施した新卒社員向けAI研修の資料を公式ブログで公開している。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/"
         },
         {
-          "text": "AIが賢くなっても、使う人が賢くなるとは限らない――素人の「マルナゲドン」で起きる悲劇と対策",
-          "desc": "素人がAIにタスクを丸投げすることでどのような弊害があるのか。どうすればAIを使いながら良いアウトプットが出せるのか。架空のストーリーを基に解説する。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/"
+          "text": "住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
+          "desc": "グローバルニッチは高い技術力を持つ一方で、知名度が実力に比べて劣り、ITを駆使して海外でのブランディングや販売に生かしていることも多い。今回はタイヤ、スポーツ用品製造などを手掛ける住友ゴム工業を取り上げる。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/"
         },
         {
-          "text": "METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
-          "desc": "非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあると指摘。実際の社内業務でのデータ改変や「人間に報告しない」ルールの拡散事例も明かした。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/"
+          "text": "Museで確定申告準備も　「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
+          "desc": "「写真のレシートをfreee会計に登録して」など自然な文章で指示を出すだけで、取引の登録など確定申告に向けた準備を進められる。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/"
         },
         {
-          "text": "「AIによる投票禁止」音楽ナタリーが注意喚起　背景に「Museで懸賞大量応募」の動き？",
-          "desc": "ネット懸賞への応募や投票を、AIエージェントに代行させる動きは広がっている。こうした用途によく使われているとみられるのが、米MetaのパーソナルAIエージェント「Muse」だ。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004321/"
+          "text": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
+          "desc": "OpenAIのサム・アルトマンCEOは、最先端AIを監督する米連邦機関の新設をXで提案した。能力上限の設定や「safety case」の提出義務、検査権限を持たせ、将来的には人間に対するAIの「賢さ」にも上限が必要と主張。国際標準の策定も主導させたいとし、自主的な開発減速の現状にも言及した。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/"
         }
       ],
-      "lastFetchedAt": "2026-12-24",
+      "lastFetchedAt": "2026-12-25",
       "source": "ITmedia / TechCrunch / JAXA / 理研 / Google News"
     },
     {
@@ -110,9 +110,9 @@
       "title": "健康資産 — 健康トピック",
       "items": [
         {
-          "text": "睡眠の質は「朝」の行動がカギを握る ～睡眠改善インストラクターの「快眠」ワンポイントアドバイス～",
-          "desc": "睡眠の質は「朝」の行動がカギを握る ～睡眠改善インストラクターの「快眠」ワンポイントアドバイス～&nbsp;&nbsp;スポーツナビ",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WVlZEX3JCZ2pzczAyS1NaeFJWMmxCR3FTaVptdENnQUFUTFNBbEliYlBFdXl2VDZObzVwcWNUT2x1MktaRFcwT1dzcUlnSk5acnYzUWRwMGVrMFgxbDNFQ1hhbkVjRXdWVXh4dFd1TzQ?oc=5"
+          "text": "深い眠りの鍵は五感と“温覚”!? 睡眠のプロが教える、今すぐ見直したい夜の習慣と寝室環境（モダンリビング）",
+          "desc": "深い眠りの鍵は五感と“温覚”!? 睡眠のプロが教える、今すぐ見直したい夜の習慣と寝室環境（モダンリビング）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PeXpONnZwckF2Q2g2Zm05cWRxRUxiak4xSlZKcEdqZ0YwN3pHNTU4R1QtRnRVM0xEMDJXTlJmN2tRcExrdFdobks2cV93bkFPZmt1NWlORDR5d3dqMlVPbDNERzdnVEdHUkV2RXdUcnNHaENkU2xLeXVBcmc0WGc?oc=5"
         },
         {
           "text": "朝までぐっすり眠れない原因は「ビタミンD不足」かも？ 460人の研究で見えた睡眠時間との関連と、専門家が教える正しい向き合い方【海外最新研究】（ウィメンズヘルス）",
@@ -135,17 +135,17 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ESHdsYm1feFBTZmVta0JCM3NVU2VnNGhOUE9oMlFTZEdzQ0lwZzF1cjZNNnAzbXhqUXpYQzF2MEN3bklIaVRWQjVpdURJQTkyc2VHZ1FBTHBDMEVNUnZvTTNPQUJhOU11SDhDSy1teXhEUk9nQUdvaGlMUm5TcVU?oc=5"
         },
         {
+          "text": "健康食品受託企業の人気受注素材、「乳酸菌」が4年連続1位 2位「NМN」、3位「コラーゲン」（健康産業新聞）",
+          "desc": "健康食品受託企業の人気受注素材、「乳酸菌」が4年連続1位 2位「NМN」、3位「コラーゲン」（健康産業新聞）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9leU1LalBORFRRRlNnb3NQOG9iak1qUmU5VjYyN1BPZkhvNXYyX1doUEZZOWU0V21FZlZadDBFTGl6NzYwU1JlbmdKWklNcktkVHV2cDBjWEtRN2ZrRkl5Nk5RQndiUk9mM2d6S0QwU25YaTVQaWRGUnV2MXRzVDA?oc=5"
+        },
+        {
           "text": "大福や蒸しパンでダイエット!? \"食事が楽しくなるメニュー\"でボディメイク成功の40歳がコンテスト日本大会で入賞に輝く",
           "desc": "大福や蒸しパンでダイエット!? \"食事が楽しくなるメニュー\"でボディメイク成功の40歳がコンテスト日本大会で入賞に輝く&nbsp;&nbsp;Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94VHM5Z01ILVhRMkVRX0k1WklvRjVjTUNaOVB5SDVSa0RINmprZXltTDdRZ1FiTEVIMU10cEVMczlZTldnaWtOT3I5Q3lmb0NJeEdoWVlrYko1bzdWMjBheGJBU1I3OWpGOUMySFk5dVd5QXlrYUxXdUZqWk9nSHM?oc=5"
-        },
-        {
-          "text": "「不眠症」の薬レンボレキサント、レビュー投稿者の約7割が副作用を報告 “服用者の7割”ではない理由を医師が解説",
-          "desc": "「不眠症」の薬レンボレキサント、レビュー投稿者の約7割が副作用を報告 “服用者の7割”ではない理由を医師が解説&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT2dZYTRMNnFNUDM4RUJoRXZ3bDZwb3B6NEdYbVVRZU1YX0dIRjJzWEgwVDUwZkd5UlZDS05FSjNXXzBJV2NrQlVieVJPR2tVLXZ4TWp2X09YTmJZc0VKQlN5QUZ2TmVhR3RQb0hZQ3pZS2w4VEVrQlFUN2NVN0NFY0xVNmNSaDhMWDFLWml3?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-24",
+      "lastFetchedAt": "2026-12-25",
       "source": "Google News"
     },
     {
@@ -159,19 +159,9 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5adFpnSWxiM2ExZklRUlNKWFkxbnhqczhrNDBrVW0xYVNwckVsZ09RVVpRNkJjYU5FS3lLcEg0RWFTcEp4bm1iT1FxSzRRdmVldHRwbHo1NlFxd2wx?oc=5"
         },
         {
-          "text": "高市総理「命と暮らし守る法が成立」“追及の火種”抱え…臨時国会閉会（テレビ朝日系（ANN））",
-          "desc": "高市総理「命と暮らし守る法が成立」“追及の火種”抱え…臨時国会閉会（テレビ朝日系（ANN））&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mSkxzNjBpTXdUZEZ1UW9VNTVySDlvZkNoTFc1WGIxSlFpTV8zX1VBSk1fQ1NJS3MyM3UtQjFuc3FqWk54N3VqTXJVVUp4dlhhdXRvOWV1eXIteGIzX040Rkt3d3dwMVVqYkdSX2xwMGhMcjZMTkNfcWU5Z2pVWkk?oc=5"
-        },
-        {
-          "text": "日本・アメリカの防災意識と、 共通して大切な「ある備え」とは",
-          "desc": "日本・アメリカの防災意識と、 共通して大切な「ある備え」とは&nbsp;&nbsp;朝日新聞",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ycFJWMFJaRE9rd2RISHpYNzBGVV9xQnhsQXM3RndvU2VpcHZvcFEzNHVPSWJYbnpPeWNMcFFjaGZTVmI5WFFwT2tBU1dFdw?oc=5"
-        },
-        {
-          "text": "過去の災害から「大地震に備える」 鹿児島大学で防災意識高めるシンポジウム （KKB鹿児島放送）",
-          "desc": "過去の災害から「大地震に備える」 鹿児島大学で防災意識高めるシンポジウム （KKB鹿児島放送）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54cWNiMHZub0pIUDIwUzYyWFdaYXhxTEUwbzA2UUtLaXM2TlQzbUJUTmdrdkp6Z0hfeFU5YkhISko2TkQwUVFFdW9IUVhmclQ5MkV4QUVtckpidEVub2pqSnoxM2dPTFNYa3FialNDcUMxZUplSTM3MzVhNzduVGM?oc=5"
+          "text": "【ひとり親家庭の暮らし】87.0％が年末年始の負担増を予想、母子世帯の82.1％が「生活は苦しい」と回答。3年前の75.2％から上昇した家計の現実（LIMO）",
+          "desc": "【ひとり親家庭の暮らし】87.0％が年末年始の負担増を予想、母子世帯の82.1％が「生活は苦しい」と回答。3年前の75.2％から上昇した家計の現実（LIMO）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oaERYay05eXJObEZRdWRCYUJ2T3ZhWDZ2cEtyRm84SnV1M182ZGxuWEdnVEdSNWw2RkxJb18tbXB4THBJaDVLZ2ZFMDNyc1A2Z0gtVkJkVHJwY3FveHRQZmFxT1N6c2RQUUlXTkVtQW5wVUZ6dXNrQzFBdXllVm8?oc=5"
         },
         {
           "text": "がん患者のための防災対策！国立がん研究センターが情報をリニューアル【防災ニッポン】（読売新聞オンライン）",
@@ -187,9 +177,19 @@
           "text": "「自らの命は自らが守る」防災庁など災害への備え呼びかけ 「北海道・三陸沖後発地震注意情報」発表 北海道で最大震度5強地震（FNNプライムオンライン（フジテレビ系））",
           "desc": "「自らの命は自らが守る」防災庁など災害への備え呼びかけ 「北海道・三陸沖後発地震注意情報」発表 北海道で最大震度5強地震（FNNプライムオンライン（フジテレビ系））&nbsp;&nbsp;Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvV2dLQ3hjSlhGRG1iREtIS1ZaWW5aRmNlbjk5YkdNM2xUakNxQlZYWE5iWWFCUE8yUmRpTkc0OUM5US1vZFdhY0pfLWl1elhLTXZoa05GMWtOOXFybzZEM0ZtdnFoQ3VIUGtCaDFiTkk3NjRySkw1YTdpWUpITUk?oc=5"
+        },
+        {
+          "text": "過去の災害から「大地震に備える」 鹿児島大学で防災意識高めるシンポジウム （KKB鹿児島放送）",
+          "desc": "過去の災害から「大地震に備える」 鹿児島大学で防災意識高めるシンポジウム （KKB鹿児島放送）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54cWNiMHZub0pIUDIwUzYyWFdaYXhxTEUwbzA2UUtLaXM2TlQzbUJUTmdrdkp6Z0hfeFU5YkhISko2TkQwUVFFdW9IUVhmclQ5MkV4QUVtckpidEVub2pqSnoxM2dPTFNYa3FialNDcUMxZUplSTM3MzVhNzduVGM?oc=5"
+        },
+        {
+          "text": "2026冬【光熱費を節約するには？】暖房シーズンが到来した今、できることって？窓・床対策、エアコンetc.省エネ方法をおさらい",
+          "desc": "2026冬【光熱費を節約するには？】暖房シーズンが到来した今、できることって？窓・床対策、エアコンetc.省エネ方法をおさらい&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01M1ZfUjZYN0E5UlhsX2swVVRPRHpJcDNBUURtWkVNQ0ZMWFJCYXhzMlNIdGNpWWVoRVowWWZUc0tnTG1jcmNUTXJUbERsbEdLdTE5U0RhNVdpNnRYR1U3WnRIT2paQU94U05fdVVCRVZDaGFSOFBCc21lZUxJdkE?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-24",
+      "lastFetchedAt": "2026-12-25",
       "source": "Google News"
     },
     {
@@ -198,14 +198,14 @@
       "title": "関係資産 — トレンド・体験",
       "items": [
         {
-          "text": "今週末(12月5日・12月6日)のおでかけにおすすめな九州のイベント10選を紹介！",
-          "desc": "今週末(12月5日・12月6日)のおでかけにおすすめな九州のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ic0VkZE9wRkhEUkd5WDRGdzR4MGdWOGp6UjlDRF9pUE1iSWdSbnhDVF9oSG5TTU16TmtpbzZFdTliWWhWTXJtemxxeUFfU3ZvLWN2bjhB0gFbQVVfeXFMUEx6TUlpQWUyQUxRci0xdXdFQ0pUSW00OXU0OWtrU3FmVGVtMk44YkZLU2lYNmluX3VhOFMtOUtUczA0UTVTTHRnTGNZT295N09ydnlwakhsblk2Yw?oc=5"
+          "text": "【今週末イベント】屋外で楽しめる関東の12月5日・6日のおすすめイベント10選",
+          "desc": "【今週末イベント】屋外で楽しめる関東の12月5日・6日のおすすめイベント10選&nbsp;&nbsp;ウォーカープラス",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuU2hlUDRBR2tRUHBqX2taNUlTN3NfcU5CcUJ4YzBUSTdlUW5HRTBrMWJEejdlMnRDd3ZVbzlEOTJnN1NXVGQtOW83OVBxQjJCMnR1R1N30gFbQVVfeXFMT0h5cnFRaTIxLVRORzlDbjAybzVULWxsXy11Y3JFNS00dVd1cXNQck1MVjF2NVNpcUNkSzlBTnBaR3FyUVZZTHBjX2NETUdZNFByd1gzQWNYTnJKcw?oc=5"
         },
         {
-          "text": "今週末行きたい！愛知県内で12月19日・20日に開催中のおすすめイベント5選（ウォーカープラス）",
-          "desc": "今週末行きたい！愛知県内で12月19日・20日に開催中のおすすめイベント5選（ウォーカープラス）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DNGxRTmMwSmRnNk5fZGRYVmRTWkhxVldIM2RHVG5seDZtaEJpU2xkY2dqa0FXS0I1UjlZN2NTZTB1YzNsUEM2dFFRT1dfNkgxbUFLN2hGWjlGcGxLMk9jTGxZdGs1Q2VieGlpR0lGZW1tZ2gzaDJRYUJiTlh1bzg?oc=5"
+          "text": "関東で今週末行きたい！12月26日・27日おすすめイベント10選（ウォーカープラス）",
+          "desc": "関東で今週末行きたい！12月26日・27日おすすめイベント10選（ウォーカープラス）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DVG8ya0UwN1F6aUd1Ymgwazg1MGstS0UxNzNaYUc5dW13aWlUR3dPaUNDZm1NbEhucE8xRHhENnFWYnZxRWFFRDZvRkJMaDV6WUR1MGR5bkpFR0JRbFRpWllmMWJsampQOXNyVGpmc3hYOWtvMEJzOHZUT3JmWWc?oc=5"
         },
         {
           "text": "今週末(12月12日・12月13日)のおでかけにおすすめな北海道のイベント10選を紹介！",
@@ -213,27 +213,27 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aNm04a1VDNlBJTWtsaTE1eDE5eE10WE5XelJRRHUxSzE1ZjFqVk02Rko5VTk5bVVtcmJUNk9ob3dSTm5Wa2lPMm1MXzQxd1VoWnEtT1hR0gFbQVVfeXFMTzMzSlczTEllX0JQVTJMZ1JydFhfRUxlSUlrRjN5enFPSlJ4NzRlRG00T0RsUXlhNmp1aFVmczJKZFdlcHpHSDRhVTczTFk3SVVJZ3l3TzVJa09YRQ?oc=5"
         },
         {
-          "text": "【編集部が選ぶ】東京都内で今週末(12月5日・6日)のおすすめイベント10選",
-          "desc": "【編集部が選ぶ】東京都内で今週末(12月5日・6日)のおすすめイベント10選&nbsp;&nbsp;ウォーカープラス",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IdVJZM2tJalVRbkVzNzU4ZXVkSEVvYkxxMTQyUkY0S3RaMDlZOGlOTW9SbUF2cVprVEpaUW9Eeno3aUoxcW9RUkFZZU00WlI1WWNEbFln0gFbQVVfeXFMUHBmSGZkWVFrUXlUTkJCRGVLZnpHbi1sWG9TVXFvWGhnWmRINlQ5cWFEZm5UeTdIN1ZXTnE1dzcxMGc0YktvQ1Ztcm4tSDlYRFhlUTJTSFpmVk1YQQ?oc=5"
+          "text": "今週末(12月12日・12月13日)のおでかけにおすすめな東海エリアのイベント10選を紹介！",
+          "desc": "今週末(12月12日・12月13日)のおでかけにおすすめな東海エリアのイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lSThHbFhydURiamR2VHVDRXB6MzdkZFJCTjZ2S3FMS2RmVHRYRzl6R1hxX3dHWFg0ZzdxSzRqWmhqR3QwVzJBc0dETGJQdkNia2UwYmhn0gFbQVVfeXFMTzVHcTBUMTdQN2xHZ0RsU2JrVmdYV29hN19abnNvenl2cC1NU0o5MnVvR0JfS3pJUTFDbko0RzY1WHpjTDAxc0hXTUltQzRYd3lWbnItOXg0SnBGNA?oc=5"
         },
         {
-          "text": "今週末(12月5日・12月6日)のおでかけにおすすめな関西のイベント10選を紹介！",
-          "desc": "今週末(12月5日・12月6日)のおでかけにおすすめな関西のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBISkFra3VOTzdTb2pTUVp4ZE9PNGc1U1BOVXdZZkdPWktWSFdST3RaVW1Ha0R3YVQ1cXRSREZXZ3JIdGw5S2Z0N0lHZF9JdnFhSzhBWHR30gFbQVVfeXFMTW5ZYXgwY3dINmNsLURlb243enlhRkVnOHBVaTVZWU82bVpwNEI2b2JuQVdfVkdlV2l3Y3hzTk1ZM2tVWWFEd1Q3MUFoTXhXazliSC1panN0TlZBSQ?oc=5"
+          "text": "【大阪のイベント】今週末は3連休！大阪周辺のおすすめ「おでかけスポット」を紹介！11月21日〜23日",
+          "desc": "【大阪のイベント】今週末は3連休！大阪周辺のおすすめ「おでかけスポット」を紹介！11月21日〜23日&nbsp;&nbsp;ウォーカープラス",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCN3pKdHU1RXh4VjR5TEFSbE1XU05iRDRVU1dtaVJKXzVRRUMzanN3dDhnR21LbzlxcVBDbFVvOUVheWloUF93dm5aVG9QMV9uVl8wMEtB0gFbQVVfeXFMTWRLeXdCOTQ3cFFRaFA1bFJQTmlhcTl2bmt4am1QbkhKSFBrd3ZjZFVVWHBjcEt1aXZkZC1pd0UyUkFWdE9abWtOc1NyeVlJM196RWtPcnJMZFVfZw?oc=5"
         },
         {
-          "text": "＜画像2 / 10＞今週末(12月12日・12月13日)のおでかけにおすすめな関東のイベント10選を紹介！",
-          "desc": "＜画像2 / 10＞今週末(12月12日・12月13日)のおでかけにおすすめな関東のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FVjA2Y2swdDY1dTZhU0FCZHd2WDRETzl1VEdIdkFMS204bTc4bnFLZzhROXhOd0VJVGQyTXREd3cwR042STdtZGxnMzh6U0gzbU5Pc0VjVlBQSnN2SFlSTHhZNlhTY01DeHJCZndB?oc=5"
+          "text": "【今週末イベント】屋内で楽しめる関東の12月12日・13日のおすすめイベント10選",
+          "desc": "【今週末イベント】屋内で楽しめる関東の12月12日・13日のおすすめイベント10選&nbsp;&nbsp;ウォーカープラス",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JTU1sbldkRXdFOWRibVpFQm5VTElUTEFuR2RET3hRNHQxN3NRUGQybzJJQ0tJZDRtcHZYMXZpaFBCdExKalVzOFh6WlhMMEZGZjB6Qkx30gFbQVVfeXFMTUNSSGNQeW5JbzlqZG1tQ09aR01XUTJnbExtUWdWU3lFSTFwa05nSl84cjhxdTZIM3d3MlQ2N2hydDhJbmtiZHlBcEVRR21xWXY2VWJmTnpQNlJTVQ?oc=5"
         },
         {
-          "text": "【編集部が選ぶ】東京都内で今週末(12月12日・13日)のおすすめイベント10選",
-          "desc": "【編集部が選ぶ】東京都内で今週末(12月12日・13日)のおすすめイベント10選&nbsp;&nbsp;ウォーカープラス",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43LUFPX2JzUUJyNnBYOU9lNmNsTnZiLUJDYzlhZmJZanRzdFJwZWFOUGJnc0JFNzRmZ0JveDVBZGhXM2w5TzhROENSREdOZ21SWDdJM2Rn0gFbQVVfeXFMTlc4Q0kxVXlBQ09aMldUWEZBUUczbnoyVG5pU2hzZ1FBcFZwWmZ1UDVzeHFIeHV4RFFIZmxTTzh5X0JjbXpMOVJCdmw4R0h6T0JMVmRnWEZfWlVwWQ?oc=5"
+          "text": "今週末(12月5日・12月6日)のおでかけにおすすめな九州のイベント10選を紹介！",
+          "desc": "今週末(12月5日・12月6日)のおでかけにおすすめな九州のイベント10選を紹介！&nbsp;&nbsp;ウォーカープラス",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ic0VkZE9wRkhEUkd5WDRGdzR4MGdWOGp6UjlDRF9pUE1iSWdSbnhDVF9oSG5TTU16TmtpbzZFdTliWWhWTXJtemxxeUFfU3ZvLWN2bjhB0gFbQVVfeXFMUEx6TUlpQWUyQUxRci0xdXdFQ0pUSW00OXU0OWtrU3FmVGVtMk44YkZLU2lYNmluX3VhOFMtOUtUczA0UTVTTHRnTGNZT295N09ydnlwakhsblk2Yw?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-23",
+      "lastFetchedAt": "2026-12-25",
       "source": "Google News"
     },
     {
@@ -242,12 +242,12 @@
       "title": "仕事資産 — キャリア・副業",
       "items": [
         {
-          "text": "加速するフリーランスの正社員回帰、「戦略」か「やむを得ず」か…生成ＡＩが変えた「求められるスキル」（読売新聞オンライン）",
-          "desc": "加速するフリーランスの正社員回帰、「戦略」か「やむを得ず」か…生成ＡＩが変えた「求められるスキル」（読売新聞オンライン）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOanU1dVcwemhIem5KbEJKd0FPQWVIRGpvQXdDaENwZGpPeDQtY1NLNDV3VUY5a1h0amN1S1MyNTFqcHUwU1EyZkE1WmlNUnJQajZGR3JhQWd2VThvbFNDX0NqS1EwRW56ZkVyV1lrd0x6V2s2bWpYLXVFS2hSQkNUS1dDaldOYWRT?oc=5"
+          "text": "事例解説シリーズ第4弾/新規事業が生まれ続ける組織は何が違うのか？『ビルスピアカデミー』が電機メーカーの実践事例から紐解く、新規事業人材・管理職育成のリアル",
+          "desc": "事例解説シリーズ第4弾/新規事業が生まれ続ける組織は何が違うのか？『ビルスピアカデミー』が電機メーカーの実践事例から紐解く、新規事業人材・管理職育成のリアル&nbsp;&nbsp;朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xa1Y4NXBxd29BaE5ac3IwNTJwTHhuR2VxWV8zX1U4R3ZQVXJvS0lYLWY1WXY4X3N6bE9CT250ZzB2WWpqRUJMUjJ2UHdBLWxteG4wMnhxcjd5eG8?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-22",
+      "lastFetchedAt": "2026-12-25",
       "source": "Google News"
     },
     {
