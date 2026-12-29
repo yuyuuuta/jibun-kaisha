@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "summaries": [
     {
       "id": "finance",
@@ -7,19 +7,24 @@
       "title": "金融資産 — マーケット動向",
       "items": [
         {
-          "text": "韓国･李在明政権と巨大与党に若者たちが｢NO！｣韓国政界に地殻変動の兆し､既得権益層｢386世代｣の一掃につながるか | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "韓国･李在明政権が初の大法院長弾劾に踏み切り､支持率は急落。政府と市民の間に深刻な亀裂が生じる中､学生らによる抗議が活発化し､政界の世代交代の兆しも見え始めています。政権の行方はどこに向かうのでしょ…",
-          "url": "https://toyokeizai.net/articles/-/968672?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "〈アメリカがキューバ空爆の衝撃〉けっして遠い地の出来事ではない…日本･韓国･北朝鮮それぞれの極めて複雑な関係 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "2026年末､アメリカ軍のF-35Aによるハバナ空爆は､冷戦以来最大の米キューバ緊張を引き起こしました。この一撃はカリブのみならず､日本･韓国･北朝鮮を巻き込んだ東アジアの外交と経済にも大きな影響を…",
+          "url": "https://toyokeizai.net/articles/-/968721?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "中国市場を失っても｢政治はタブーではない｣､台湾の国民的司会者･蔡康永が名声を懸けて踏み出した中国との決別宣言 | 政治・経済・投資 | 東洋経済オンライン",
-          "desc": "台北市長選挙で民進党候補の集会に参加したことで､中国から強い批判を受けた台湾で超有名人の作家･司会者の蔡康永氏。人生訓を語ってきた彼の言葉は､政治が絡むと多様な解釈を生み､騒動へと発展。大陸での名声…",
-          "url": "https://toyokeizai.net/articles/-/968457?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+          "text": "アメリカン航空は元日までキューバ便欠航､ハバナ攻撃で空域飛行制限 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "アメリカによるキューバ攻撃の余波はカリブ海地域の航空交通にどのような影響を及ぼすのでしょうか。",
+          "url": "https://toyokeizai.net/articles/-/968722?utm_source=rss&utm_medium=http&utm_campaign=link_back"
         },
         {
-          "text": "FRBは利上げでインフレを止められるのか？金融政策の“常識”が通用しない「前門の虎・後門の狼」の苦悩",
-          "desc": "FRBは利上げでインフレを止められるのか？金融政策の“常識”が通用しない「前門の虎・後門の狼」の苦悩&nbsp;&nbsp;ダイヤモンド・オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lMEp2X2NjLWFGV29MUlg3TDh6cUVCVklVQm83NzNaazlVZEozc1FWcDBJUlhka3NCV0tnOWFaek05TFYtVFViekJHVXA?oc=5"
+          "text": "1位｢小泉防衛相｣､訪日1300万円消費の中国富裕層も話題に､2026年読まれた《政治･経済･投資》の記事TOP20 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "2026年に多くの関心を集めた政治･経済･投資分野の記事ランキングを発表。年収や自治体動向､政局の行方､中国の実態まで､ビジネスパーソン必見の話題が並びました。人々が知りたかった\"今\"のトレンド､そ…",
+          "url": "https://toyokeizai.net/articles/-/968391?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        },
+        {
+          "text": "FRB「利上げ後の利下げ」先読みする市場の危うさ、長期金利低下が招くインフレ長期化と米国株の大幅調整リスク",
+          "desc": "FRB「利上げ後の利下げ」先読みする市場の危うさ、長期金利低下が招くインフレ長期化と米国株の大幅調整リスク&nbsp;&nbsp;ダイヤモンド・オンライン",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kc1dSdGVMVXVXZ2pRM3lScVRjMDZNa2M4XzV5WVR2U2hMWlUzUmx2ZVd3Y3pDOUNxQTVqQlVNb1pFZDUyV1AwdEtxd1g?oc=5"
         },
         {
           "text": "日銀は止まれるか、逃げ水の利上げ天井 FRB追随で浮かぶ2.25%",
@@ -37,27 +42,22 @@
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wNWZ3dXR4ejI4S3RSM0lDYmJCYUxmVG5jOF9aZ3pQRUV5MjFZaGRTRk90c3RKUEVVQTVPa1l3SHFoRllhRGVvWkJMbFp3dTZqRG03aDFxVl9BSVFXbExDODNYLUdZQkQzQWtqVVkzMjAxYjRFakxLY1lrQzEtQQ?oc=5"
         },
         {
-          "text": "連日の上昇の反動から利食い売り先行か／日経225・本日の想定レンジ",
-          "desc": "連日の上昇の反動から利食い売り先行か／日経225・本日の想定レンジ&nbsp;&nbsp;株探",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55OFlEQmplM3RWUFFEZ29sMGx2bEZUalhyTi02U3Yyc3lTcHNIMUp2UVUxekpQV29JM1lEeDRRWnhVR3RpcXBBMHFDZTVrRGRoOHdzeDdtNi1kUWFKSzg2UQ?oc=5"
+          "text": "来週の為替相場見通し＝もみ合い続く、日銀「主な意見」とＦＯＭＣ議事要旨に注目",
+          "desc": "来週の為替相場見通し＝もみ合い続く、日銀「主な意見」とＦＯＭＣ議事要旨に注目&nbsp;&nbsp;株探",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QMFhtd1dCUEtaSk5aNzF5UlBIS01HaUNFcVBESEpTY2RGRHpYQU4xTE9ldENrRW1HT09kLXdwNDhLY2MzTUp6WWVnNHpTRVB4dUEzMGxteWhNdGpyNWxEZg?oc=5"
         },
         {
-          "text": "米国株は日本・欧州株より割安？",
-          "desc": "米国株は日本・欧州株より割安？&nbsp;&nbsp;日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SZlkyYzQzbkNJMllxU2cya1dLWnZMMk43SUxNVTE2OEdNaFlQVkcybWtvZjNsQ0h3OGk4NGhJRnNpM2c1TXZsR3JBeERBd1Rja2VkZmppcUdkelRkNFZpQmg4cjBUVUR6UXZPSQ?oc=5"
+          "text": "2027年の視点：円安反転の条件、カギ握る「実質・実質金利」＝内田稔氏",
+          "desc": "2027年の視点：円安反転の条件、カギ握る「実質・実質金利」＝内田稔氏&nbsp;&nbsp;Reuters",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbjhaTDAzSlVtMEtlSm13bk5Xb2JsZG5xRUlJRnR2OEV6NHo2b2l3TWZFSEstWmZwVTJiQ04tc2d3RFRNMVFJMThldFo4aHdfdzltWnY4Qmh5b2xUTU50SzBJeEVMMk9WTlRITjlOMVBWTGlHOVZQX0xqN3QxcTh0ZWlsa2tiMWYxOTA5dlh3?oc=5"
         },
         {
-          "text": "米国株式市場＝続伸、米中貿易休戦延長が追い風 大型株が上昇",
-          "desc": "米国株式市場＝続伸、米中貿易休戦延長が追い風 大型株が上昇&nbsp;&nbsp;Reuters",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa0pmM2loQVRGd2I0T2Y4TnhCSy1EMGI4SnZtYU85blljVlJSNjRnNFZ5Znl0YlZoN3ZHU1V0dWV6U19pRDhnbFBmbmxhZmJ0Yi0zWXI4RlpQSlhVZkZCMi1GWG1NNHB0YmU2UTVSbHFuT2tCYm9ibGVTRjBuUkJoQnZaLU9hb0lQd1E2SkVVdVY?oc=5"
-        },
-        {
-          "text": "S&P500、年初来8.6％高──米株サンタクロース・ラリーが始動、2026年相場の歴史的評価を決める年末年始",
-          "desc": "S&amp;P500、年初来8.6％高──米株サンタクロース・ラリーが始動、2026年相場の歴史的評価を決める年末年始&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JRThidjhrZnFKUC0tckF6SUhweGhKaVg4Rl8zR18ybW1DVEw0MkpWRThMREhRNXBTOFF6cllzcjF6WEd1ajNmNlBfZjNla3R5Yy03ZmE4SFRzWktxd1M2OVpEXzc0MDRCVGN3N1B0YkQ0MUd4MU8xWFN3MmQxY00?oc=5"
+          "text": "２９日の株式相場見通し＝反発、買い戻し優勢で６万円台回復へ",
+          "desc": "２９日の株式相場見通し＝反発、買い戻し優勢で６万円台回復へ&nbsp;&nbsp;株探",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93UWQzOFFMTjJrTnJldVQ4WFJkNUtNb0V2NzE4bEZLWHZ0YktOekRrVnBpSUlqVEJKV0xTWV8wbFB5XzhsOVR3LTJVMXgwdmMwVnJybU9DMFpGX3dEeVdITA?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-29",
+      "lastFetchedAt": "2026-12-30",
       "source": "東洋経済 / Google News"
     },
     {
@@ -66,42 +66,42 @@
       "title": "認知資産 — AI・テクノロジー・科学",
       "items": [
         {
+          "text": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
+          "desc": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した研究報告だ。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/"
+        },
+        {
+          "text": "「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明",
+          "desc": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/"
+        },
+        {
+          "text": "「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+          "desc": "2024年に創業した日本発のAI企業が、半導体チップを大量に確保している。Tenstorrent製チップについては「世界で最も持っている」と説明するほどだ。なぜ、これだけ多くのチップを入手できたのか。",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html"
+        },
+        {
+          "text": "2026年、読者が気になったのはAIの「効果」と「置き場所」　ITmedia AI＋のヒット記事で振り返る",
+          "desc": "ITmedia AI＋で2026年に最も読まれた独自コンテンツは、セブンイレブンのAI生成掲示物を巡る記事だった。年間ランキングの上位50本からは、AIの「効果」と「置き場所」への関心が浮かび上がる。ヒット記事で1年を振り返る。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/"
+        },
+        {
+          "text": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」　1300社調査で判明",
+          "desc": "LightResearchが1300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では、活用方法が分からないことよりも、利用者が一部に限られることが課題になっている。利用が全社に広がらない原因はどこにあるのか。",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html"
+        },
+        {
+          "text": "ダイキン「問い合わせ仕分け」に限界　年間4000件をオラクルのAIでどうさばく？",
+          "desc": "ダイキン工業の化学事業部には、海外から年間約4000件の問い合わせが寄せられる。翻訳や要約、企業調査にかかる作業をAIで効率化し、関連工数を月間約75時間削減した。",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/"
+        },
+        {
           "text": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
           "desc": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
           "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/"
-        },
-        {
-          "text": "“官僚の徹夜”はなくなるか？　政府職員が使う「国会答弁AI」の実力",
-          "desc": "2027年1月の通常国会で、政府職員向けの「国会答弁作成支援AIアプリ」の本格提供が始まる。NTTドコモビジネスが開発に携わったこのAIアプリケーションは、負担が掛かりがちな答弁作成業務をどう省力化するのか。",
-          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html"
-        },
-        {
-          "text": "「Claude 3D Builds」β版公開　自然言語で3D設計から動作検証まで",
-          "desc": "Anthropicは、生成AI「Claude」との対話を通じて3Dモデルを生成／編集できる「Claude 3D Builds」のβ版を公開した。CADの操作経験がなくても利用でき、物理シミュレーションによる動作確認や簡易的な強度評価、3Dプリンタなどを用いた実物の製作までを支援する。",
-          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html"
-        },
-        {
-          "text": "私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに",
-          "desc": "「これは、AIエージェント同士の“ダダ漏れ”Facebookだ」",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/"
-        },
-        {
-          "text": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
-          "desc": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
-          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html"
-        },
-        {
-          "text": "日立はなぜSakana AIと組んだのか？　フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
-          "desc": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。",
-          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html"
-        },
-        {
-          "text": "九州電力、1.6万人が使うM365管理を自動化　作業時間を75％削減した手法は？",
-          "desc": "Microsoft 365の利用拡大に伴い、申請や台帳管理の負荷が増していた九州電力。約1万6000人が使う環境の管理を自動化し、利用申請への対応にかかる管理者の作業時間を月80時間から20時間に減らした。どの作業を、どのように自動化したのか。",
-          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html"
         }
       ],
-      "lastFetchedAt": "2026-12-29",
+      "lastFetchedAt": "2026-12-30",
       "source": "ITmedia / TechCrunch / JAXA / 理研 / Google News"
     },
     {
@@ -125,27 +125,27 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlNRaWxqQXN2V2p1ZFVkc05NT2dNQjM5UnJ3TXFJUC1nZE9jT1dZUjkzN2hrQUt3Nm5YYThrb0VCYldXYjhEZHNiUUc5LXg2bHA0UEdIMXFyZVo3WVlObFhQNHBhU3cyS0dsR2RKeU1VY3ExeC04ZEN4YnU3WTI1VW5UNkkzdU9R?oc=5"
         },
         {
-          "text": "入浴で認知症リスクが低下。冷え改善や免疫力アップにもつながる「冬のお風呂」の健康効果 (家庭画報.com)",
-          "desc": "入浴で認知症リスクが低下。冷え改善や免疫力アップにもつながる「冬のお風呂」の健康効果 (家庭画報.com)&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOXzhuWnB6aUs3RWp6X2pjS2taaFRSZ3RoMGdtVU9aeEJIcVZMamRlSWllaVBJUG1tSHZ0WldsTXVUNDItNjNKd21CeUUyQmF1MmYySm9ick9vVTA5REhnTGJ4TDd4T29Lbi1IOUVTQU1UN3dhT1lFNFdQaXRad1owdGZnM3FnZFg3TlRrdnJB?oc=5"
-        },
-        {
           "text": "冬のお風呂は入る時も出る時も危険！血管を襲う「2つのヒートショック」に注意（家庭画報.com）",
           "desc": "冬のお風呂は入る時も出る時も危険！血管を襲う「2つのヒートショック」に注意（家庭画報.com）&nbsp;&nbsp;Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ESHdsYm1feFBTZmVta0JCM3NVU2VnNGhOUE9oMlFTZEdzQ0lwZzF1cjZNNnAzbXhqUXpYQzF2MEN3bklIaVRWQjVpdURJQTkyc2VHZ1FBTHBDMEVNUnZvTTNPQUJhOU11SDhDSy1teXhEUk9nQUdvaGlMUm5TcVU?oc=5"
         },
         {
-          "text": "日本のスーパーフード新常識》ドロドロ血液を予防する「夜納豆」のすごい効果 睡眠中に働く「ナットウキナーゼ」（女性セブンプラス",
-          "desc": "日本のスーパーフード新常識》ドロドロ血液を予防する「夜納豆」のすごい効果 睡眠中に働く「ナットウキナーゼ」（女性セブンプラス&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxcTBOUEhobFE3ZW9QR0RuRE1JVkZqbHREb2laV1E3Uk4yY25QU2FXSnpTMTc4MEdvSkJrTnV4SGxBMWRyUTJCVWxzZmgtUk5NQ3Z4b1hzXzVoMG5zZ2UxbURBcjdJYjRRdXJJTWIzOWJwNXEweVNsS1RLaFAwRUk?oc=5"
+          "text": "【最高の睡眠とは？】重要なのは「量」「質」「規則性」、目指すべき睡眠時間は6〜8時間 就寝時間が遅い夜型の生活でも不健康なわけではない理由（女性セブンプラス）",
+          "desc": "【最高の睡眠とは？】重要なのは「量」「質」「規則性」、目指すべき睡眠時間は6〜8時間 就寝時間が遅い夜型の生活でも不健康なわけではない理由（女性セブンプラス）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOTl91VkhGUS1pdWxZUk1kU0UzdkFYMXB1eVluMUtfVVFWWDhvZ0lnelVkSzRVUGJXSTB4Sk41eFNyN1JGS3ZZd2JlS2NQbVVUdXVxRFlLNGtUeGExc3JhN2tITWVzZ04wRG03TGYtU0tGRTk1TXZlV2hSNVpFUHM?oc=5"
         },
         {
-          "text": "健康食品受託企業の人気受注素材、「乳酸菌」が4年連続1位 2位「NМN」、3位「コラーゲン」（健康産業新聞）",
-          "desc": "健康食品受託企業の人気受注素材、「乳酸菌」が4年連続1位 2位「NМN」、3位「コラーゲン」（健康産業新聞）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9leU1LalBORFRRRlNnb3NQOG9iak1qUmU5VjYyN1BPZkhvNXYyX1doUEZZOWU0V21FZlZadDBFTGl6NzYwU1JlbmdKWklNcktkVHV2cDBjWEtRN2ZrRkl5Nk5RQndiUk9mM2d6S0QwU25YaTVQaWRGUnV2MXRzVDA?oc=5"
+          "text": "「生活習慣病予防」や「がん対策」などに取り組むために 青森県鶴田町と大手生命保険会社が健康増進に向けた連携協定締結",
+          "desc": "「生活習慣病予防」や「がん対策」などに取り組むために 青森県鶴田町と大手生命保険会社が健康増進に向けた連携協定締結&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYW1DR2VFQmJwWU1UamRSUG5ETWlqMWJJWUdEYWQzNVNwNUpiRnlWd3hEc3BUbFpnTXpEdmRXSjBRQmYtS0t2ZlpQbXl5bEVsRGltNW1MME9jUFVvVThSXzFCNnlNbzd1d3k2OTFIM0JIcGVKbWkzRlo1dFpRZnlJbW9vZkUtMVduc09HZUVR?oc=5"
+        },
+        {
+          "text": "温泉日本一の大分、大学が科学で効果解明へ 生活習慣病や認知症予防",
+          "desc": "温泉日本一の大分、大学が科学で効果解明へ 生活習慣病や認知症予防&nbsp;&nbsp;日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwbEtMbHF6a1QtSTZpVlFneUZKcWdWbjlZZDJVNllNRkpndndXUTZRMEdFd0JPOFN1R3Z2ZEtONEpLS3dHR2s5Z1luUXZTUDhmTUMxazFUQmJqcWkzci02SnhGRGFqaUdTVlU3Sg?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-29",
+      "lastFetchedAt": "2026-12-30",
       "source": "Google News"
     },
     {
@@ -159,14 +159,24 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90bElzQ0RuWjJwT1VnTUVtWXlYczMyTVJEQlRtcVpfekp6MlVFSk5LaDlFSmIzRVhGYnUwNkhBRnFDQ3lvUndqY3pkbTczTHBqTXdsX0JBODlwTFNVZjFNa3FDaUN0WVVxcFpKN1Y2TmhZdXRfSmhDMld4ak1GZHM?oc=5"
         },
         {
+          "text": "【ひとり親家庭の暮らし】87.0％が年末年始の負担増を予想、母子世帯の82.1％が「生活は苦しい」と回答。3年前の75.2％から上昇した家計の現実（LIMO）",
+          "desc": "【ひとり親家庭の暮らし】87.0％が年末年始の負担増を予想、母子世帯の82.1％が「生活は苦しい」と回答。3年前の75.2％から上昇した家計の現実（LIMO）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oaERYay05eXJObEZRdWRCYUJ2T3ZhWDZ2cEtyRm84SnV1M182ZGxuWEdnVEdSNWw2RkxJb18tbXB4THBJaDVLZ2ZFMDNyc1A2Z0gtVkJkVHJwY3FveHRQZmFxT1N6c2RQUUlXTkVtQW5wVUZ6dXNrQzFBdXllVm8?oc=5"
+        },
+        {
+          "text": "エアコン・掃除機・洗濯機…。年末に見直したい、忘れがちな「家電のお手入れ」3つ (ESSE-online)",
+          "desc": "エアコン・掃除機・洗濯機…。年末に見直したい、忘れがちな「家電のお手入れ」3つ (ESSE-online)&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORzdFSnh4VHdJX1ZSVDBIS0dod0pzLVRVYmxKUFNUY0hXZEYyWm9MdnVpTkIwNUFCc3FadWNsNmlaRDduZmo1T09lTTlveE1GUkQ5RWdqZlZvMVNyaWJsdWl4RHBveVp1a0dnNTZpMWNlM3VQOUdpRDNNbUZSSUg2MFNlX1pCSlEwSzhRNlFR?oc=5"
+        },
+        {
           "text": "大分県に関わる7つの地震 震度・津波・ライフライン被害想定一覧 最大被害は中央構造線断層帯で死者数約1万8000人、次いで南海トラフ | 大分のニュース｜OBS NEWS｜大分放送 (5ページ)",
           "desc": "大分県に関わる7つの地震 震度・津波・ライフライン被害想定一覧 最大被害は中央構造線断層帯で死者数約1万8000人、次いで南海トラフ | 大分のニュース｜OBS NEWS｜大分放送 (5ページ)&nbsp;&nbsp;TBS NEWS DIG",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XX25BV1FYeTREdjFiZGl6alNybmdnNkQtS1VtNk1ud1otcHAzU3VlZXRnbDlvNDZ6ekJHdXloSDB1amVZQ09rQ2drMG9jR2d4bUJJNXJmTE9tRFNVV0FoRXlfVQ?oc=5"
         },
         {
-          "text": "【ひとり親家庭の暮らし】87.0％が年末年始の負担増を予想、母子世帯の82.1％が「生活は苦しい」と回答。3年前の75.2％から上昇した家計の現実（LIMO）",
-          "desc": "【ひとり親家庭の暮らし】87.0％が年末年始の負担増を予想、母子世帯の82.1％が「生活は苦しい」と回答。3年前の75.2％から上昇した家計の現実（LIMO）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oaERYay05eXJObEZRdWRCYUJ2T3ZhWDZ2cEtyRm84SnV1M182ZGxuWEdnVEdSNWw2RkxJb18tbXB4THBJaDVLZ2ZFMDNyc1A2Z0gtVkJkVHJwY3FveHRQZmFxT1N6c2RQUUlXTkVtQW5wVUZ6dXNrQzFBdXllVm8?oc=5"
+          "text": "特集 能登半島地震３年 ～復興の現状は “次”への備えは～",
+          "desc": "特集 能登半島地震３年 ～復興の現状は “次”への備えは～&nbsp;&nbsp;NHK",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sYlFWcUV5MXA2SUdJQUJoZ0lkd01hai1sOWNyY0FvamZxbGF4WVpDME5PZU5pdG9ManJBVXI0NGQtQkY0ZlVZLW9yOGpqREEzTjNpd0wwcWQ0WGVzT1lwMjFtZUc?oc=5"
         },
         {
           "text": "「北海道・三陸沖後発地震注意情報」今夜終了の見込み 防災庁は年末年始も日頃の備えは続けるよう呼びかけ「災害の最低限の備えだけは、ぜひ皆さまにお願いをしたい」（ＡＴＶ青森テレビ）",
@@ -174,22 +184,12 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhODBDcHlTaGQwMHRFc3hIQVkxcXIzV1BrVTJhaG9GaGZLLUlaalRtbldwVjRSdTlZSlptSi1LZVFja01haklPcFZicUozdUwwdDVnZExuQXpiZVpGZWJacmQzUTFSY3dncWxjQVJpWWRHa25DRmJ5VTAtZVFZWDQ?oc=5"
         },
         {
-          "text": "2026冬【光熱費を節約するには？】暖房シーズンが到来した今、できることって？窓・床対策、エアコンetc.省エネ方法をおさらい",
-          "desc": "2026冬【光熱費を節約するには？】暖房シーズンが到来した今、できることって？窓・床対策、エアコンetc.省エネ方法をおさらい&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01M1ZfUjZYN0E5UlhsX2swVVRPRHpJcDNBUURtWkVNQ0ZMWFJCYXhzMlNIdGNpWWVoRVowWWZUc0tnTG1jcmNUTXJUbERsbEdLdTE5U0RhNVdpNnRYR1U3WnRIT2paQU94U05fdVVCRVZDaGFSOFBCc21lZUxJdkE?oc=5"
-        },
-        {
-          "text": "光熱費高騰の冬に注目「ウォームシェアスポット」楢葉町では11箇所を用意 福島（2026年12月22日掲載）｜中テレNEWS NNN",
-          "desc": "光熱費高騰の冬に注目「ウォームシェアスポット」楢葉町では11箇所を用意 福島（2026年12月22日掲載）｜中テレNEWS NNN&nbsp;&nbsp;日テレNEWS NNN",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHB0X2N2UkJBLXZpUUxoa2tpWmFVbWUwOWFlZmVjTzFrMUhCN3JHTUp5WGpncENnYXBINHB1MDBPNE1uRGprTDBiZzNkVHBSeXZhdFZBLVdwMi1kVElla2tpTWVHWFZSSDJ1N2ZHV0d5SGU0dzZjOVZPNGFsNU5ud2d3WlJaN28?oc=5"
-        },
-        {
-          "text": "【光熱費の見直しで注意】電力の相談は年間4500件超！「安くなる」の勧誘で気をつけたい5つのこと（LIMO）",
-          "desc": "【光熱費の見直しで注意】電力の相談は年間4500件超！「安くなる」の勧誘で気をつけたい5つのこと（LIMO）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05d3JyVnBGU3Z1NGo2djk3QUhnYTd0M1JjblZ6T2JVMDZ1X2syOXE3WDN2YXpFenZJeF95WjlmSktJQWFKbDlNYzNicWU3VHlQOExsRXk5WW1hSjdRUkVaTW5Eb09IQTdaRXhaWkNrdTJOVTctNDd3bGFFcGNFUUU?oc=5"
+          "text": "【命を守るためのリンク集】北海道 防災・減災 情報",
+          "desc": "【命を守るためのリンク集】北海道 防災・減災 情報&nbsp;&nbsp;NHK",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96aHpFbFJvT0gzbmZCTV9jS0MtUHVoV2RWMWdnWVFPVDZGTDZBaFpJNlRNY3UyWFZnMzc4ZExaV2VoOURVTzlQRDJPTkdkOGdVZVlfWnV1WG5xa1RtbUtIUW4yZTdJaEU?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-29",
+      "lastFetchedAt": "2026-12-30",
       "source": "Google News"
     },
     {
@@ -242,12 +242,12 @@
       "title": "仕事資産 — キャリア・副業",
       "items": [
         {
-          "text": "2032年までに全世界で「1800万人の雇用が消失」、急速にAIに代替される15職種 最新調査（Forbes JAPAN）",
-          "desc": "2032年までに全世界で「1800万人の雇用が消失」、急速にAIに代替される15職種 最新調査（Forbes JAPAN）&nbsp;&nbsp;Yahoo!ニュース",
+          "text": "2032年までに全世界で「1800万人の雇用が消失」、急速にAIに代替される15職種 最新調査",
+          "desc": "2032年までに全世界で「1800万人の雇用が消失」、急速にAIに代替される15職種 最新調査&nbsp;&nbsp;Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DUnphdTZDYmtsR2Q3MV9RcXh1WnY4ODB6d2lJT1hRTTV2X1ViTGc2M2hiQnVabVdhcE8xbzdKemJ5UHdLNEdZRHBRMFJfR09sRjIxY1V6dmVJZ3hHNHcxQXJlbGdaUXNJVTJmbjZHVkRWXzV0SzZTRnVMVDFTbWs?oc=5"
         }
       ],
-      "lastFetchedAt": "2026-12-29",
+      "lastFetchedAt": "2026-12-30",
       "source": "Google News"
     },
     {
