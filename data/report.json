@@ -1,11 +1,26 @@
 {
-  "updatedAt": "2027-01-02",
+  "updatedAt": "2027-01-03",
   "summaries": [
     {
       "id": "finance",
       "icon": "💰",
       "title": "金融資産 — マーケット動向",
       "items": [
+        {
+          "text": "地元に｢すり寄る｣データセンター業界､住民からの反発を受けて外観変更や影響軽減に力点 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "2026年の米中間選挙を機に､データセンター業界は地域社会からの反発という新たな壁に直面しています。",
+          "url": "https://toyokeizai.net/articles/-/968768?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        },
+        {
+          "text": "｢イラン高官の暗殺を試みた攻撃｣…年明け早々アメリカとイスラエルがイランに対する新たな攻撃を開始 | 政治・経済・投資 | 東洋経済オンライン",
+          "desc": "中東情勢が緊迫する中､米国とイスラエルによるイランへの新たな攻撃が始まったとの報道が波紋を広げています。",
+          "url": "https://toyokeizai.net/articles/-/968767?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        },
+        {
+          "text": "米利上げ、21年ぶりに1月実施か 株市場に「オーバーキル」懸念",
+          "desc": "米利上げ、21年ぶりに1月実施か 株市場に「オーバーキル」懸念&nbsp;&nbsp;日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00QmlGczhDMGJRMHdURDhLSmlCSEtiR2VYdl9mUjNyRmhRLUlsZ0NTczg0MGFZaWEzSW1XZVVXNEd0Y3cwLUZiNW45cXA1MmhvSW80NnlyRXlvVXNENGphRkM0MUR3TnhxOGtDYQ?oc=5"
+        },
         {
           "text": "ＦＲＢ、大多数が27年の追加利上げ必要と判断＝12月ＦＯＭＣ議事要旨 | ロイター",
           "desc": "ＦＲＢ、大多数が27年の追加利上げ必要と判断＝12月ＦＯＭＣ議事要旨 | ロイター&nbsp;&nbsp;Reuters",
@@ -27,24 +42,9 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSlNfdHBWdVhVbWl2RG9KNnJZLS0waHNCSlJyc3JjbWFKQXBPOHI5SnFaaUxVTzFrYU5TcFM5aExCWm1Wa3J4bnhFT3drTE0tTEdieXhXMjBWcElzNFk2VFJxRDJfTTdid3JXTUNwSmlMd0VWR0VYM3VFWmtzQXBCTE9mVE9ab1lYQkxmMmN3?oc=5"
         },
         {
-          "text": "ＮＹ外為市場＝ドル、対ユーロで22カ月ぶり高値 ＦＯＭＣ議事要旨に注目",
-          "desc": "ＮＹ外為市場＝ドル、対ユーロで22カ月ぶり高値 ＦＯＭＣ議事要旨に注目&nbsp;&nbsp;Reuters",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBucTQ4MGRYT1Rlb1Vqc19QM1YtQUtjbFNEUmtjZ2l6Zzd6Q2xzcFFDdldtWEh0b3VKZzZQb1NYc2d3VWlEVTBHZXlzckI2d3dXVjJIbHRXSDB3cTlsR21PV0xGV3I1OEZjZXc0MmxvV2VsX0V0am92MENnV19lUQ?oc=5"
-        },
-        {
           "text": "展望2027：ドル／円は円安基調が継続、168円予想も 円高リスクはＡＩ相場急落",
           "desc": "展望2027：ドル／円は円安基調が継続、168円予想も 円高リスクはＡＩ相場急落&nbsp;&nbsp;Reuters",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wNWZ3dXR4ejI4S3RSM0lDYmJCYUxmVG5jOF9aZ3pQRUV5MjFZaGRTRk90c3RKUEVVQTVPa1l3SHFoRllhRGVvWkJMbFp3dTZqRG03aDFxVl9BSVFXbExDODNYLUdZQkQzQWtqVVkzMjAxYjRFakxLY1lrQzEtQQ?oc=5"
-        },
-        {
-          "text": "ドル円相場が40年ぶり160円台の越年 構造的円安、反転のカギは",
-          "desc": "ドル円相場が40年ぶり160円台の越年 構造的円安、反転のカギは&nbsp;&nbsp;日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Wa2lkWnhOa3pqZk9zT2tnM1A3ZXIwaXZjMzVpWFBiMXZ0bVVhaS1Tc1dfMnRDYnRJNFc0RUx3dzhTeXd3UG94NjRsQkRKX2lyWjJyT0JBNU9HTWJSYklvUTlqS3RIbmNqUkhfSg?oc=5"
-        },
-        {
-          "text": "進む円安、のんびりできない年末年始に 為替介入にらむ",
-          "desc": "進む円安、のんびりできない年末年始に 為替介入にらむ&nbsp;&nbsp;日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kUEhmNjVpRnpyS3dGakNXRDRYVnE5UGdQd2ZuTDFPTDdzWmFWNmdxY0xvLXYyMld5NDloUF9xNmdMcnQ0eHdHWnpPejUzT2N3UUJPVW5zVjBlaTBRVWcxcjNBcnZFa2dmcWRtSA?oc=5"
         },
         {
           "text": "２９日の株式相場見通し＝反発、買い戻し優勢で６万円台回復へ",
@@ -57,7 +57,7 @@
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44TVhnZE5OTmxUQUNBYV9YZ0FOYmdZTkZVd0ZsaV9HOU9sOURYT244bHNTZXdLaXdhZ2JvUmcya1pEVVJ2a0lZSUhIRVFjNURyemJ5bmR5OUN6ZmNrMlM0QkhVWQ?oc=5"
         }
       ],
-      "lastFetchedAt": "2027-01-02",
+      "lastFetchedAt": "2027-01-03",
       "source": "東洋経済 / Google News"
     },
     {
@@ -65,6 +65,16 @@
       "icon": "🧠",
       "title": "認知資産 — AI・テクノロジー・科学",
       "items": [
+        {
+          "text": "膨らむ“AIコスト“にご用心　「4つの問い」で分かるAI投資の判断軸とは",
+          "desc": "ビジネスを支えるAIへの投資をどう判断すればよいのか。実は、AI投資は「4つの問い」で整理できる。AIの価値や成果をつぶさない、投資の鍵とは。",
+          "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html"
+        },
+        {
+          "text": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+          "desc": "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年。テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか。",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html"
+        },
         {
           "text": "図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック",
           "desc": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。",
@@ -89,19 +99,9 @@
           "text": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？　知れば納得、AIシステムの仕組み",
           "desc": "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。",
           "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html"
-        },
-        {
-          "text": "生成AIはなぜ「人間みたい」に文章を書けるの？　AI時代の“超基礎“を教えます",
-          "desc": "「ChatGPT」の登場によって一気に普及した生成AI。その発展の裏には、技術的な成果が多数隠れている。なぜ“人間のように”テキストを出力できるのか。その秘密を解説します。",
-          "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html"
-        },
-        {
-          "text": "米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で",
-          "desc": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。",
-          "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/"
         }
       ],
-      "lastFetchedAt": "2027-01-02",
+      "lastFetchedAt": "2027-01-03",
       "source": "ITmedia / TechCrunch / JAXA / 理研 / Google News"
     },
     {
@@ -110,14 +110,19 @@
       "title": "健康資産 — 健康トピック",
       "items": [
         {
+          "text": "眠りの質、追い求める現代社会 朝起きられない人は「怠惰」なのか",
+          "desc": "眠りの質、追い求める現代社会 朝起きられない人は「怠惰」なのか&nbsp;&nbsp;朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkaFdEZmFSVHBFbHFnZGZiSnFDWmpiSHROb0djYTVuaWVBMTZsS0Z0dUl0NnAwalJaUDBNNkhnR0tvMXo3MW10TU5aQmNrWTVoMlVLQ2FWczRBYWYya3VzbjFQdTV5QTQ?oc=5"
+        },
+        {
           "text": "「冬の疲れ」は自然な反応か病気のサインか 医師が見分け方を解説",
           "desc": "「冬の疲れ」は自然な反応か病気のサインか 医師が見分け方を解説&nbsp;&nbsp;Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlNRaWxqQXN2V2p1ZFVkc05NT2dNQjM5UnJ3TXFJUC1nZE9jT1dZUjkzN2hrQUt3Nm5YYThrb0VCYldXYjhEZHNiUUc5LXg2bHA0UEdIMXFyZVo3WVlObFhQNHBhU3cyS0dsR2RKeU1VY3ExeC04ZEN4YnU3WTI1VW5UNkkzdU9R?oc=5"
         },
         {
-          "text": "日本のスーパーフード新常識》ドロドロ血液を予防する「夜納豆」のすごい効果 睡眠中に働く「ナットウキナーゼ」（女性セブンプラス",
-          "desc": "日本のスーパーフード新常識》ドロドロ血液を予防する「夜納豆」のすごい効果 睡眠中に働く「ナットウキナーゼ」（女性セブンプラス&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxcTBOUEhobFE3ZW9QR0RuRE1JVkZqbHREb2laV1E3Uk4yY25QU2FXSnpTMTc4MEdvSkJrTnV4SGxBMWRyUTJCVWxzZmgtUk5NQ3Z4b1hzXzVoMG5zZ2UxbURBcjdJYjRRdXJJTWIzOWJwNXEweVNsS1RLaFAwRUk?oc=5"
+          "text": "世界が注目する「ロンジェビティ」のカンファレンスを初開催",
+          "desc": "世界が注目する「ロンジェビティ」のカンファレンスを初開催&nbsp;&nbsp;朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2THNEYjd0SmNTVzBkOUI0eTJFclJHeEZQM3ZCblVGVS0tMVdpYllqajVoeENzLTdwYkhXZnNTSVFGMm9zQ3o5LW9lUlBFYjczUTNkSlMtYnk3QmM?oc=5"
         },
         {
           "text": "温泉日本一の大分、大学が科学で効果解明へ 生活習慣病や認知症予防",
@@ -133,9 +138,14 @@
           "text": "世界の高血圧、約３分の２が未治療・管理不良 ７０カ国・６７万人超の血圧調査",
           "desc": "世界の高血圧、約３分の２が未治療・管理不良 ７０カ国・６７万人超の血圧調査&nbsp;&nbsp;読売新聞",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMMDBWQ3JILXZTUm11UF9LT29QSHFzQXhWakIzdnUwOUNhRk1SVjlZb2toYmIzSlNzcUh0c25tUmViTGlMd2JMUGNNcDJPZUNnRVVoTXh5RkNmNnl6aWROb2U2MVhMc1l6NWxJcVh3?oc=5"
+        },
+        {
+          "text": "50代、いつものバッグを「あえて」見直す。軽やかに過ごすため「マイ定番」から変えてみたこと3つ (ESSE-online)",
+          "desc": "50代、いつものバッグを「あえて」見直す。軽やかに過ごすため「マイ定番」から変えてみたこと3つ (ESSE-online)&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLWZXeTJPWFpVZU9BNVY3QzB0RE5zRm44dDNFZU9iMXRvYjRWOFNoRWdwSlFLc29oMG1XSUg5SjhZMkdRMDZ4bzJjd19RSk9XYUx2cXFHT29pbWNicjZWT3dhU0xsdEstTUY1RWQyWF9NTzFjLXBNTDVmRVhUdFd4dV9vZFNzZkNua2tkQTZR?oc=5"
         }
       ],
-      "lastFetchedAt": "2027-01-02",
+      "lastFetchedAt": "2027-01-03",
       "source": "Google News"
     },
     {
@@ -149,14 +159,14 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90bElzQ0RuWjJwT1VnTUVtWXlYczMyTVJEQlRtcVpfekp6MlVFSk5LaDlFSmIzRVhGYnUwNkhBRnFDQ3lvUndqY3pkbTczTHBqTXdsX0JBODlwTFNVZjFNa3FDaUN0WVVxcFpKN1Y2TmhZdXRfSmhDMld4ak1GZHM?oc=5"
         },
         {
-          "text": "60歳代のひとり暮らしは貯蓄ゼロが30.4％、2000万円以上は21.1％。2人以上の世帯では？（LIMO）",
-          "desc": "60歳代のひとり暮らしは貯蓄ゼロが30.4％、2000万円以上は21.1％。2人以上の世帯では？（LIMO）&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8ycDN4SnlxV3pDNU9Bbzl0R0s1OVBiLW1xcWgwVHhER0sxVmh2RWlJMklzRGtVNDRnaXlDYndVc3dVTEZYVWl4MmY1b1JaQl9pTmxUekJGTHVKNHpOQkdyWmtLR0owT2kwN0Y4eG5mVU1kQl9FVE9jVFVKNVk0ekU?oc=5"
-        },
-        {
           "text": "八王子市の下水道使用料が2027年4月から値上げ。3人世帯は2か月で1100円増、1人暮らしは約57％上がり1936円に",
           "desc": "八王子市の下水道使用料が2027年4月から値上げ。3人世帯は2か月で1100円増、1人暮らしは約57％上がり1936円に&nbsp;&nbsp;Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jdjBvOF8zSG9yVWdHVzF0Z0FmcWxiSFc4VEFlVjM3bGtZUDgtMzVZRklob1dyS09vUDBjRzlySDRlaDNGYXJ1Y0RHSzJtcGRidWlQR3V2MGF5bzZvYldZSlk0M1hleWJ5QVRPYmxqbHROMHJvVjhDdnY2TXBZY2s?oc=5"
+        },
+        {
+          "text": "1000万円でも2000万円でもない…お金のプロが試算｢65歳夫婦が好きなことにお金を使える老後資金｣の分岐点",
+          "desc": "1000万円でも2000万円でもない…お金のプロが試算｢65歳夫婦が好きなことにお金を使える老後資金｣の分岐点&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyVWZqbmV6UmR1RGlFX0NLbVNGQjlBVUN2TWFtVUJqVTYxZGNFNFBQTWN6bElpNVZpS3FfREItNXlJak1GcC03Q0xtZkMtV2lBX3h0SzQ1TXB5bEgxRTE1RDllbE9pX3cyZGc2T1VuQzBtSGszenlxSlZ3ZFVab3c?oc=5"
         },
         {
           "text": "エアコン・掃除機・洗濯機…。年末に見直したい、忘れがちな「家電のお手入れ」3つ (ESSE-online)",
@@ -169,17 +179,17 @@
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sYlFWcUV5MXA2SUdJQUJoZ0lkd01hai1sOWNyY0FvamZxbGF4WVpDME5PZU5pdG9ManJBVXI0NGQtQkY0ZlVZLW9yOGpqREEzTjNpd0wwcWQ0WGVzT1lwMjFtZUc?oc=5"
         },
         {
-          "text": "楽しみながら“備え”学ぶ 体験型防災イベント",
-          "desc": "楽しみながら“備え”学ぶ 体験型防災イベント&nbsp;&nbsp;TBS NEWS DIG",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HOGxGY3Y5VUVsaUd4RkJtTDFpN2toNWZZWWZyZU5FdDc5U3dObzVndHo2LVdCbWM3SVUwMXdWTVlNZ0Q5Tnc4V0lNXzNPZEcxcFdsaVVpeVVOZjBFbFJ0T2Voc3pXVDA?oc=5"
+          "text": "愛犬家・速水もこみちさんら「ペット避難」語る…１月１１日、別府市で災害への備えを考える催し（読売新聞オンライン）",
+          "desc": "愛犬家・速水もこみちさんら「ペット避難」語る…１月１１日、別府市で災害への備えを考える催し（読売新聞オンライン）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xUFFGcXY5aGpPWXkzOEZhOUJoYjUzTUxJOS0zSmpfOC13M3ZFcER0T1hQZGpTOW1XdHVlTFhwNDU1aWxSRDVlUTgwY1p2bEFubVBVX0ppMHJMMkhpSGxISkV6d0RTUnZiM2xrOEo3ekhLZzVZMGVHOWdfNDM0UkE?oc=5"
         },
         {
-          "text": "どうなる?エアコン2027年問題 新制度で電気代は安く製造コストは高くなる? メーカーに聞いた消費者の損得勘定",
-          "desc": "どうなる?エアコン2027年問題 新制度で電気代は安く製造コストは高くなる? メーカーに聞いた消費者の損得勘定&nbsp;&nbsp;Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kLWliSjQyNzMtMUVISXh0elVFc1M4Q1dUNXc4R0xvVDZsU2JQelJlcjE3djQxQXVCVlc3SnpzeDlCRmp4TUE5bVhZVTFiNmZnR0gtODVTLVNya09GRnhySWpUZjlsRmxROVBhTWJLQ2V0R1ZXUjRjV004OFUwNk0?oc=5"
+          "text": "【防災グッズ】着替えやトイレの備えを見直そう！山善の注目アイテム（サンキュ！）",
+          "desc": "【防災グッズ】着替えやトイレの備えを見直そう！山善の注目アイテム（サンキュ！）&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96SzRBWndOVGM1R09WYXpEUHN4VFhRdmlHU0VOSjVEVGdER25JVFNuYlNib2VpTVU4am5KM2JhdGlXSnZoV1QyZFhBMm1QTmVQclViMVFPUVhVYUh0bTNwV3BwTGQwZHFhVGtqNnFwcE5aaWFSZFA2TDQ4MHg2YVk?oc=5"
         }
       ],
-      "lastFetchedAt": "2027-01-02",
+      "lastFetchedAt": "2027-01-03",
       "source": "Google News"
     },
     {
@@ -235,9 +245,14 @@
           "text": "【AIで仕事は速くならない】米国ビッグテックが直面した「最大のボトルネック」の正体 | その仕事、スケールするの？",
           "desc": "【AIで仕事は速くならない】米国ビッグテックが直面した「最大のボトルネック」の正体 | その仕事、スケールするの？&nbsp;&nbsp;ダイヤモンド・オンライン",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53OWVJYVcyTXNfY1V4ekI4akFvSlh0czY5R0haUU92MjN3S254enoxcXNKc0o4UmtKWVp3UlJ4a1Y5SEQ1b2xtdFdIcEw?oc=5"
+        },
+        {
+          "text": "外国人ドライバーをどう思いますか？ 採用に踏み切った福山通運とバックアップした育成型人材紹介サービスの取り組み",
+          "desc": "外国人ドライバーをどう思いますか？ 採用に踏み切った福山通運とバックアップした育成型人材紹介サービスの取り組み&nbsp;&nbsp;Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUFVTTC1EV2Y5RHlHaGhaOVgxVVVfcVdpZUw3SGw1bWxzalpUVlpIUWtubFl6WndYNnZ4Zjdka25BeHRNQ0dNakUwTFR4WTg2N1d0MERQaXRTSVo1SGVVcWdJT0ZEb1ZMclRXS1IxTTJNR2RoZUxiUktVdzZHUDVLLUd3NzJtUUEy?oc=5"
         }
       ],
-      "lastFetchedAt": "2027-01-02",
+      "lastFetchedAt": "2027-01-03",
       "source": "Google News"
     },
     {
